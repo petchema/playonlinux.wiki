@@ -4,7 +4,7 @@ GoG games I own (and that I'll try to write scripts for!):
 
 * [Advent Rising (done)](wiki/Advent-Rising)
 * [Age of Wonders 3: Shadow Magic (done)](wiki/Age-of-Wonders-3-Shadow-Magic)
-* Alone in the Dark 1+2+3
+* Alone in the Dark 1+2+3 (dosbox)
 * Another World: 15th Anniversary Edition
 * Arcanum: Of Steamworks and Magick Obscura
 * ArmA: Cold War Assault
@@ -12,7 +12,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * Baldur's Gate 2 Complete
 * Baldur's Gate: The Original Saga
 * Battle Isle Platinum
-* Beneath a Steel Sky
+* Beneath a Steel Sky (native exists)
 * Betrayal at Krondor Pack
 * [Beyond Good and Evil™ (wip)] (wiki/Beyond-Good-and-Evil)
 * Blood (One Unit Whole Blood)
@@ -30,7 +30,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Duke Nukem: Manhattan Project
-* Dungeon Keeper™ 2
+* [Dungeon Keeper™ 2 (done)] (wiki/Dungeon-Keeper-2)
 * Dungeons & Dragons: Dragonshard
 * Earthworm Jim 1 + 2
 * Empire Earth: Gold Edition
