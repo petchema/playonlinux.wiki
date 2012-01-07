@@ -82,7 +82,7 @@
 * Sacrifice
 * [Sanitarium (done)] (Sanitarium)
 * Septerra Core: Legacy of the Creator
-* Shadowgrounds
+* [Shadowgrounds (done)] (Shadowgrounds)
 * Sid Meier's Alpha Centauri™
 * SimCity 2000™ Special Edition
 * Simon the Sorcerer
