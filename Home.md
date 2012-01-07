@@ -37,7 +37,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * Enclave
 * [Fallout (done)] (wiki/Fallout)
 * [Fallout 2 (done)] (wiki/Fallout-2)
-* Far Cry®
+* [Far Cry® (done)] (wiki/Far-Cry)
 * Feeble Files, The 
 * FlatOut
 * Forgotten Realms: Demon Stone
