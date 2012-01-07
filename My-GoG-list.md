@@ -89,7 +89,7 @@
 * Simon the Sorcerer 2
 * Space Quest 4+5+6 
 * Spellforce Platinum
-* Starflight™ 1+2
+* [Starflight™ 1+2 (done, dosbox)] (Starflight-1-2)
 * Still Life
 * Stonekeep
 * Syberia
