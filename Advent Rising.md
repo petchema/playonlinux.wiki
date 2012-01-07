@@ -5,7 +5,7 @@
 
 * Crossover Games 10
 
-  * Creates shortcuts:
+    Creates shortcuts:
 
     * Advent Rising [System\advent.exe]
     * Manual [manual.pdf]
