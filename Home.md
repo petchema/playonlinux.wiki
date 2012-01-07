@@ -45,7 +45,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * Gabriel Knight 2: The Beast Within
 * Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
 * Gabriel Knight: Sins of the Fathers
-* Giants: Citizen Kabuto
+* [Giants: Citizen Kabuto (done)] (wiki/Giants-Citizen-Kabuto)
 * Gobliiins pack
 * Gothic 2 Gold Edition
 * Gothic 3
