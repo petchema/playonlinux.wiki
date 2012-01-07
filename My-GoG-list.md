@@ -68,7 +68,7 @@
 * Oddworld: Abe's Exoddus
 * Oddworld: Abe's Oddysee
 * [Outcast (done)] (Outcast)
-* [Painkiller Black Edition] (Painkiller-Black-Edition)
+* [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
 * Prince of Persia®: The Sands of Time
