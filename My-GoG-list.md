@@ -67,7 +67,7 @@
 * [Nox™ (done)] (Nox)
 * Oddworld: Abe's Exoddus
 * Oddworld: Abe's Oddysee
-* Outcast
+* [Outcast (done)] (Outcast)
 * Painkiller Black Edition
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
