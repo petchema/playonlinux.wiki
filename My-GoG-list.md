@@ -98,7 +98,7 @@
 * Temple of Elemental Evil, The
 * Tex Murphy: Under a Killing Moon
 * Tom Clancy's Ghost Recon®
-* Two Worlds
+* [Two Worlds (done)] (Two-Worlds)
 * Tyrian 2000
 * UFO: Afterlight
 * UFO: Aftermath
