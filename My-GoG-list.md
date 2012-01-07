@@ -80,7 +80,7 @@
 * Runaway: A Road Adventure
 * Sacred Gold
 * Sacrifice
-* Sanitarium
+* [Sanitarium (done)] (Sanitarium)
 * Septerra Core: Legacy of the Creator
 * Shadowgrounds
 * Sid Meier's Alpha Centauri™
