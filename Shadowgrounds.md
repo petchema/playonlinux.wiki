@@ -1,0 +1,32 @@
+Native demo http://demofiles.linuxgamepublishing.com/shadowgrounds/shadowgrounds-demo.run
+
+* PlayOnLinux
+    * Need to install WMP10
+    * Lots of crashes with 1.3.35 - pattern in flashlight (intentional?),
+        and flashlight goes thru obstacles (probably not intentional)
+    * Crashes with 1.3.34-vertex-blending
+    * Still some crashes with 1.3.34
+    * Still some crashes with 1.3.33
+    * Still some crashes with 1.3.32 (mods, special keys?)
+    * Still some crashes with 1.3.31
+    * Still some crashes with 1.3.30 (Tab key?)
+    * Still some crashes with 1.3.29 (Tab key)
+    * Still some crashes with 1.3.28 (and no sound)
+    * Still some crashes with 1.3.27-rawinput2 (Tab key)
+    * Still some crashes with 1.2.3 (Tab key)
+    * Still some crashes with 0.9.54 (Tab key)
+    * It seems that with all versions, displaying or leaving map screen (tab key by default) has
+        some probability of crashing the game
+    * Editor and Editor Manual available from launcher (or so they say: launching
+        the editor seems to launch the game?)
+    * Some doc in RTF format
+
+* Crossover Games 10
+    * installs ok, creates shortcuts:
+        - Shadowgrounds [Shadowgrounds Launcher.exe]
+        - Shadowgrounds Editor [Shadowgrounds Editor.exe]
+        - Editor Manual [EditorManual.rtf]
+        - Manual [Manual.pdf]
+        - Readme [Readme.txt]
+        - Weapon Chart [weapon_chart.pdf]
+    * Need to install WMP10
