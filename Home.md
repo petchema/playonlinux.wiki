@@ -25,7 +25,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * Creatures Exodus
 * Descent 3 + Expansion
 * Desperados: Wanted Dead or Alive
-* Divine Divinity
+* [Divine Divinity (done)] (wiki/Divine-Divinity)
 * Dragonsphere
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
