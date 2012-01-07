@@ -33,7 +33,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * [Dungeon Keeper™ 2 (done)] (wiki/Dungeon-Keeper-2)
 * Dungeons & Dragons: Dragonshard
 * Earthworm Jim 1 + 2
-* Empire Earth: Gold Edition
+* [Empire Earth: Gold Edition (broken)] (wiki/Empire-Earth-Gold-Edition)
 * Enclave
 * Fallout
 * Fallout 2
