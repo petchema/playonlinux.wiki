@@ -4,5 +4,5 @@ Welcome to my PlayOnLinux GoG scripts wiki!
 
 [Development branch] (https://github.com/petchema/playonlinux/tree/dev)
 
-[GoG games I own (and that I'll try to write scripts for!)] (wiki/Petchema-Gog-Games)
+[GoG games I own (and that I'll try to write scripts for!)] (wiki/My-GoG-list)
 
