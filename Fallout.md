@@ -1,5 +1,5 @@
 * PlayOnLinux
-    * Installs of
+    * Installs ok
     * Works perfect, but sometime exists with exitcode 1 (?)
 
 * Crossover Games 10
