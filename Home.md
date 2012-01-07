@@ -1,4 +1,4 @@
-Welcome to the playonlinux wiki!
+Welcome to my PlayOnLinux GoG scripts wiki!
 
 GoG games I own (and that I'll try to write scripts for!):
 
