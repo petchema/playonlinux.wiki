@@ -35,7 +35,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * Earthworm Jim 1 + 2
 * [Empire Earth: Gold Edition (broken)] (wiki/Empire-Earth-Gold-Edition)
 * Enclave
-* Fallout
+* [Fallout (done)] (wiki/Fallout)
 * Fallout 2
 * Far Cry®
 * Feeble Files, The 
