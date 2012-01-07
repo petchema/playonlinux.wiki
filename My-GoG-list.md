@@ -64,7 +64,7 @@
 * Might and Magic® 6-pack: Limited Edition
 * Moto Racer
 * Neverwinter Nights: Diamond Edition
-* Nox™
+* [Nox™ (done)] (Nox)
 * Oddworld: Abe's Exoddus
 * Oddworld: Abe's Oddysee
 * Outcast
