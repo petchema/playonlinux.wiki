@@ -2,8 +2,8 @@ Welcome to the playonlinux wiki!
 
 GoG games I own (and that I'll try to write scripts for!):
 
-* [Advent Rising](wiki/Advent-Rising)
-* [Age of Wonders 3: Shadow Magic](wiki/Age-of-Wonders-3-Shadow-Magic)
+* [Advent Rising (done)](wiki/Advent-Rising)
+* [Age of Wonders 3: Shadow Magic (done)](wiki/Age-of-Wonders-3-Shadow-Magic)
 * Alone in the Dark 1+2+3
 * Another World: 15th Anniversary Edition
 * Arcanum: Of Steamworks and Magick Obscura
