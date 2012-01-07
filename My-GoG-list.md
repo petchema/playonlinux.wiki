@@ -55,7 +55,7 @@
 * Jack Orlando: A Cinematic Adventure (DC)
 * Journeyman Project 2, The
 * Lands of Lore™ 1+2
-* Last Express, The
+* [Last Express, The (done, dosbox)] (The-Last-Express)
 * Little Big Adventure (Relentless: Twinsen's Adventure)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Longest Journey, The
