@@ -14,7 +14,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * Battle Isle Platinum
 * Beneath a Steel Sky
 * Betrayal at Krondor Pack
-* Beyond Good and Evil™
+* [Beyond Good and Evil™ (wip)] (wiki/Beyond-Good-and-Evil)
 * Blood (One Unit Whole Blood)
 * BloodRayne
 * Broken Sword 2: Remastered + The Original Game
