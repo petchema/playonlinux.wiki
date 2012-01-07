@@ -38,7 +38,7 @@ GoG games I own (and that I'll try to write scripts for!):
 * [Fallout (done)] (wiki/Fallout)
 * [Fallout 2 (done)] (wiki/Fallout-2)
 * [Far Cry® (done)] (wiki/Far-Cry)
-* Feeble Files, The 
+* [Feeble Files, The (done, scummvm)] (wiki/The-Feeble-Files)
 * FlatOut
 * Forgotten Realms: Demon Stone
 * Freespace 2
