@@ -88,7 +88,7 @@
 * Simon the Sorcerer
 * Simon the Sorcerer 2
 * Space Quest 4+5+6 
-* Spellforce Platinum
+* [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [Starflight™ 1+2 (done, dosbox)] (Starflight-1-2)
 * Still Life
 * Stonekeep
