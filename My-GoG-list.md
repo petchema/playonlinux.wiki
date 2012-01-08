@@ -11,7 +11,7 @@
 * Beneath a Steel Sky (native exists)
 * Betrayal at Krondor Pack
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
-* Blood (One Unit Whole Blood)
+* Blood (One Unit Whole Blood) (dosbox)
 * BloodRayne
 * Broken Sword 2: Remastered + The Original Game
 * Broken Sword 3: The Sleeping Dragon
