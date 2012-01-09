@@ -3,7 +3,7 @@
 * Alone in the Dark 1+2+3 (dosbox)
 * Another World: 15th Anniversary Edition
 * Arcanum: Of Steamworks and Magick Obscura
-* [ArmA: Cold War Assault] (Arma-Cold-War-Assault)
+* [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
 * Arx Fatalis
 * Baldur's Gate 2 Complete
 * Baldur's Gate: The Original Saga
