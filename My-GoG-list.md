@@ -106,4 +106,4 @@
 * Unreal Gold
 * Uru: Complete Chronicles
 * Witcher: Enhanced Edition, The
-* XIII
+* [XIII] (XIII)
