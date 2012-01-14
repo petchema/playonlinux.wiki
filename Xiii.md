@@ -6,8 +6,8 @@
     * Fixed by disabling pixel shaders in winecfg (had to backdown to 1.3.36), looking for regressions
     * I think the game would benefit from some AA, but did not find a way to enable it
     * Found the first "canyon" chapter, and indeed everything is black but the sky... No solution so far :((
-          Expected result: http://xiii.opaquit.com/view_savegame.php?savegame=06_06
-          Instead I get: http://ks369561.kimsufi.com/~petchema/gfx/xiii-canyon1.jpg
+          - Expected result: http://xiii.opaquit.com/view_savegame.php?savegame=06_06
+          - Instead I get: http://ks369561.kimsufi.com/~petchema/gfx/xiii-canyon1.jpg
 * Crossover Games 10
     * Installs ok, creates shortcuts:
         - XIII    [system\xiii.exe]
