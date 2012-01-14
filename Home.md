@@ -14,4 +14,5 @@ Useful links:
 * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
 * [Crossover Games compatiblity database] (http://www.codeweavers.com/compatibility/search/)
+* [Steam games on Linux] (http://www.steamgamesonlinux.com/)
 
