@@ -58,7 +58,7 @@
 * [Last Express, The (done, dosbox)] (The-Last-Express)
 * Little Big Adventure (Relentless: Twinsen's Adventure)
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* Longest Journey, The
+* [Longest Journey, The] (The-Longest-Journey)
 * Lure of the Temptress
 * Master of Orion 1+2
 * Might and Magic® 6-pack: Limited Edition
