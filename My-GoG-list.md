@@ -81,7 +81,7 @@
 * Sacred Gold
 * Sacrifice
 * [Sanitarium (done)] (Sanitarium)
-* [Septerra Core: Legacy of the Creator] (Septerra-Core)
+* [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [Shadowgrounds (done)] (Shadowgrounds)
 * Sid Meier's Alpha Centauri™
 * SimCity 2000™ Special Edition
