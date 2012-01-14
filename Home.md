@@ -7,4 +7,11 @@ Scripts repository:
 * [Stable branch] (https://github.com/petchema/playonlinux/tree/master)
 * [Development branch] (https://github.com/petchema/playonlinux/tree/dev)
 
+Useful links:
+
+* [Wine FAQ] (http://wiki.winehq.org/FAQ)
+* [Useful registry keys] (http://wiki.winehq.org/UsefulRegistryKeys)
+* [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
+* [WineHQ's AppDB] (http://appdb.winehq.org/)
+* [Crossover Games compatiblity database] (http://www.codeweavers.com/compatibility/search/)
 
