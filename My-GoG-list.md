@@ -95,7 +95,7 @@
 * Syberia
 * Syberia 2
 * Teenagent
-* Temple of Elemental Evil, The
+* [Temple of Elemental Evil, The] (The-Temple-of-Elemental-Evil)
 * Tex Murphy: Under a Killing Moon
 * Tom Clancy's Ghost Recon®
 * [Two Worlds (done)] (Two-Worlds)
