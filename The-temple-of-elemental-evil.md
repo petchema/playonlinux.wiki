@@ -1,6 +1,8 @@
 * PlayOnLinux
     * Tested with 1.3.37
-    * Seems to just work; I see some flickering patterns, but not sure what/why
+    * Seems to just work, however
+    * I see some flickering patterns with flames (and particles?)
+        - http://www.codeweavers.com/compatibility/browse/name/?app_id=4465;forum=1;msg=80942
 
 * Crossover Games 10
     * Installs ok, creates shortcuts:
