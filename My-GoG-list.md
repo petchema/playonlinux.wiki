@@ -40,7 +40,7 @@
 * Freespace 2
 * Gabriel Knight 2: The Beast Within
 * Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
-* Gabriel Knight: Sins of the Fathers
+* Gabriel Knight: Sins of the Fathers (dosbox)
 * [Giants: Citizen Kabuto (done)] (Giants-Citizen-Kabuto)
 * Gobliiins pack
 * Gothic 2 Gold Edition
