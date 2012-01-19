@@ -94,6 +94,7 @@
 * Stonekeep
 * Syberia
 * Syberia 2
+* Syndicate™ (dosbox)
 * Teenagent
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
 * Tex Murphy: Under a Killing Moon
