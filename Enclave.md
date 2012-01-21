@@ -4,6 +4,7 @@
     * According to AppDB,
         * Can have problem with CPU scaling
         * Can use OpenGL instead of Direct3D8 using VID_RENDER=OpenGL in environment.cfg
+    * Does not reset gamma on exit
 
 * Crossover Games 10
     * Installs ok, creates shortcuts:
