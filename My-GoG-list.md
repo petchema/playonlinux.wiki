@@ -73,7 +73,7 @@
 * Populous™ 2: Trials of the Olympian Gods
 * Prince of Persia®: The Sands of Time
 * Psychonauts
-* Realms of Arkania 3
+* Realms of Arkania 3 (dosbox)
 * Realms of the Haunting
 * Redneck Rampage Collection
 * Riven: The Sequel to Myst
