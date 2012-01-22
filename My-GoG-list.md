@@ -30,7 +30,7 @@
 * Dungeons & Dragons: Dragonshard
 * Earthworm Jim 1 + 2
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
-* [Enclave] (Enclave)
+* [Enclave (done)] (Enclave)
 * [Fallout (done)] (Fallout)
 * [Fallout 2 (done)] (Fallout-2)
 * [Far Cry® (done)] (Far-Cry)
