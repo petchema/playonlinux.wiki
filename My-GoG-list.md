@@ -52,7 +52,7 @@
 * [Incoming + Incoming Forces] (Incoming-Incoming-Forces)
 * Incredible Machine Mega Pack, The
 * [Iron Storm (done)] (Iron-Storm)
-* [Jack Orlando: A Cinematic Adventure (DC)] (Jack-Orlando-Directors-Cut)
+* [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
 * Journeyman Project 2, The
 * Lands of Lore™ 1+2
 * [Last Express, The (done, dosbox)] (The-Last-Express)
