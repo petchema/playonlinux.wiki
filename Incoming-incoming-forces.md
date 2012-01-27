@@ -11,7 +11,7 @@ worth documenting and installing them separately.
         * exit with an exitcode != 0 or stay stuck on exit
         * Some slightly looping sounds, not fixed by native dsound (to confirm)
 
-    * Crossover Games 10
+    * COG10
         * Installs ok, creates shortcuts for
             - Incoming               [Incoming\Incoming.exe]
             - Incoming Manual        [Incoming\Manual.pdf]
@@ -25,7 +25,7 @@ worth documenting and installing them separately.
         * exit with an exitcode != 0 or stay stuck on exit (latter not confirmed)
         * Some slightly looping sounds, not fixed by native dsound
 
-    * Crossover Games 10
+    * COG10
         * Installs ok, creates shortcuts for
             - Incoming Forces        [Incoming Forces\forces.exe]
             - Incoming Forces Manual [Incoming Forces\Manual.pdf]

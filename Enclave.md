@@ -6,7 +6,7 @@
         * Can use OpenGL instead of Direct3D8 using VID_RENDER=OpenGL in environment.cfg
     * Does not reset gamma on exit with Direct3D8
 
-* Crossover Games 10
+* COG10
     * Installs ok, creates shortcuts:
         - Enclave [Enclave.exe]
         - Manual  [Manual.pdf]

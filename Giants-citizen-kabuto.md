@@ -1,7 +1,7 @@
 * PlayOnLinux
     * Installs ok
 
-* Crossover Games 10
+* COG10
     * Installs ok, creates shortcuts:
         - Giants - Citizen Kabuto [Giants.exe]
         - Dedicated Server Editor [dedicated.exe]

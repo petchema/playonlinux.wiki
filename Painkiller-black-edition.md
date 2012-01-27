@@ -1,7 +1,7 @@
 * PlayOnLinux
     * Installs ok, seems to work right (got one crash)
 
-* Crossover Games 10
+* COG10
     * Installs ok, creates shortcuts:
         - Painkiller Black [bin\Painkiller.exe]
         - Editor           [bin\PainEditor.exe]

@@ -1,4 +1,4 @@
-* Crossover Games 10
+* COG10
     * Installs ok, it's a DosBox game!
     * Creates shortcuts:
         - The Last Express [dosbox.exe -conf dosboxTLE.conf -noconsole -c "exit"]

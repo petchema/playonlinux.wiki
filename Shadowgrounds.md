@@ -21,7 +21,7 @@ Native demo http://demofiles.linuxgamepublishing.com/shadowgrounds/shadowgrounds
         the editor seems to launch the game?)
     * Some doc in RTF format
 
-* Crossover Games 10
+* COG10
     * installs ok, creates shortcuts:
         - Shadowgrounds [Shadowgrounds Launcher.exe]
         - Shadowgrounds Editor [Shadowgrounds Editor.exe]

@@ -5,7 +5,7 @@
     - Experienced one crash on exit, hopefully that's the worse that can happen...
     - Game is hard!
 
-* Crossover Games 10
+* COG10
     * Installs ok, creates shortcuts:
         - Iron Storm       [IronStorm.exe]
         - Dedicated Server [IronStorm_DS.exe]

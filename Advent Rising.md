@@ -3,7 +3,7 @@
   * Need MouseWrapOverride
   * According to AppDB, set Offscreen rendering = backbuffer
 
-* Crossover Games 10
+* COG10
 
     Creates shortcuts:
 

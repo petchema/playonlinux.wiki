@@ -3,7 +3,7 @@
   * Defaults to triple-buffering not fully supported by Wine, but works
     even like this
 
-* Crossover Game:
+* COG10:
   * Creates 3 shortcuts,
       - Flatout (flatout.exe)
       - Setup (flatout.exe -setup)

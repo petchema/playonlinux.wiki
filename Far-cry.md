@@ -1,7 +1,7 @@
 * PlayOnLinux
   * Fine in Direct3D9, water effects fixed in Wine 1.3.36!
 
-* Crossover Game 10
+* COG10
 
     "For maximum install compatibility, Emulate a Virtual Desktop is enabled during installation @ 1024x768. If you wish to try running this title fullscreen, please disable 'Emulate a virtual desktop' in the Wine Configuration GUI.
 Les logiciels suivants seront également installés : Polices de base, Paquet redistribuable Microsoft Visual C++ 6.0, Paquet redistribuable Microsoft Visual C++ 2005"

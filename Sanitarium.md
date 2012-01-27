@@ -11,7 +11,7 @@
     * Ok with 1.3.23?
     * Ok with 1.2.3?
 
-* Crossover Games 10
+* COG10
     * Installs ok, creates shortcuts
         - Sanitarium [Start.exe]
         - Manual [manual.pdf]

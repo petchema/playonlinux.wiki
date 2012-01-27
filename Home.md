@@ -13,7 +13,7 @@ Useful links:
 * [Useful registry keys] (http://wiki.winehq.org/UsefulRegistryKeys)
 * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
-* [Crossover Games compatiblity database] (http://www.codeweavers.com/compatibility/search/)
+* [COG10 compatiblity database] (http://www.codeweavers.com/compatibility/search/)
 * [Steam games on Linux] (http://www.steamgamesonlinux.com/)
 * http://www.gog.com/en/forum/general/gog_games_that_are_working_fine_with_linux_wine
 * http://www.gog.com/en/forum/general/dosbox_tips

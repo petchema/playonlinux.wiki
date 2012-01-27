@@ -11,7 +11,7 @@
 
       * "Verrouillage du mode cible de rendu = readtex" helps somewhat
 
-* Crossover Games 10
+* COG10
     * Installs ok, but shortcut created (with GoG tweaks) doesn't work; 
 
     * Also creates link to: Config (AoWSMSetup.exe), Editor (AoWSMEd.exe),

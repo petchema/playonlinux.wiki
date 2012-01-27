@@ -4,7 +4,7 @@
     * Very slow/erratic mouse, mouse pointer leaving garbage
     * X server crashes! :( (not detected at first...weird)
 
-* Crossover Games 10
+* COG10
 
     * Installs ok, creates shortcuts for
         - Empire Earth           [ .../Empire Earth/Empire Earth.exe ]
