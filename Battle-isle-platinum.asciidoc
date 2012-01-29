@@ -13,7 +13,7 @@
         - unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z
 
 * COG10
-    * Installs ok, creates tons of shorcuts:
+    * Installs ok, creates tons of shorcuts: http://ks369561.kimsufi.com/~petchema/gfx/Battle%20Isle%20Platinum%20menus.jpg
         - Battle Isle                                   [cd BI1 && dosbox.exe -conf dosboxBI1.conf -noconsole -c "exit"]
         - Battle Isle - Graphic mode setup              [Graphic mode setup.exe GOGBATTLEISLE1]
         - Battle Isle - Background                      [BI1\Background.pdf]
