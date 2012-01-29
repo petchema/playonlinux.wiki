@@ -1,4 +1,3 @@
-
 * PlayOnLinux
     - Tested with 1.4-rc1
     * Battle Isle 3
@@ -6,6 +5,10 @@
     * Incubation
         - No sound during introduction
         - Aborted introduction, now just GPF's
+    - Tested with 1.3.27-rawinput2
+    * Incubation
+        - No sound during introduction
+        - unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z
 
 * COG10
     * Installs ok, creates tons of shorcuts:
