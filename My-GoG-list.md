@@ -53,6 +53,7 @@
 * Incredible Machine Mega Pack, The
 * [Iron Storm (done)] (Iron-Storm)
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
+* Jagged Alliance 2
 * Journeyman Project 2, The
 * Lands of Lore™ 1+2
 * [Last Express, The (done, dosbox)] (The-Last-Express)
