@@ -1,3 +1,12 @@
+
+* PlayOnLinux
+    - Tested with 1.4-rc1
+    * Battle Isle 3
+        - "CDROM not in drive, please insert first CD"
+    * Incubation
+        - No sound during introduction
+        - Aborted introduction, now just GPF's
+
 * COG10
     * Installs ok, creates tons of shorcuts:
         - Battle Isle                                   [cd BI1 && dosbox.exe -conf dosboxBI1.conf -noconsole -c "exit"]
