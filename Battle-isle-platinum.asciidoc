@@ -1,28 +1,28 @@
 * COG10
     * Installs ok, creates tons of shorcuts:
-        - Battle Isle
-        - Battle Isle - Graphic mode setup
-        - Battle Isle - Background
-        - Battle Isle - Manual
-        - Battle Isle - Quick Ref Card
-        - Battle Isle 2
-        - Battle Isle 2 - Graphic mode setup
-        - Battle Isle 2 - Manual
-        - Battle Isle 2 Scenery
-        - Battle Isle 2 Scenery - Graphic mode setup
-        - Battle Isle 2 Scenery - Manual
-        - Battle Isle 3
-        - Battle Isle 3 - Manual
-        - Battle Isle 3 - Reference Card
-        - Battle Isle: The Desert
-        - Battle Isle: The Desert - Graphic mode setup
-        - Battle Isle: The Moon
-        - Battle Isle: The Moon - Graphic mode setup
-        - Historyline 1914-1918
-        - Historyline 1914-1918 - Graphic mode setup
-        - Historyline 1914-1918 - Manual
-        - Incubation
-        - Editor
-        - Incubation - Manual
-        - Incubation: The Wilderness Mission
-        - Incubation: The Wilderness Mission - Manual
+        - Battle Isle                                   [cd BI1 && dosbox.exe -conf dosboxBI1.conf -noconsole -c "exit"]
+        - Battle Isle - Graphic mode setup              [Graphic mode setup.exe GOGBATTLEISLE1]
+        - Battle Isle - Background                      [BI1\Background.pdf]
+        - Battle Isle - Manual                          [BI1\Manual.pdf]
+        - Battle Isle - Quick Ref Card                  [BI1\Quick_Ref_Card.pdf]
+        - Battle Isle 2                                 [cd BI2 && dosbox.exe -conf dosboxBI2.conf -noconsole -c "exit"]
+        - Battle Isle 2 - Graphic mode setup            [Graphic mode setup.exe GOGBATTLEISLE2]
+        - Battle Isle 2 - Manual                        [BI2\Manual.pdf]
+        - Battle Isle 2 Scenery                         [cd BI2_SCEN && dosbox.exe -conf dosboxBI2SC.conf -noconsole -c "exit"]
+        - Battle Isle 2 Scenery - Graphic mode setup    [Graphic mode setup.exe GOGBATTLEISLE2SC]
+        - Battle Isle 2 Scenery - Manual                [BI2_SCEN\Manual.pdf]
+        - Battle Isle 3                                 [BI3\SDI\SDI_1R.EXE]
+        - Battle Isle 3 - Manual                        [BI3\Manual.pdf]
+        - Battle Isle 3 - Reference Card                [BI3\Reference_Card.pdf]
+        - Battle Isle: The Desert                       [cd BI1D1 && dosbox.exe -conf dosboxBI1D1.conf -noconsole -c "exit"]
+        - Battle Isle: The Desert - Graphic mode setup  [Graphic mode setup.exe GOGBATTLEISLE1D1]
+        - Battle Isle: The Moon                         [cd BI1D2 && dosbox.exe -conf dosboxBI1D2.conf -noconsole -c "exit"]
+        - Battle Isle: The Moon - Graphic mode setup    [Graphic mode setup.exe GOGBATTLEISLE1D2]
+        - Historyline 1914-1918                         [cd BI1HL && dosbox.exe -conf dosboxBI1HL.conf -noconsole -c "exit"]
+        - Historyline 1914-1918 - Graphic mode setup    [Graphic mode setup.exe GOGBATTLEISLE1HL]
+        - Historyline 1914-1918 - Manual                [BI1HL\manual.pdf]
+        - Incubation                                    [Incubation\Launcher.exe -english -directx]
+        - Incubation - Editor                           [Incubation\Editor.exe GOGBATTLEISLE3INCUBATION] ?
+        - Incubation - Manual                           [Incubation\Manual.pdf]
+        - Incubation: The Wilderness Missions           [Incubation\Launcher.exe -addon]
+        - Incubation: The Wilderness Missions - Manual  [Incubation\WM_Manual.pdf]
