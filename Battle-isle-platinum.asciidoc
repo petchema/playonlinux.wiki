@@ -28,8 +28,8 @@
         - Incubation: The Wilderness Missions - Manual  [Incubation\WM_Manual.pdf]
     * Battle Isle 3
         - "could not detect amount of memory"
-        - Game window does not maximize properly, have to deselect then reselect "Maximize"
-        - Lots of "MCI" errors
+        - Lots of "MCI" errors, prevents the game from working
+        - Game window does not maximize properly, have to deselect then reselect "Maximize". Maybe just a side-effect of error dialog boxen mentionned above showing up
     * Incubation
         - Blank screen for a split second then quits
     * Incubation, the Wilderness Missions
