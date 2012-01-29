@@ -31,4 +31,6 @@
         - Game window does not maximize properly, have to deselect then reselect "Maximize"
         - Lots of "MCI" errors
     * Incubation
-        - Just quits
+        - Blank screen for a split second then quits
+    * Incubation, the Wilderness Missions
+        - Blank screen for a split second then quits
