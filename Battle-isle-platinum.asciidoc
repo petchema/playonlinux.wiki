@@ -30,3 +30,5 @@
         - "could not detect amount of memory"
         - Game window does not maximize properly, have to deselect then reselect "Maximize"
         - Lots of "MCI" errors
+    * Incubation
+        - Just quits
