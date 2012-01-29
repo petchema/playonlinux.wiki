@@ -31,8 +31,8 @@
         - Lots of "MCI" errors, prevents the game from working
         - Game window does not maximize properly, have to deselect then reselect "Maximize". Maybe just a side-effect of error dialog boxen mentionned above showing up
     * Incubation
-        - No sound in videos?
+        - No sound in introduction?
     * Incubation, the Wilderness Missions
-        - No sound in videos?
+        - 
     * Editor
         - Weird colors, gfx half width (problem with my 32bit depth?)
