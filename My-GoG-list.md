@@ -16,7 +16,7 @@
 * Broken Sword 2: Remastered + The Original Game
 * Broken Sword 3: The Sleeping Dragon
 * Broken Sword 4: The Angel of Death ( Secrets of the Ark )
-* Broken Sword: Director's Cut + The Original Game
+* [Broken Sword: Director's Cut + The Original Game] (Broken-Sword-1-Directors-Cut)
 * Chessmaster® 9000
 * Creatures Exodus
 * Descent 3 + Expansion
