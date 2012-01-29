@@ -1,0 +1,28 @@
+* COG10
+    * Installs ok, creates tons of shorcuts:
+        - Battle Isle
+        - Battle Isle - Graphic mode setup
+        - Battle Isle - Background
+        - Battle Isle - Manual
+        - Battle Isle - Quick Ref Card
+        - Battle Isle 2
+        - Battle Isle 2 - Graphic mode setup
+        - Battle Isle 2 - Manual
+        - Battle Isle 2 Scenery
+        - Battle Isle 2 Scenery - Graphic mode setup
+        - Battle Isle 2 Scenery - Manual
+        - Battle Isle 3
+        - Battle Isle 3 - Manual
+        - Battle Isle 3 - Reference Card
+        - Battle Isle: The Desert
+        - Battle Isle: The Desert - Graphic mode setup
+        - Battle Isle: The Moon
+        - Battle Isle: The Moon - Graphic mode setup
+        - Historyline 1914-1918
+        - Historyline 1914-1918 - Graphic mode setup
+        - Historyline 1914-1918 - Manual
+        - Incubation
+        - Editor
+        - Incubation - Manual
+        - Incubation: The Wilderness Mission
+        - Incubation: The Wilderness Mission - Manual
