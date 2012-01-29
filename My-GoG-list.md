@@ -7,7 +7,7 @@
 * Arx Fatalis
 * Baldur's Gate 2 Complete
 * Baldur's Gate: The Original Saga
-* Battle Isle Platinum
+* [Battle Isle Platinum] (Battle-Isle-Platinum)
 * Beneath a Steel Sky (native exists)
 * Betrayal at Krondor Pack
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
