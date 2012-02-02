@@ -46,6 +46,7 @@
 * Gothic 2 Gold Edition
 * Gothic 3
 * Ground Control 2: Operation Exodus SE
+* Guilty Gear X2 #Reload
 * Icewind Dale 2 Complete
 * Icewind Dale Complete
 * In Cold Blood 
