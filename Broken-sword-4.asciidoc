@@ -1,3 +1,8 @@
+* PlayOnLinux
+    - Crashes upon start
+    http://bugs.winehq.org/show_bug.cgi?id=12966
+    The crash seems to be due to wined3d trying to access an already freed surface (see d3d log). It's probably similar to the refcount issue with bug 10758.
+
 * COG10:
     * Installs ok, creates shortcuts:
         - Broken Sword - The Angel of Death [bs4pc.exe]
