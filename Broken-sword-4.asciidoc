@@ -1,0 +1,4 @@
+* COG10:
+    * Installs ok, creates shortcuts:
+        - Broken Sword - The Angel of Death [bs4pc.exe]
+        - Manual                            [Manual.pdf]
