@@ -1,3 +1,7 @@
+* PlayOnLinux
+    - Tested with 1.4-rc2
+    - Seems to work out-of-the-box
+
 * COG10:
 
     * Installs ok, creates shortcuts:
