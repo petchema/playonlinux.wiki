@@ -1,4 +1,4 @@
 * COG10
-    * Installs ok, creates shortcuts:
+    - Installs ok, creates shortcuts:
         - Broken Sword - The Sleeping Dragon [BSTSD.exe]
         - Readme                             [Readme.html]
