@@ -108,5 +108,5 @@
 * Ultima™ 4: Quest of the Avatar
 * Unreal Gold
 * Uru: Complete Chronicles
-* Witcher: Enhanced Edition, The
+* [Witcher: Enhanced Edition, The] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [XIII] (XIII)
