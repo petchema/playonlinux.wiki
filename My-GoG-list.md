@@ -6,7 +6,7 @@
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
 * Arx Fatalis
 * Baldur's Gate 2 Complete
-* Baldur's Gate: The Original Saga
+* [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
 * Beneath a Steel Sky (native exists)
 * Betrayal at Krondor Pack
