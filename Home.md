@@ -1,6 +1,7 @@
 Welcome to my PlayOnLinux GoG scripts wiki!
 
 [GoG games I own (and that I'll try to write scripts for!)] (wiki/My-GoG-list)
+[To Do] (Todo)
 
 Scripts repository:
 
