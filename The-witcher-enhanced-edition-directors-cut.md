@@ -16,3 +16,9 @@
   "RenderTargetLockMode"="textex"
   "UseGLSL"="enabled"
   "VideoMemorySize"="512"
+
+    - Creates shortcuts:
+        * The Witcher Enhanced Edition Director's Cut [launcher.exe]
+        * Manual                                      [manual.pdf]
+        * Readme                                      [readme.rtf]
+
