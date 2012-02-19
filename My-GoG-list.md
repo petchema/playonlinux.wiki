@@ -5,7 +5,7 @@
 * Arcanum: Of Steamworks and Magick Obscura
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
 * Arx Fatalis
-* Baldur's Gate 2 Complete
+* [Baldur's Gate 2 Complete] (Baldurs-Gate-2)
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
 * Beneath a Steel Sky (native exists)
