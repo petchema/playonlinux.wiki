@@ -5,7 +5,13 @@
     - DDV, Enhanced Edition => crash (could not find gdiplus.dll that the script is supposed to install)
 
 * COG10:
-    - Install ok, needs DX9 (modern), Microsoft Visual C++ 2005 redist, optim registry:
+    - Install ok, needs DX9 (modern), Microsoft Visual C++ 2005 redist, creates shortcuts:
+        * The Witcher Enhanced Edition Director's Cut [launcher.exe]
+        * Manual                                      [manual.pdf]
+        * Readme                                      [readme.rtf]
+
+
+    - optim registry (all defaults those days):
 
       REGEDIT4
       
@@ -16,9 +22,4 @@
       "RenderTargetLockMode"="textex"
       "UseGLSL"="enabled"
       "VideoMemorySize"="512"
-
-    - Creates shortcuts:
-        * The Witcher Enhanced Edition Director's Cut [launcher.exe]
-        * Manual                                      [manual.pdf]
-        * Readme                                      [readme.rtf]
 
