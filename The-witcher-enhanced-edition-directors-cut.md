@@ -7,15 +7,15 @@
 * COG10:
     - Install ok, needs DX9 (modern), Microsoft Visual C++ 2005 redist, optim registry:
 
-  REGEDIT4
-  
-  [HKEY_CURRENT_USER\Software\Wine\Direct3D]
-  "DirectDrawRender"="opengl"
-  "OffscreenRenderingMode"="fbo"
-  "PixelShaderMode"="enabled"
-  "RenderTargetLockMode"="textex"
-  "UseGLSL"="enabled"
-  "VideoMemorySize"="512"
+      REGEDIT4
+      
+      [HKEY_CURRENT_USER\Software\Wine\Direct3D]
+      "DirectDrawRender"="opengl"
+      "OffscreenRenderingMode"="fbo"
+      "PixelShaderMode"="enabled"
+      "RenderTargetLockMode"="textex"
+      "UseGLSL"="enabled"
+      "VideoMemorySize"="512"
 
     - Creates shortcuts:
         * The Witcher Enhanced Edition Director's Cut [launcher.exe]
