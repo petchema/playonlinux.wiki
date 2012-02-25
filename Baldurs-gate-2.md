@@ -8,5 +8,5 @@
         * Config           [BGConfig.exe]
         * Manual           [manual.pdf]
         * Readme           [Readme.txt]
-        * Readme Addon     [Readme_totsc.txt]
+        * Readme Addon     [Readme_totsc.txt ? not found, probably Readme_addon.txt]
 
