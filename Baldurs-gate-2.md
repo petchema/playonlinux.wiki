@@ -1,5 +1,7 @@
 * PlayOnLinux:
     - (non GOG specific) Script exists: http://www.playonlinux.com/repository/?script=770
+    - Creates a shortcut to [baldur.exe], which is not the same as any created under COG10
+    - Seems to work
 
 * COG10:
     - Installs ok, creates shortcuts:
