@@ -56,7 +56,7 @@
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
 * Jagged Alliance 2
 * Journeyman Project 2, The
-* Lands of Lore™ 1+2
+* Lands of Lore™ 1+2 (dosbox)
 * [Last Express, The (done, dosbox)] (The-Last-Express)
 * Little Big Adventure (Relentless: Twinsen's Adventure) (dosbox)
 * Little Big Adventure 2 (Twinsen's Odyssey) (dosbox)
