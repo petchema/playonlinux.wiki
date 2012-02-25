@@ -58,8 +58,8 @@
 * Journeyman Project 2, The
 * Lands of Lore™ 1+2
 * [Last Express, The (done, dosbox)] (The-Last-Express)
-* Little Big Adventure (Relentless: Twinsen's Adventure)
-* Little Big Adventure 2 (Twinsen's Odyssey)
+* Little Big Adventure (Relentless: Twinsen's Adventure) (dosbox)
+* Little Big Adventure 2 (Twinsen's Odyssey) (dosbox)
 * [Longest Journey, The] (The-Longest-Journey)
 * Lure of the Temptress
 * Master of Orion 1+2
