@@ -78,7 +78,7 @@
 * Realms of Arkania 3 (dosbox)
 * Realms of the Haunting
 * Redneck Rampage Collection
-* Riven: The Sequel to Myst
+* [Riven: The Sequel to Myst] (Riven)
 * Runaway: A Road Adventure
 * Sacred Gold
 * Sacrifice
