@@ -50,7 +50,7 @@
 * Icewind Dale 2 Complete
 * Icewind Dale Complete
 * In Cold Blood 
-* [Incoming + Incoming Forces] (Incoming-Incoming-Forces)
+* [Incoming + Incoming Forces done)] (Incoming-Incoming-Forces)
 * Incredible Machine Mega Pack, The
 * [Iron Storm (done)] (Iron-Storm)
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
@@ -64,7 +64,7 @@
 * Lure of the Temptress
 * Master of Orion 1+2
 * Might and Magic® 6-pack: Limited Edition
-* Moto Racer
+* [Moto Racer] (Moto-Racer)
 * Neverwinter Nights: Diamond Edition
 * [Nox™ (done)] (Nox)
 * Oddworld: Abe's Exoddus
