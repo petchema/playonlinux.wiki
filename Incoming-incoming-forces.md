@@ -21,6 +21,7 @@ worth documenting and installing them separately.
         err:seh:raise_exception Unhandled exception code c0000005 flags 0 addr 0x7e07cea3
 
         * Need vcrun2008
+        * Does not exit with 0 exitcode
 
     * COG10
         * Installs ok, creates shortcuts for
