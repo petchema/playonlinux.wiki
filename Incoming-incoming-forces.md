@@ -10,7 +10,11 @@ worth documenting and installing them separately.
         * visual glitch (no textures) with Wine 1.3.21 (fix between 1.3.30 and 1.3.34)
         * exit with an exitcode != 0 or stay stuck on exit
         * Some slightly looping sounds, not fixed by native dsound (to confirm)
-        * Test with 1.4-rc5: lock up at first intro screen!
+        * Test with 1.2.3: immediate crash
+        * Test with 1.3.6: black screen, gray patch in place of logo then immediately back to desktop
+        * Test with 1.3.23, 1.3.26, 1.3.28, 1.3.30: black screen, gray patch in place of the logo
+        * Test with 1.3.34: black screen
+        * Test with 1.3.35, 1.3.36, 1.3.37, 1.4-rc3, 1.4-rc4, 1.4-rc5: lock up at first intro screen!
 
     * COG10
         * Installs ok, creates shortcuts for
