@@ -20,6 +20,7 @@ worth documenting and installing them separately.
         wine: Unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z called at address 0x7b83b352 (thread 0023), starting debugger...
         err:seh:raise_exception Unhandled exception code c0000005 flags 0 addr 0x7e07cea3
 
+        * Need vcrun2008
 
     * COG10
         * Installs ok, creates shortcuts for
