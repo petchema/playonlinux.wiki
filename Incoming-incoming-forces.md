@@ -10,6 +10,7 @@ worth documenting and installing them separately.
         * visual glitch (no textures) with Wine 1.3.21 (fix between 1.3.30 and 1.3.34)
         * exit with an exitcode != 0 or stay stuck on exit
         * Some slightly looping sounds, not fixed by native dsound (to confirm)
+        * Test with 1.4-rc5: lock up at first intro screen!
 
     * COG10
         * Installs ok, creates shortcuts for
