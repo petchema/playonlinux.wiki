@@ -64,7 +64,7 @@
 * Lure of the Temptress
 * Master of Orion 1+2
 * Might and Magic® 6-pack: Limited Edition
-* [Moto Racer] (Moto-Racer)
+* [Moto Racer (done)] (Moto-Racer)
 * Neverwinter Nights: Diamond Edition
 * [Nox™ (done)] (Nox)
 * Oddworld: Abe's Exoddus
