@@ -61,7 +61,7 @@
 * Little Big Adventure (Relentless: Twinsen's Adventure) (dosbox)
 * Little Big Adventure 2 (Twinsen's Odyssey) (dosbox)
 * [Longest Journey, The] (The-Longest-Journey)
-* Lure of the Temptress
+* [Lure of the Temptress (scummvm)] (Lure-Of-The-Temptress)
 * Master of Orion 1+2
 * Might and Magic® 6-pack: Limited Edition
 * [Moto Racer (done)] (Moto-Racer)
