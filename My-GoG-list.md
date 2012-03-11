@@ -28,7 +28,7 @@
 * Duke Nukem: Manhattan Project
 * [Dungeon Keeper™ 2 (done)] (Dungeon-Keeper-2)
 * Dungeons & Dragons: Dragonshard
-* Earthworm Jim 1 + 2
+* Earthworm Jim 1 + 2 (dosbox)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
 * [Enclave (done)] (Enclave)
 * [Fallout (done)] (Fallout)
