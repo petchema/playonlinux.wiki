@@ -16,6 +16,7 @@ Useful links:
 * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
 * [COG10 compatiblity database] (http://www.codeweavers.com/compatibility/search/)
+* [Link Parsing Utility] (http://tzworks.net/prototype_page.php?proto_id=11)
 * [Steam games on Linux] (http://www.steamgamesonlinux.com/)
 * http://www.gog.com/en/forum/general/gog_games_that_are_working_fine_with_linux_wine
 * http://www.gog.com/en/forum/general/dosbox_tips
