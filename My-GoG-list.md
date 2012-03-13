@@ -12,7 +12,7 @@
 * Betrayal at Krondor Pack
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
 * Blood (One Unit Whole Blood) (dosbox)
-* [BloodRayne (done)] (BloodRayne)
+* [BloodRayne (wip)] (BloodRayne)
 * [Broken Sword 2: Remastered + The Original Game (done)] (Broken-Sword-2-Directors-Cut)
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
