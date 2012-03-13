@@ -2,6 +2,7 @@
     - Tested with 1.4
     - Renamed video/Cutscene.exe to video/Cutscene.disabled
     - Need mouse fullscreen grab
+    - OpenGL renderer doesn't work; 'export __GL_ExtensionStringVersion=17700' ? http://web.archiveorange.com/archive/v/4bLdgaWPls27itezqYZN
 
 * COG 10:
     - Installs ok, creates shortcuts:
