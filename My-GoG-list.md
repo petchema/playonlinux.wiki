@@ -97,7 +97,7 @@
 * Syberia
 * Syberia 2
 * Syndicate™ (dosbox)
-* [Teenagent] (Teenagent)
+* Teenagent (dosbox)
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
 * Tex Murphy: Under a Killing Moon (dosbox)
 * Tom Clancy's Ghost Recon®
