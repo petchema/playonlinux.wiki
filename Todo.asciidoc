@@ -6,6 +6,7 @@
 * Some Windows/DOS programs insist on having double quotes in their parameters, handling parameters
   like an Unix shell would does not always cut it
 
+* Wine versions management: add a "remove unused versions" button
 
 Relative path rm containing joker(s):
 
