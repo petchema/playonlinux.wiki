@@ -8,6 +8,7 @@
     * Found the first "canyon" chapter, and indeed everything is black but the sky... No solution so far :((
           - Expected result: http://xiii.opaquit.com/view_savegame.php?savegame=06_06
           - Instead I get: http://ks369561.kimsufi.com/~petchema/gfx/xiii-canyon1.jpg
+    * Reported as Bug #30194
 * COG10
     * Installs ok, creates shortcuts:
         - XIII    [system\xiii.exe]
