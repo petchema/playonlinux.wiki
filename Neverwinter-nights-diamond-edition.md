@@ -7,7 +7,7 @@
     - Tested with Wine 1.5.0, 1.4, 1.3.34, 1.3.30, 1.3.28:
         - After the introduction videos, I get a black screen with just a (hand) mouse pointer
 
-    - Tested with 1.3.23, 1.3.26:
+    - Tested with 1.3.23, 1.3.26, 1.3.27-rawinput2:
         - After the introduction videos, I get the logo, and when clicking on it the menu appears
 
 * COG10:
