@@ -12,3 +12,4 @@
         * Readme                             [readme.txt]
         * Readme (Hordes of the Underdark)   [HotUreadme.txt]
         * Readme (Shadows of Undrentide)     [SoUreadme.txt]
+    - Seems to work just fine, videos, game,...
