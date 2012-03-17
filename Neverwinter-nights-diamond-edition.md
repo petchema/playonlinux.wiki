@@ -3,6 +3,10 @@
 
 * GOG version is actually version 169
 
+* PlayOnLinux
+    - Tested with Wine 1.5.0
+    - After the introduction videos, I get a black screen with just a (hand) mouse pointer
+
 * COG10:
     - Installs ok, creates shortcuts:
         * Neverwinter Nights Diamond Edition [nwn.exe]
