@@ -10,6 +10,8 @@
     - Tested with 1.3.23, 1.3.26, 1.3.27-rawinput2:
         - After the introduction videos, I get the logo, and when clicking on it the menu appears
 
+    - Known issue it seems: http://bugs.winehq.org/show_bug.cgi?id=28869
+
 * COG10:
     - Installs ok, creates shortcuts:
         * Neverwinter Nights Diamond Edition [nwn.exe]
