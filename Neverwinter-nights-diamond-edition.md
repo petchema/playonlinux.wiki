@@ -1,0 +1,14 @@
+* There's a native Linux client, but there's so many different installation instructions, I'm lost:
+    - http://social.bioware.com/forum/1/topic/187/index/4643217
+
+* GOG version is actually version 169
+
+* COG10:
+    - Installs ok, creates shortcuts:
+        * Neverwinter Nights Diamond Edition [nwn.exe]
+        * Manual                             [NWN_OnlineManual.pdf]
+        * Manual (Hordes of the Underdark)   [NWNHordes_Manual.pdf]
+        * Manual (Shadows of Undrentide)     [NWN_SoU_OnlineManual.pdf]
+        * Readme                             [readme.txt]
+        * Readme (Hordes of the Underdark)   [HotUreadme.txt]
+        * Readme (Shadows of Undrentide)     [SoUreadme.txt]
