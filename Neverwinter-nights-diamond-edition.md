@@ -5,7 +5,10 @@
 
 * PlayOnLinux
     - Tested with Wine 1.5.0, 1.4
-    - After the introduction videos, I get a black screen with just a (hand) mouse pointer
+        - After the introduction videos, I get a black screen with just a (hand) mouse pointer
+
+    - Tested with 1.3.23:
+        - After the introduction videos, I get the logo, and when clicking on it the menu appears
 
 * COG10:
     - Installs ok, creates shortcuts:
