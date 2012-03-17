@@ -4,7 +4,7 @@
 * GOG version is actually version 169
 
 * PlayOnLinux
-    - Tested with Wine 1.5.0, 1.4, 1.3.34, 1.3.30
+    - Tested with Wine 1.5.0, 1.4, 1.3.34, 1.3.30, 1.3.28:
         - After the introduction videos, I get a black screen with just a (hand) mouse pointer
 
     - Tested with 1.3.23, 1.3.26:
