@@ -8,6 +8,8 @@
 
 * Wine versions management: add a "remove unused versions" button
 
+* Problem with RequiredVersion and AdvisedVersion: old versions of POL/POM don't care about those directives.
+
 Relative path rm containing joker(s):
 
     $ rgrep 'rm\(\s\+-\w\+\)*\s\+\([?*]\|[^-"'"'"'$/].*[?*]\|["'"'"']\([?*]\|[^$/].*[?*]\)\)' ~/.PlayOnLinux/PlayOnLinuxData|wc -l
