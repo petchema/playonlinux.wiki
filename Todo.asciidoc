@@ -10,6 +10,8 @@
 
 * Problem with RequiredVersion and AdvisedVersion: old versions of POL/POM don't care about those directives.
 
+* Add POL_Shortcut_Documentation to syntax colorizer and documentation
+
 Relative path rm containing joker(s):
 
     $ rgrep 'rm\(\s\+-\w\+\)*\s\+\([?*]\|[^-"'"'"'$/].*[?*]\|["'"'"']\([?*]\|[^$/].*[?*]\)\)' ~/.PlayOnLinux/PlayOnLinuxData|wc -l
