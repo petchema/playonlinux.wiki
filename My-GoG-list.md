@@ -87,7 +87,7 @@
 * [Shadowgrounds (done)] (Shadowgrounds)
 * Sid Meier's Alpha Centauri™
 * SimCity 2000™ Special Edition
-* Simon the Sorcerer
+* [Simon the Sorcerer (scummvm)] (Simon-The-Sorcerer)
 * Simon the Sorcerer 2
 * Space Quest 4+5+6 
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
