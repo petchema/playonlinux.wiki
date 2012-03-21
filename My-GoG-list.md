@@ -85,6 +85,7 @@
 * [Sanitarium (done)] (Sanitarium)
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [Shadowgrounds (done)] (Shadowgrounds)
+* Sherlock Holmes: Secret of the Silver Earring
 * Sid Meier's Alpha Centauri™
 * SimCity 2000™ Special Edition
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
