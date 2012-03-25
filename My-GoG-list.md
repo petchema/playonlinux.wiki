@@ -37,7 +37,7 @@
 * [Feeble Files, The (done, scummvm)] (The-Feeble-Files)
 * [FlatOut (done)] (Flatout)
 * [Forgotten Realms: Demon Stone (done)] (Forgotten-Realms-Demon-Stone)
-* Freespace 2
+* [Freespace 2] (Freespace-2)
 * Gabriel Knight 2: The Beast Within
 * Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
 * Gabriel Knight: Sins of the Fathers (dosbox)
