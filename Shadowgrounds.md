@@ -2,6 +2,8 @@ Native demo http://demofiles.linuxgamepublishing.com/shadowgrounds/shadowgrounds
 
 * PlayOnLinux
     * Need to install WMP10
+    * 1.5.0: sometimes crashes when displaying map (Tab key)
+        - Workaround: WINEDEBUG=warn+heap http://bugs.winehq.org/show_bug.cgi?id=26407
     * Lots of crashes with 1.3.35 - pattern in flashlight (intentional?),
         and flashlight goes thru obstacles (probably not intentional)
     * Crashes with 1.3.34-vertex-blending
