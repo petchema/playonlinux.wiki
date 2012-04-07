@@ -12,6 +12,8 @@
 
 * Add POL_Shortcut_Documentation to syntax colorizer and documentation
 
+* Remove "El Foro" from spanish version of the site
+
 Relative path rm containing joker(s):
 
     $ rgrep 'rm\(\s\+-\w\+\)*\s\+\([?*]\|[^-"'"'"'$/].*[?*]\|["'"'"']\([?*]\|[^$/].*[?*]\)\)' ~/.PlayOnLinux/PlayOnLinuxData|wc -l
