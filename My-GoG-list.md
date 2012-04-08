@@ -67,7 +67,7 @@
 * [Moto Racer (done)] (Moto-Racer)
 * [Neverwinter Nights: Diamond Edition (done, native exists)] (Neverwinter-Nights-Diamond-Edition)
 * [Nox™ (done)] (Nox)
-* Oddworld: Abe's Exoddus
+* [Oddworld: Abe's Exoddus] (Oddworld-Abes-Exoddus)
 * Oddworld: Abe's Oddysee
 * [Outcast (done)] (Outcast)
 * [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
