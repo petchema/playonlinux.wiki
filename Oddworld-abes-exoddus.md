@@ -7,6 +7,6 @@
     - d3dx9 no longer needed, only direct draw renderer "gdi" matters
 * COG10:
     - Installs ok, creates shortcuts:
-        * Abe's Oddysee [AbeWin.exe]
+        * Abe's Exoddus [Exoddus.exe]
         * Manual        [manual.pdf]
         * Readme        [README.TXT]
