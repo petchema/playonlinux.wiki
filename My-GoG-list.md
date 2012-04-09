@@ -73,7 +73,7 @@
 * [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
-* [Prince of Persia®: The Sands of Time] (Prince-Of-Persia-The-Sands-Of-Time)
+* [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * Psychonauts
 * Realms of Arkania 3 (dosbox)
 * Realms of the Haunting
