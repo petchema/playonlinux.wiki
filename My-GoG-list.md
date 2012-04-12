@@ -1,6 +1,7 @@
 * [Advent Rising (done)](Advent-Rising)
 * [Age of Wonders 3: Shadow Magic (done)](Age-of-Wonders-3-Shadow-Magic)
 * Alone in the Dark 1+2+3 (dosbox)
+* Anachronox
 * Another World: 15th Anniversary Edition
 * Arcanum: Of Steamworks and Magick Obscura
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
@@ -21,6 +22,7 @@
 * Creatures Exodus
 * Descent 3 + Expansion
 * Desperados: Wanted Dead or Alive
+* Deus Ex™ GOTY Edition
 * [Divine Divinity (done)] (Divine-Divinity)
 * Dragonsphere
 * Dream Pinball 3D
@@ -101,6 +103,7 @@
 * Teenagent (dosbox)
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
 * Tex Murphy: Under a Killing Moon (dosbox)
+* Theme Hospital
 * Tom Clancy's Ghost Recon®
 * Treasure Adventure Game
 * [Two Worlds (done)] (Two-Worlds)
