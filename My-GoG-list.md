@@ -35,6 +35,7 @@
 * [Enclave (done)] (Enclave)
 * [Fallout (done)] (Fallout)
 * [Fallout 2 (done)] (Fallout-2)
+* Fallout Tactics
 * [Far Cry® (done)] (Far-Cry)
 * [Feeble Files, The (done, scummvm)] (The-Feeble-Files)
 * [FlatOut (done)] (Flatout)
@@ -58,13 +59,16 @@
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
 * Jagged Alliance 2
 * Journeyman Project 2, The
+* Kingpin: Life of Crime
 * Lands of Lore™ 1+2 (dosbox)
 * [Last Express, The (done, dosbox)] (The-Last-Express)
+* Lionheart: Legacy of the Crusader
 * Little Big Adventure (Relentless: Twinsen's Adventure) (dosbox)
 * Little Big Adventure 2 (Twinsen's Odyssey) (dosbox)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Lure of the Temptress (done, scummvm)] (Lure-Of-The-Temptress)
 * Master of Orion 1+2
+* MDK 2
 * Might and Magic® 6-pack: Limited Edition
 * [Moto Racer (done)] (Moto-Racer)
 * [Neverwinter Nights: Diamond Edition (done, native exists)] (Neverwinter-Nights-Diamond-Edition)
@@ -85,6 +89,7 @@
 * Sacred Gold
 * Sacrifice
 * [Sanitarium (done)] (Sanitarium)
+* Screamer
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [Shadowgrounds (wip)] (Shadowgrounds)
 * Sherlock Holmes: Secret of the Silver Earring
