@@ -58,7 +58,7 @@
 * [Iron Storm (done)] (Iron-Storm)
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
 * Jagged Alliance 2
-* Journeyman Project 2, The
+* [Journeyman Project 2, The] (The-Journeyman-Project-2)
 * Kingpin: Life of Crime
 * Lands of Lore™ 1+2 (dosbox)
 * [Last Express, The (done, dosbox)] (The-Last-Express)
