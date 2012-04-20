@@ -83,7 +83,7 @@
 * Psychonauts
 * Realms of Arkania 3 (dosbox)
 * Realms of the Haunting
-* [Redneck Rampage Collection (dosbox)] (Redneck-Rampage)
+* [Redneck Rampage Collection (dosbox, done)] (Redneck-Rampage)
 * [Riven: The Sequel to Myst (done)] (Riven)
 * Runaway: A Road Adventure
 * Sacred Gold
