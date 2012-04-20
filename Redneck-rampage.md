@@ -1,0 +1,18 @@
+* COG10:
+    - Install ok, creates shortcuts:
+        * Redneck Rampage                                 [dosbox.exe -conf dosboxRR.conf -noconsole -c "exit"]
+        * Redneck Rampage - Manual                        [Redneck Rampage\Manual.pdf]
+        * Redneck Rampage - Readme                        [Redneck Rampage\readme.TXT]
+        * Redneck Rampage - Setup                         [dosbox.exe -conf dosboxRR_setup.conf -noconsole]
+        * Redneck Rampage - Start HOST game               [dosbox.exe -conf dosboxRR_server.conf -noconsole]
+        * Redneck Rampage - Start CLIENT game             [dosbox.exe -conf dosboxRR_client.conf -noconsole]
+        * Suckin' Grits on Route 66                       [dosbox.exe -conf dosbox66.conf -noconsole -c "exit"]
+        * Suckin' Grits on Route 66 - Readme Route66      [Redneck Rampage\ROUTE66.TXT]
+        * Suckin' Grits on ROute 66 - Setup               [dosbox.exe -conf dosbox66_setup.conf -noconsole]
+        * Suckin' Grits on Route 66 - Start HOST game     [dosbox.exe -conf dosbox66_server.conf -noconsole]
+        * Suckin' Grits on Route 66 - Start CLIENT game   [dosbox.exe -conf dosbox66_client.conf -noconsole]
+        * Redneck Rampage Rides Again                     [dosbox.exe -conf dosboxRA.conf -noconsole -c "exit"]
+        * Redneck Rampage Rides Again - Setup             [dosbox.exe -conf dosboxRA_setup.conf -noconsole]
+        * Redneck Rampage Rides Again - Readme            [Redneck Rides Again\readme.TXT]
+        * Redneck Rampage Rides Again - Start HOST game   [dosbox.exe -conf dosboxRA_server.conf -noconsole]
+        * Redneck Rampage Rides Again - Start CLIENT game [dosbox.exe -conf dosboxRA_client.conf -noconsole]
