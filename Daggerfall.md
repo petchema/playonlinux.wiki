@@ -1,8 +1,8 @@
-* Eye of Argonia: http://theelderscrolls.wiwiland.net/?title=Daggerfall_:_EyeOfArgonia
+* Eye of Argonia: http://theelderscrolls.wiwiland.net/?title=Daggerfall_:_EyeOfArgonia (configurator ?)
 * ArchLinux packaging: https://aur.archlinux.org/packages.php?ID=50316
-    * http://download.narechk.net/dos32a-912-bin.zip
+    * http://download.narechk.net/dos32a-912-bin.zip Improved DOS Extender
     * http://www.uesp.net/dagger/files/addquest.zip Daggerfall : Patch CompUSA
-    * http://www.uesp.net/dagger/files/fixsa175.zip
+    * http://www.uesp.net/dagger/files/fixsa175.zip Utility to fix corrupted gamesaves (configurator ?)
 
 ***
 
