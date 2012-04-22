@@ -82,7 +82,7 @@
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * Psychonauts
 * Realms of Arkania 3 (dosbox)
-* Realms of the Haunting
+* [Realms of the Haunting (dosbox)] (Realms-Of-The-Haunting)
 * [Redneck Rampage Collection (dosbox, done)] (Redneck-Rampage)
 * [Riven: The Sequel to Myst (done)] (Riven)
 * Runaway: A Road Adventure
