@@ -35,7 +35,7 @@
 * [Enclave (done)] (Enclave)
 * [Fallout (done)] (Fallout)
 * [Fallout 2 (done)] (Fallout-2)
-* Fallout Tactics
+* [Fallout Tactics] (Fallout-Tactics)
 * [Far Cry® (done)] (Far-Cry)
 * [Feeble Files, The (done, scummvm)] (The-Feeble-Files)
 * [FlatOut (done)] (Flatout)
