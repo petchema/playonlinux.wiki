@@ -20,6 +20,8 @@
 * [Broken Sword: Director's Cut + The Original Game (done)] (Broken-Sword-1-Directors-Cut)
 * Chessmaster® 9000
 * Creatures Exodus
+* Dark Fall: The Journal
+* Dark Fall 2: Lights Out
 * Descent 3 + Expansion
 * Desperados: Wanted Dead or Alive
 * Deus Ex™ GOTY Edition
@@ -71,6 +73,7 @@
 * MDK 2
 * Might and Magic® 6-pack: Limited Edition
 * [Moto Racer (done)] (Moto-Racer)
+* Nations Gold Edition, The 
 * [Neverwinter Nights: Diamond Edition (done, native exists)] (Neverwinter-Nights-Diamond-Edition)
 * [Nox™ (done)] (Nox)
 * [Oddworld: Abe's Exoddus (done)] (Oddworld-Abes-Exoddus)
@@ -97,6 +100,7 @@
 * SimCity 2000™ Special Edition
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
 * Simon the Sorcerer 2
+* Soulbringer
 * Space Quest 4+5+6 
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [Starflight™ 1+2 (done, dosbox)] (Starflight-1-2)
