@@ -1,3 +1,7 @@
+* PlayOnLinux 4.0.18-dev
+    - Tested with 1.4-dos_support_0.3
+    - Both games want to be run from root directory
+
 * COG10:
     - Installs ok, creates shortcuts:
         * Earthworm Jim                         [Earthworm Jim\gogwrap.exe GOGEARTHWORMJIM1]
