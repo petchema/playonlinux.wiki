@@ -1,6 +1,10 @@
 * AppDB
     - Incubation rated Platinum under 1.3.26 http://appdb.winehq.org/objectManager.php?sClass=version&iId=24240
 * PlayOnLinux
+    - Tested with 1.5.2
+    * Incubation
+        - No sound during introduction
+        - According to http://appdb.winehq.org/objectManager.php?sClass=version&iId=24240 there must be a CD Audio in drive (real or emulated) to get sound in cutscenes. Tried with one in real drive to no effect.
     - Tested with 1.4-rc1
     * Battle Isle 3
         - "CDROM not in drive, please insert first CD"
