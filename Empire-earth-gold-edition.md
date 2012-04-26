@@ -1,7 +1,7 @@
 * PlayOnLinux
 
     * Manage to start with d3dx9, directmusic, vcrun6
-    * Very slow/erratic mouse, mouse pointer leaving garbage
+    * Very slow/erratic mouse, mouse pointer leaving garbage http://bugs.winehq.org/show_bug.cgi?id=13351
     * X server crashes! :( (not detected at first...weird)
 
 * COG10
