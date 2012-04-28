@@ -2,6 +2,7 @@
 
 From my understanding:
 - Lots of official info: http://www.sierrahelp.com/Games/GabrielKnight/GK1Help.html
+- ...and patches: http://www.sierrahelp.com/Patches-Updates/Patches-Updates-Games/GabrielKnightSeriesUpdates.html
 - More unofficial: http://gkpatches.vogons.zetafleet.com/
 - GOG, as usual, provides the game to the latest official patch level, or 1.0a (1.0b?)
 - They do not patch it using "NeverRisingSun", or NRS patch: 
