@@ -1,6 +1,7 @@
 (DOSBox)
 From my understanding:
 - Lots of official info: http://www.sierrahelp.com/Games/GabrielKnight/GK1Help.html
+- More unofficial: http://gkpatches.vogons.zetafleet.com/
 - GOG, as usual, provides the game to the latest official patch level, or 1.0a (1.0b?)
 - They do not patch it using "NeverRisingSun", or NRS patch: 
     - This patch seems to do more bad than good for "Day 5" lockup problem: http://vogons.zetafleet.com/viewtopic.php?t=31736
