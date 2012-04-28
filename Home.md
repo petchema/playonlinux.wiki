@@ -21,4 +21,5 @@ Useful links:
 * http://www.gog.com/en/forum/general/gog_games_that_are_working_fine_with_linux_wine
 * http://www.gog.com/en/forum/general/dosbox_tips
 * http://www.gog.com/en/forum/general/gog_games_that_runs_on_linux
+* VOGONS (very old games on new systems) forums: http://vogons.zetafleet.com/
 
