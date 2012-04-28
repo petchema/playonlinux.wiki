@@ -1,4 +1,9 @@
 (DOSBox)
+From my understanding:
+- GOG, as usual, provides the game to the latest official patch level, or 1.0a (1.0b?)
+- They do not patch it using "NeverRisingSun", or NRS patch; 
+    - This patch seems to do more bad than good for "Day 5" lockup problem: http://vogons.zetafleet.com/viewtopic.php?t=31736
+    - Under DOSBox it seems the problem can better be avoided by lowering cycles as low as 6000
 
 * COG10:
     - Installs ok, creates shortcuts:
