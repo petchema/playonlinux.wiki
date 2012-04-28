@@ -1,4 +1,5 @@
 (DOSBox)
+
 From my understanding:
 - Lots of official info: http://www.sierrahelp.com/Games/GabrielKnight/GK1Help.html
 - More unofficial: http://gkpatches.vogons.zetafleet.com/
