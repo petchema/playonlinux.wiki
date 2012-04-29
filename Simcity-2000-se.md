@@ -1,5 +1,11 @@
 (DOSBox)
 
+* PlayOnLinux 4.0.18
+    - Tested with Wine 1.4-dos_support_0.4
+    - Expect CDROM in D:\
+    - Internal MIDI synthesis sounds better than external to my ears
+    - Game lockups when leaving; No solution for now
+
 * COG10:
     - Installs ok, creates shortcuts:
         * SimCity 2000 Special Edition [loader.exe GOGSIMCITY2000]
