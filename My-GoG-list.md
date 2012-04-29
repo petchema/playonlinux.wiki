@@ -1,6 +1,6 @@
 * [Advent Rising (done)](Advent-Rising)
 * [Age of Wonders 3: Shadow Magic (done)](Age-of-Wonders-3-Shadow-Magic)
-* Alone in the Dark 1+2+3 (dosbox)
+* Alone in the Dark 1+2+3
 * Anachronox
 * Another World: 15th Anniversary Edition
 * Arcanum: Of Steamworks and Magick Obscura
@@ -12,7 +12,7 @@
 * Beneath a Steel Sky (native exists)
 * Betrayal at Krondor Pack
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
-* Blood (One Unit Whole Blood) (dosbox)
+* Blood (One Unit Whole Blood)
 * [BloodRayne (wip)] (BloodRayne)
 * [Broken Sword 2: Remastered + The Original Game (done)] (Broken-Sword-2-Directors-Cut)
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
@@ -45,7 +45,7 @@
 * [Freespace 2 (done)] (Freespace-2)
 * Gabriel Knight 2: The Beast Within
 * Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
-* [Gabriel Knight: Sins of the Fathers (dosbox,done)] (Gabriel-Knight-1)
+* [Gabriel Knight: Sins of the Fathers (done)] (Gabriel-Knight-1)
 * [Giants: Citizen Kabuto (done)] (Giants-Citizen-Kabuto)
 * Gobliiins pack
 * Gothic 2 Gold Edition
@@ -62,11 +62,11 @@
 * Jagged Alliance 2
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * Kingpin: Life of Crime
-* Lands of Lore™ 1+2 (dosbox)
-* [Last Express, The (done, dosbox)] (The-Last-Express)
+* Lands of Lore™ 1+2
+* [Last Express, The (done)] (The-Last-Express)
 * Lionheart: Legacy of the Crusader
-* Little Big Adventure (Relentless: Twinsen's Adventure) (dosbox)
-* Little Big Adventure 2 (Twinsen's Odyssey) (dosbox)
+* Little Big Adventure (Relentless: Twinsen's Adventure)
+* Little Big Adventure 2 (Twinsen's Odyssey)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Lure of the Temptress (done, scummvm)] (Lure-Of-The-Temptress)
 * Master of Orion 1+2
@@ -84,9 +84,9 @@
 * Populous™ 2: Trials of the Olympian Gods
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * Psychonauts
-* Realms of Arkania 3 (dosbox)
-* [Realms of the Haunting (dosbox, done)] (Realms-Of-The-Haunting)
-* [Redneck Rampage Collection (dosbox, done)] (Redneck-Rampage)
+* Realms of Arkania 3
+* [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
+* [Redneck Rampage Collection (done)] (Redneck-Rampage)
 * [Riven: The Sequel to Myst (done)] (Riven)
 * Runaway: A Road Adventure
 * Sacred Gold
@@ -97,21 +97,21 @@
 * [Shadowgrounds (wip)] (Shadowgrounds)
 * Sherlock Holmes: Secret of the Silver Earring
 * Sid Meier's Alpha Centauri™
-* [SimCity 2000™ Special Edition (done, dosbox)] (Simcity-2000-Se)
+* [SimCity 2000™ Special Edition (done)] (Simcity-2000-Se)
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
 * Simon the Sorcerer 2
 * Soulbringer
 * Space Quest 4+5+6 
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
-* [Starflight™ 1+2 (done, dosbox)] (Starflight-1-2)
+* [Starflight™ 1+2 (done)] (Starflight-1-2)
 * Still Life
 * Stonekeep
 * Syberia
 * Syberia 2
-* Syndicate™ (dosbox)
-* Teenagent (dosbox)
+* Syndicate™
+* Teenagent
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
-* Tex Murphy: Under a Killing Moon (dosbox)
+* Tex Murphy: Under a Killing Moon
 * Theme Hospital
 * Tom Clancy's Ghost Recon®
 * Treasure Adventure Game
