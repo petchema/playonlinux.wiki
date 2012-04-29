@@ -51,7 +51,7 @@
 * Gothic 2 Gold Edition
 * Gothic 3
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
-* [Guilty Gear X2 #Reload] (Guilty-Gear-X2)
+* [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
 * Icewind Dale 2 Complete
 * Icewind Dale Complete
 * In Cold Blood 
