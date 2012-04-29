@@ -97,7 +97,7 @@
 * [Shadowgrounds (wip)] (Shadowgrounds)
 * Sherlock Holmes: Secret of the Silver Earring
 * Sid Meier's Alpha Centauri™
-* [SimCity 2000™ Special Edition (dosbox)] (Simcity-2000-Se)
+* [SimCity 2000™ Special Edition (done, dosbox)] (Simcity-2000-Se)
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
 * Simon the Sorcerer 2
 * Soulbringer
