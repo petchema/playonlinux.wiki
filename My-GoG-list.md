@@ -65,7 +65,7 @@
 * Lands of Lore™ 1+2
 * [Last Express, The (done)] (The-Last-Express)
 * Lionheart: Legacy of the Crusader
-* Little Big Adventure (Relentless: Twinsen's Adventure)
+* [Little Big Adventure (Relentless: Twinsen's Adventure)] (Little-Big-Adventure)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Lure of the Temptress (done, scummvm)] (Lure-Of-The-Temptress)
