@@ -88,7 +88,7 @@
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
 * [Redneck Rampage Collection (done)] (Redneck-Rampage)
 * [Riven: The Sequel to Myst (done)] (Riven)
-* Runaway: A Road Adventure
+* [Runaway: A Road Adventure] (Runaway-A-Road-Adventure)
 * Sacred Gold
 * Sacrifice
 * [Sanitarium (done)] (Sanitarium)
