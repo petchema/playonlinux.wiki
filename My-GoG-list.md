@@ -20,7 +20,7 @@
 * [Broken Sword: Director's Cut + The Original Game (done)] (Broken-Sword-1-Directors-Cut)
 * Chessmaster® 9000
 * Creatures Exodus
-* Dark Fall: The Journal
+* [Dark Fall: The Journal] (Dark-Fall)
 * Dark Fall 2: Lights Out
 * Descent 3 + Expansion
 * Desperados: Wanted Dead or Alive
