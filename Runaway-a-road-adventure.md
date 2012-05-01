@@ -1,3 +1,9 @@
+* PlayOnLinux 4.0.19-dev
+    - Tested with Wine 1.5.2
+    - Installs, asks for Windows Media Player 6.4
+         - This is wmpcdcs8.exe that fails installing. Installing WMP 6.4 (setting temporarily OS as win98) before doesn't help
+    - I suspect some sounds are missing (slamming of car trunk, tires screeching, foot steps,...). Related to above problem?
+
 * COG10:
     - Installs, asks for Windows Media Player 6.4
     - Creates shortcuts:
