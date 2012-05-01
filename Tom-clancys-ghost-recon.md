@@ -1,3 +1,7 @@
+* PlayOnLinux 4.0.19-dev
+    - Tested with Wine 1.5.2
+    - Works perfectly
+
 * COG10:
     - Installs ok, creates shortcuts:
         * Tom Clancy's Ghost Recon [GhostRecon.exe]
