@@ -113,7 +113,7 @@
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
 * Tex Murphy: Under a Killing Moon
 * Theme Hospital
-* Tom Clancy's Ghost Recon®
+* [Tom Clancy's Ghost Recon®] (Tom-Clancys-Ghost-Recon)
 * Treasure Adventure Game
 * [Two Worlds (done)] (Two-Worlds)
 * Tyrian 2000
