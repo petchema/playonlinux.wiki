@@ -1,4 +1,5 @@
-* PlayOnLinux
+* PlayOnLinux 4.0.19-dev
+    - Tested with Wine 1.5.3
     - Crashes upon start
     - http://bugs.winehq.org/show_bug.cgi?id=19503
     - http://bugs.winehq.org/show_bug.cgi?id=12966
