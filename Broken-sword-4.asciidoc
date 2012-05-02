@@ -2,7 +2,7 @@
     - Crashes upon start
     - http://bugs.winehq.org/show_bug.cgi?id=19503
     - http://bugs.winehq.org/show_bug.cgi?id=12966
-    - http://markmail.org/message/nfwlzfwcprkquxlg: The crash seems to be due to wined3d trying to access an already freed surface (see d3d log). It's probably similar to the refcount issue with bug 10758.
+    - http://markmail.org/message/nfwlzfwcprkquxlg: The crash seems to be due to wined3d trying to access an already freed surface (see d3d log). It's probably similar to the refcount issue with bug 10758. http://bugs.winehq.org/show_bug.cgi?id=10758
 
 * COG10:
     * Installs ok, creates shortcuts:
