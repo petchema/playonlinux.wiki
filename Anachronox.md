@@ -1,3 +1,8 @@
+* PlayOnLinux 4.0.19-dev
+    - Tested with Wine 1.5.3
+    - Works just right
+    - One AppDB entry suggests __GL_ExtensionStringVersion=17700
+
 * COG10:
     - Installs ok, creates shortcuts:
         * Anachronox                      [anox.exe]
