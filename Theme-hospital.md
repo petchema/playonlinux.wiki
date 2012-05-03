@@ -7,6 +7,7 @@
         * Start HOST game    [DOSBOX\DOSBox.exe -conf dosboxTH_server.conf]
 
 dosboxTH.conf:
+
     [cpu]
     core=auto
     cputype=auto
