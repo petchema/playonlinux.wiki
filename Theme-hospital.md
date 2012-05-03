@@ -34,3 +34,26 @@ dosboxTH.conf:
     cls
     HOSPITAL.EXE
     exit
+
+dosboxTH_client.conf:
+
+    [autoexec]
+    mount C .
+    c:
+    cls
+    @echo To connect to host, you must know it's IP address. Type CONNECT IP_ADDRESS and hit ENTER or type EXIT to exit.
+    
+    @echo i.e. CONNECT 192.168.1.23
+
+dosboxTH_server.conf:
+
+    [autoexec]
+    # Lines in this section will be run at startup.
+    @echo off
+    mount C .
+    c:
+    cls
+    IPXNET STARTSERVER
+    cls
+    HOSPITAL.EXE
+    exit
