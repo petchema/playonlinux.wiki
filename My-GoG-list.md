@@ -21,7 +21,7 @@
 * Chessmaster® 9000
 * Creatures Exodus
 * [Dark Fall: The Journal (done)] (Dark-Fall)
-* Dark Fall 2: Lights Out
+* [Dark Fall 2: Lights Out] (Dark-Fall-2)
 * Descent 3 + Expansion
 * Desperados: Wanted Dead or Alive
 * Deus Ex™ GOTY Edition
