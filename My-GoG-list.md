@@ -35,6 +35,7 @@
 * [Earthworm Jim 1 + 2 (done)] (Earthwork-Jim-1-2)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
 * [Enclave (done)] (Enclave)
+* Evil Genius
 * [Fallout (done)] (Fallout)
 * [Fallout 2 (done)] (Fallout-2)
 * [Fallout Tactics (done)] (Fallout-Tactics)
@@ -113,6 +114,7 @@
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
 * Tex Murphy: Under a Killing Moon
 * [Theme Hospital (done)] (Theme-Hospital)
+* Thief™ 2: The Metal Age
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
 * Treasure Adventure Game
 * [Two Worlds (done)] (Two-Worlds)
