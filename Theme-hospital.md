@@ -1,3 +1,11 @@
+(DOSBox)
+
+* PlayOnLinux 4.0.19-dev
+    - Tested with 1.4-dos_support_0.4
+    - Need cpu settings or can crash
+    - Sound is not excellent, maybe mixer_rate = native sc sampling-rate helps?
+        - How to determine this latter?
+
 * COG 10:
     - Installs ok, creates shortcuts:
         * Theme Hospital     [DOSBOX\DOSBox.exe -conf dosboxTH.conf -noconsole -c "exit"]
