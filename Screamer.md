@@ -5,7 +5,7 @@
     - very hard to stabilize, several "illegal reads" in console
     - http://www.dosbox.com/comp_list.php?showID=723&letter=S
 
-Most probable shortcuts:
+Shortcuts:
 * Screamer            [DOSBOX\dosbox.exe -conf dosboxScreamer.conf -noconsole -c "exit"]
 * Graphic Mode Setup  ["Graphic Mode Setup.exe" GOGSCREAMER]
 * Screamer setup      [DOSBOX\dosbox.exe -conf dosboxScreamer_setup.conf -noconsole -c "exit"]
