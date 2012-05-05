@@ -10,7 +10,7 @@
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
 * Beneath a Steel Sky (native exists)
-* Betrayal at Krondor Pack
+* [Betrayal at Krondor Pack] (Betrayal-At-Krondor-Pack)
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
 * Blood (One Unit Whole Blood)
 * [BloodRayne (wip)] (BloodRayne)
