@@ -6,3 +6,19 @@
     - Betrayal in Antara                       [ANTARAR.EXE]
     - Betrayal in Antara - Manual              [Betrayal in Antara\Manual.pdf]
     - Betrayal in Antara - Readme              [Betrayal in Antara\README.TXT]
+
+dosboxBAK.conf:
+
+    [dosbox]
+    memsize=8
+    [cpu]
+    core=auto
+    cycles=max
+    [autoexec]
+    @ECHO OFF
+    mount C "."
+    imgmount d "bak.inst" -t iso -fs iso
+    c:
+    cls
+    KRONDOR.EXE 
+    exit
