@@ -3,10 +3,7 @@
   * Need MouseWrapOverride
   * According to AppDB, set Offscreen rendering = backbuffer
 
-* COG10
-
-    Creates shortcuts:
-
+Shortcuts:
     * Advent Rising [System\advent.exe]
     * Manual [manual.pdf]
     * Readme [Help\ReadMe.int.txt]
