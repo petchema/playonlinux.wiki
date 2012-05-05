@@ -1,5 +1,8 @@
-
 (DOSBox 0.72)
+
+* PlayOnLinux 4.0.19-dev
+    - Tested with 1.4-dos_support_0.4
+    - very hard to stabilize, several "illegal reads" in console
 
 Most probable shortcuts:
 * Screamer            [DOSBOX\dosbox.exe -conf dosboxScreamer.conf -noconsole -c "exit"]
