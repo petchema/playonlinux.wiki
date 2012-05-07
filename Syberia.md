@@ -5,10 +5,10 @@
     - Fixed by installing vcrun6 package
     - http://www.gog.com/en/forum/syberia_series/linux_playability talks about videos to rename?
 
-    $ cd Video
-    $ mv ANC10_hansanna.syb c10_hansanna.syb
-    $ mv ANC2_hansannab.syb c2_hansannab.syb
-    $ mv ANC5_hansanna.syb c5_hansanna.syb 
+        $ cd Video
+        $ mv ANC10_hansanna.syb c10_hansanna.syb
+        $ mv ANC2_hansannab.syb c2_hansannab.syb
+        $ mv ANC5_hansanna.syb c5_hansanna.syb 
 
 * Shortcuts:
     - Syberia [Syberia.exe]
