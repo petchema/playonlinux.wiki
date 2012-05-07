@@ -1,8 +1,9 @@
 * PlayOnLinux 4.0.19-dev
     - Tested with Wine 1.5.3
-    - One logo, then black screen
+    - One logo, then black screen http://bugs.winehq.org/show_bug.cgi?id=21796
     - Improves with Syberia_Collectors_Edition_Crack-MVFS.zip (yet it's supposed to be DRM free!), get introduction video, then a gray screen with version ("SYBERIA VERSION 1.0.0") top right corner in white
     - Fixed by installing vcrun6 package
+    - Alternative to running using no-cd patch: start task manager, then double-click to give the focus to the game (!)
     - http://www.gog.com/en/forum/syberia_series/linux_playability talks about videos to rename?
 
         $ cd Video
