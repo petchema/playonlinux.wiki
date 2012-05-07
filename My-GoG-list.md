@@ -107,7 +107,7 @@
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
 * Still Life
 * Stonekeep
-* Syberia
+* [Syberia] (Syberia)
 * Syberia 2
 * Syndicate™
 * Teenagent
