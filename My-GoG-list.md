@@ -72,7 +72,7 @@
 * [Lure of the Temptress (done, scummvm)] (Lure-Of-The-Temptress)
 * Master of Orion 1+2
 * MDK 2
-* Might and Magic® 6-pack: Limited Edition
+* [Might and Magic® 6-pack: Limited Edition] (Might-And-Magic-6-Pack)
 * [Moto Racer (done)] (Moto-Racer)
 * Nations Gold Edition, The 
 * [Neverwinter Nights: Diamond Edition (done, native exists)] (Neverwinter-Nights-Diamond-Edition)
