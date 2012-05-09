@@ -1,0 +1,25 @@
+* PlayOnLinux 4.0.19-dev
+    - Tested with 1.4-dos_support_0.4
+    - Directory Program Files/GOG.com/Might & Magic VI Limited Edition
+    - Shortcuts:
+        * Manual	["Might and Magic 1 - Book I/Manual.pdf" ]
+        * Readme	["Might and Magic 1 - Book I/Readme.txt" ]
+        * Graphic mode setup	["Graphic mode setup.exe" GOGMM1]
+        * Might and Magic 1 - Book I	["DOSBOX/dosbox.exe" -conf dosboxMM1.conf -noconsole -c "exit"]
+        * Manual	["Might and Magic 2 - Gates to Another World/Manual.pdf" ]
+        * Graphic mode setup	["Graphic mode setup.exe" GOGMM2]
+        * Might and Magic 2 - Gates to Another World	["DOSBOX/dosbox.exe" -conf dosboxMM2.conf -noconsole -c "exit"]
+        * Manual	["Might and Magic 3 - Isles of Terra/Manual.pdf" ]
+        * Password reference card	["Might and Magic 3 - Isles of Terra/keys_3_5.pdf" ]
+        * Graphic mode setup	["Graphic mode setup.exe" GOGMM3]
+        * Might and Magic 3 - Isles of Terra	["DOSBOX/dosbox.exe" -conf dosboxMM3.conf -noconsole -c "exit"]
+        * Manual	["Might and Magic 4-5 -  World of Xeen/Manual_world_of_xeen.pdf" ]
+        * Password reference card	["Might and Magic 4-5 -  World of Xeen/keys_3_5.pdf" ]
+        * Graphic mode setup	["Graphic mode setup.exe" GOGMM45]
+        * Might and Magic 4-5 - World of Xeen	["DOSBOX/dosbox.exe" -conf dosboxMM4-5.conf -noconsole -c "exit"]
+        * Manual	["Might and Magic - Swords of Xeen/Manual_Swords_of_Xeen.PDF" ]
+        * Graphic mode setup	["Graphic mode setup.exe" GOGMM5SORWDA]
+        * Might and Magic - Swords of Xeen	["DOSBOX/dosbox.exe" -conf dosboxMM5a.conf -noconsole -c "exit"]
+        * Manual	["Might and Magic 6 - The Mandate of Heaven/Manual.pdf" ]
+        * Readme	["Might and Magic 6 - The Mandate of Heaven/Readme.txt" ]
+        * Might and Magic 6 - The Mandate of Heaven	["Might and Magic 6 - The Mandate of Heaven/MM6.exe" ]
