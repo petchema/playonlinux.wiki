@@ -106,7 +106,7 @@
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
 * Still Life
-* [Stonekeep] (Stonekeep)
+* [Stonekeep (done)] (Stonekeep)
 * [Syberia (done)] (Syberia)
 * Syberia 2
 * Syndicate™
