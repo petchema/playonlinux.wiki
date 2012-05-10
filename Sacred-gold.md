@@ -9,3 +9,5 @@
         * Map	["Map.pdf" ]
         * Quickstart	["Quickstart.pdf" ]
         * Sacred Gold	["Sacred.exe" ]
+    - Need devenum/quartz/amstream to play videos http://bugs.winehq.org/show_bug.cgi?id=16250
+        - (Not tested with amstream alone)
