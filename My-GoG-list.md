@@ -90,7 +90,7 @@
 * [Redneck Rampage Collection (done)] (Redneck-Rampage)
 * [Riven: The Sequel to Myst (done)] (Riven)
 * [Runaway: A Road Adventure (wip)] (Runaway-A-Road-Adventure)
-* Sacred Gold
+* [Sacred Gold] (Sacred-Gold)
 * Sacrifice
 * [Sanitarium (done)] (Sanitarium)
 * [Screamer (wip)] (Screamer)
