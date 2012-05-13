@@ -11,3 +11,5 @@
         * Patch Fixes	["Program Files/GOG.com/Deus Ex/Help/PatchFix.htm" ]
         * Manual	["Program Files/GOG.com/Deus Ex/manual.pdf" ]
         * Deus Ex GOTY	["Program Files/GOG.com/Deus Ex/System/DeusEx.exe" ]
+    - Sounds (like speech) are cut before the end
+
