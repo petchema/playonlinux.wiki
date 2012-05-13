@@ -1,0 +1,10 @@
+- PlayOnLinux 4.0.20-dev
+    - Tested with Wine 1.5.4
+    - Install path: Program Files/GOG.com/Icewind Dale Complete/
+    - Shortcuts:
+        * Manual	["Manual.PDF" ]
+        * Readme (Heart of Winter)	["readme_addon.TXT" ]
+        * Readme	["readme.txt" ]
+        * Readme (Trials of the Luremaster)	["readme_addon2.txt" ]
+        * Config	["Config.exe" ]
+        * Icewind Dale Complete	["IDMain.exe" ]
