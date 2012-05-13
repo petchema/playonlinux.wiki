@@ -8,3 +8,4 @@
         * Readme (Trials of the Luremaster)	["readme_addon2.txt" ]
         * Config	["Config.exe" ]
         * Icewind Dale Complete	["IDMain.exe" ]
+    - Sound stutter during the two opening logo videos, but is fine during the game
