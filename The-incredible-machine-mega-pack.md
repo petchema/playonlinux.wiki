@@ -1,5 +1,10 @@
 * PlayOnLinux 4.0.19-dev
     - Tested with Wine 1.4-dos_support_0.4
+    - Installer components:
+        - The Incredible Machine Contraptions
+        - The Even More Incredible Machine
+        - Even More Contraptions
+        - TIM 3
     - Install directory Program Files/GOG.com/The Incredible Machine Series/
     - Shortcuts:
         * Return of the Incredible Machine Contraptions	["Return of the Incredible Machine Contraptions/Contraptions.exe" ]
