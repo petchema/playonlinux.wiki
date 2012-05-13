@@ -57,7 +57,7 @@
 * Icewind Dale Complete
 * In Cold Blood 
 * [Incoming + Incoming Forces (done)] (Incoming-Incoming-Forces)
-* [Incredible Machine Mega Pack, The] (The-Incredible-Machine-Mega-Pack)
+* [Incredible Machine Mega Pack, The (wip)] (The-Incredible-Machine-Mega-Pack)
 * [Iron Storm (done)] (Iron-Storm)
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
 * Jagged Alliance 2
