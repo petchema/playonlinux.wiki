@@ -14,6 +14,7 @@
         * The Incredible Machine - Even More Contraptions	["The Incredible Machine - Even More Contraptions/EvenMore.exe" ]
         * The Incredible Machine 3	["The Incredible Machine 3/TIMWIN.EXE" ]
     - Both "Even More Contraptions" and "Return of the Incredible Machine Contraptions" fail to start because they require 16-bit display
+        - Fixed by POL_Wine_Direct3D "DirectDrawRenderer" "gdi"
 
 dosboxEVEN1.conf:
 
