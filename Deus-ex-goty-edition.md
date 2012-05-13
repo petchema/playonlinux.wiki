@@ -13,5 +13,8 @@
         * Deus Ex GOTY	["Program Files/GOG.com/Deus Ex/System/DeusEx.exe" ]
     - Sounds (like speech) are cut before the end
         - Fixed by enabling vsync
+        - export vblank_mode=1
+        - export __GL_SYNC_TO_VBLANK=1
+        - burn some candles?
 
 
