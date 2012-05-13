@@ -13,6 +13,7 @@
         * Readme	["The Incredible Machine - Even More Contraptions/readme.txt" ]
         * The Incredible Machine - Even More Contraptions	["The Incredible Machine - Even More Contraptions/EvenMore.exe" ]
         * The Incredible Machine 3	["The Incredible Machine 3/TIMWIN.EXE" ]
+    - Both "Even More Contraptions" and "Return of the Incredible Machine Contraptions" fail to start because they require 16-bit display
 
 dosboxEVEN1.conf:
 
@@ -33,4 +34,3 @@ dosboxEVEN1.conf:
     tim.exe
     exit
 
-    - Both "Even More Contraptions" and "Return of the Incredible Machine Contraptions" fail to start because they require 16-bit display
