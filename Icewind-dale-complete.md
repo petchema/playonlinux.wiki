@@ -1,5 +1,5 @@
 - PlayOnLinux 4.0.20-dev
-    - Tested with Wine 1.5.4
+    - Tested with Wine 1.5.4, 1.4
     - Install path: Program Files/GOG.com/Icewind Dale Complete/
     - Shortcuts:
         * Manual	["Manual.PDF" ]
