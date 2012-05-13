@@ -54,7 +54,7 @@
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
 * Icewind Dale 2 Complete
-* Icewind Dale Complete
+* [Icewind Dale Complete] (Icewind-Dale-Complete)
 * In Cold Blood 
 * [Incoming + Incoming Forces (done)] (Incoming-Incoming-Forces)
 * [Incredible Machine Mega Pack, The (done)] (The-Incredible-Machine-Mega-Pack)
