@@ -24,7 +24,7 @@
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
 * Descent 3 + Expansion
 * Desperados: Wanted Dead or Alive
-* Deus Ex™ GOTY Edition
+* [Deus Ex™ GOTY Edition] (Deus-Ex-Goty-Edition)
 * [Divine Divinity (done)] (Divine-Divinity)
 * Dragonsphere
 * Dream Pinball 3D
