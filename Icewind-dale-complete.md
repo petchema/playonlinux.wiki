@@ -9,3 +9,4 @@
         * Config	["Config.exe" ]
         * Icewind Dale Complete	["IDMain.exe" ]
     - Sound stutter during the two opening logo videos, but is fine during the game
+    - Do not enable OpenGL rendering, or game can crash when switching maps
