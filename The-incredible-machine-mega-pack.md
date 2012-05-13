@@ -32,3 +32,5 @@ dosboxEVEN1.conf:
     pause
     tim.exe
     exit
+
+    - Both "Even More Contraptions" and "Return of the Incredible Machine Contraptions" fail to start because they require 16-bit display
