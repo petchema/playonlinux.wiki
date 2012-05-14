@@ -65,7 +65,7 @@
 * Kingpin: Life of Crime
 * Lands of Lore™ 1+2
 * [Last Express, The (done)] (The-Last-Express)
-* [Legend of Grimrock] (Legend-Of-Grimrock)
+* [Legend of Grimrock (done)] (Legend-Of-Grimrock)
 * Lionheart: Legacy of the Crusader
 * [Little Big Adventure (Relentless: Twinsen's Adventure) (done)] (Little-Big-Adventure)
 * Little Big Adventure 2 (Twinsen's Odyssey)
