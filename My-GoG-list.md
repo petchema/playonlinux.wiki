@@ -114,7 +114,7 @@
 * Syndicate™
 * Teenagent
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
-* [Tex Murphy: Under a Killing Moon] (Tex-Murphy-Under-A-Killing-Moon)
+* [Tex Murphy: Under a Killing Moon (done)] (Tex-Murphy-Under-A-Killing-Moon)
 * [Theme Hospital (done)] (Theme-Hospital)
 * Thief™ 2: The Metal Age
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
