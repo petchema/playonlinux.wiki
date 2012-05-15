@@ -66,7 +66,7 @@
 * Lands of Lore™ 1+2
 * [Last Express, The (done)] (The-Last-Express)
 * [Legend of Grimrock (done)] (Legend-Of-Grimrock)
-* [Lionheart: Legacy of the Crusader] (Lionheart-Legacy-Of-The-Crusader)
+* [Lionheart: Legacy of the Crusader (wip)] (Lionheart-Legacy-Of-The-Crusader)
 * [Little Big Adventure (Relentless: Twinsen's Adventure) (done)] (Little-Big-Adventure)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
