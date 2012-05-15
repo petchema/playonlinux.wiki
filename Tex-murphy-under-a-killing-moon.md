@@ -14,6 +14,15 @@ dosboxtex3.conf:
     [cpu]
     core=auto
     cycles=max
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
     [autoexec]
     @ECHO OFF
     mount C "."
