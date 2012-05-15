@@ -4,3 +4,4 @@
         * Manual	["MANUAL.PDF" ]
         * Readme	["readme.txt" ]
         * Lionheart - Legacy of the Crusader	["Lionheart.exe" ]
+    - Mouse pointer leave trails when moved fast enough
