@@ -8,4 +8,5 @@
         * Creatures 3	["Creatures 3/engine.exe" --autokill Creatures 3]
         * Docking Station	["Docking Station/InstallBlast.exe" ]
     - Game seems to work, Docking Station doesn't (wants 16-bits display)
+    - Game: non 0 exitcode
 
