@@ -19,7 +19,7 @@
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
 * [Broken Sword: Director's Cut + The Original Game (done)] (Broken-Sword-1-Directors-Cut)
 * Chessmaster® 9000
-* Creatures Exodus
+* [Creatures Exodus] (Creatures-Exodus)
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
 * Descent 3 + Expansion
