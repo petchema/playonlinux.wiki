@@ -6,3 +6,19 @@
         * Manual	["manual.pdf" ]
         * Graphic mode setup	["Graphic mode setup.exe" GOGDRAGONSPHERE]
         * Dragonsphere	["DOSBOX/DOSBox.exe" -conf dosboxDragonsphere.conf -noconsole -c "exit"]
+
+dosboxDragonsphere.conf:
+
+    [dosbox]
+    memsize=30
+    [cpu]
+    core=dynamic
+    cycles=8000
+    [autoexec]
+    mount C .
+    imgmount D "GAME.INST" -t iso
+    c:
+    cls
+    cd DRAGON
+    DRAGON.BAT
+    exit
