@@ -122,7 +122,7 @@
 * [Two Worlds (done)] (Two-Worlds)
 * Tyrian 2000
 * UFO: Afterlight
-* [UFO: Aftermath] (Ufo-Aftermath)
+* [UFO: Aftermath (done)] (Ufo-Aftermath)
 * Ultima™ 4: Quest of the Avatar
 * Unreal Gold
 * Uru: Complete Chronicles
