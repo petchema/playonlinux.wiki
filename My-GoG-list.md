@@ -26,7 +26,7 @@
 * Desperados: Wanted Dead or Alive
 * [Deus Ex™ GOTY Edition (done)] (Deus-Ex-Goty-Edition)
 * [Divine Divinity (done)] (Divine-Divinity)
-* Dragonsphere
+* [Dragonsphere] (Dragonsphere)
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Duke Nukem: Manhattan Project
