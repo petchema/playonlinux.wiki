@@ -111,7 +111,7 @@ Todo:
 * Kingpin: Life of Crime
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* [Master of Orion 1+2] (Master-Of-Orion-1-2]
+* [Master of Orion 1+2] (Master-Of-Orion-1-2)
 * MDK 2
 * Nations Gold Edition, The 
 * Planescape: Torment
