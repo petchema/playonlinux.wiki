@@ -122,7 +122,7 @@ Todo:
 * Sid Meier's Alpha Centauri™
 * Simon the Sorcerer 2
 * Soulbringer
-* Space Quest 4+5+6 
+* [Space Quest 4+5+6] (Space-Quest-4-5-6)
 * Star Wolves
 * Still Life
 * Syberia 2
