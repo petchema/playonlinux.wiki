@@ -16,6 +16,7 @@ DOSBox 0.73
         * Start CLIENT game	["DOSBOX/dosbox.exe" -conf dosboxMOO2_client.conf -noconsole]
         * Graphic mode setup	["Graphic mode setup.exe" GOGMASTEROFORION2]
         * Master of Orion 2	["DOSBOX/dosbox.exe" -conf dosboxMOO2.conf -noconsole -c "exit"]
+    - There's a Win95 version of Master Of Orion 2, but it can become terribly slow!
 
 dosboxMOO1.conf:
 
