@@ -71,7 +71,7 @@
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Lure of the Temptress (done, scummvm)] (Lure-Of-The-Temptress)
-* Master of Orion 1+2
+* [Master of Orion 1+2] (Master-Of-Orion-1-2]
 * MDK 2
 * [Might and Magic® 6-pack: Limited Edition (done)] (Might-And-Magic-6-Pack)
 * [Moto Racer (done)] (Moto-Racer)
