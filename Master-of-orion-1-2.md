@@ -1,0 +1,161 @@
+DOSBox 0.73
+
+* PlayOnLinux 4.0.20-dev
+    - Tested with 1.4-dos_support_0.4
+    - Install patn Program Files/GOG.com/Master of Orion 1 and 2/
+    - Shortcuts:
+        * Manual	["Master of Orion 1/manual.pdf" ]
+        * Readme	["Master of Orion 1/README.TXT" ]
+        * Reference Card	["Master of Orion 1/ReferenceCard.pdf" ]
+        * Graphic mode setup	["Graphic mode setup.exe" GOGMASTEROFORION1]
+        * Master of Orion	["DOSBOX/dosbox.exe" -conf dosboxMOO1.conf -noconsole -c "exit"]
+        * Manual	["Master of Orion 2/Manual.PDF" ]
+        * Readme	["Master of Orion 2/README.TXT" ]
+        * Setup	["DOSBOX/dosbox.exe" -conf dosboxMOO2_setup.conf -noconsole]
+        * Start HOST game	["DOSBOX/dosbox.exe" -conf dosboxMOO2_server.conf -noconsole]
+        * Start CLIENT game	["DOSBOX/dosbox.exe" -conf dosboxMOO2_client.conf -noconsole]
+        * Graphic mode setup	["Graphic mode setup.exe" GOGMASTEROFORION2]
+        * Master of Orion 2	["DOSBOX/dosbox.exe" -conf dosboxMOO2.conf -noconsole -c "exit"]
+
+dosboxMOO1.conf:
+
+    [cpu]
+    core=auto
+    cycles=max
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+    [autoexec]
+    @ECHO OFF
+    mount C "."
+    c:
+    cls
+    orion.exe
+    exit
+
+dosboxMOO2.conf:
+
+    [cpu]
+    core=auto
+    cycles=max
+    [mixer]
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+    [autoexec]
+    @ECHO OFF
+    mount C "."
+    c:
+    cls
+    orion2.exe
+    exit
+
+dosboxMOO2_setup.conf:
+
+    [dosbox]
+    memsize=32
+    [cpu]
+    core=auto
+    cycles=auto
+    [vga]
+    svgachipset=s3
+    videoram=2048
+    [mixer]
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+    [autoexec]
+    @echo off
+    mount C .
+    c:
+    cls
+    SETSOUND.EXE
+    exit
+
+dosboxMOO2_client.conf:
+
+    [dosbox]
+    memsize=32
+    [cpu]
+    core=auto
+    cycles=auto
+    [vga]
+    svgachipset=s3
+    videoram=2048
+    [mixer]
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @echo off
+    mount C .
+    c:
+    cls
+    @echo To connect to host, you must know it's IP address. Type CONNECT IP_ADDRESS, and hit ENTER.
+    
+    @echo i.e. Connect 123.11.12.13
+
+dosboxMOO2_server.conf:
+
+    [dosbox]
+    memsize=32
+    [cpu]
+    core=auto
+    cycles=auto
+    [vga]
+    svgachipset=s3
+    videoram=2048
+    [mixer]
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @echo off
+    mount C .
+    c:
+    cls
+    IPXNET STARTSERVER
+    orion2.exe
+    exit
