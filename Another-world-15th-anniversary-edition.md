@@ -1,5 +1,5 @@
 * PlayOnLinux 4.0.20-dev
-    - Tested with 1.5.4
+    - Tested with 1.4
     - Install path Program Files/GOG.com/Another World/
     - Shortcuts:
         * Manual (UK)	["Program Files/GOG.com/Another World/Manual_uk.pdf" ]
