@@ -86,7 +86,7 @@
 * Populous™ 2: Trials of the Olympian Gods
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * Psychonauts
-* [Realms of Arkania 3] (Realms-Of-Arkania-3)
+* [Realms of Arkania 3 (done)] (Realms-Of-Arkania-3)
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
 * [Redneck Rampage Collection (done)] (Redneck-Rampage)
 * [Riven: The Sequel to Myst (done)] (Riven)
