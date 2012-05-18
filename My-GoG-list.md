@@ -58,6 +58,7 @@ Done:
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [SimCity 2000™ Special Edition (done)] (Simcity-2000-Se)
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
+* [Space Quest 4+5+6 (done)] (Space-Quest-4-5-6)
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
 * [Stonekeep (done)] (Stonekeep)
 * [Syberia (done)] (Syberia)
@@ -122,7 +123,6 @@ Todo:
 * Sid Meier's Alpha Centauri™
 * Simon the Sorcerer 2
 * Soulbringer
-* [Space Quest 4+5+6] (Space-Quest-4-5-6)
 * Star Wolves
 * Still Life
 * Syberia 2
