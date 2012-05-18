@@ -18,6 +18,7 @@ dosboxSQ4.conf:
     [cpu]
     core=simple
     cputype=386_slow
+    cycles=auto
     [sblaster]
     sbtype=sb16
     sbbase=220
@@ -39,6 +40,7 @@ dosboxSQ5.conf:
     [cpu]
     core=simple
     cputype=386_slow
+    cycles=auto
     [sblaster]
     sbtype=sb16
     sbbase=220
@@ -60,6 +62,7 @@ dosboxSQ6.conf:
     [cpu]
     core=simple
     cputype=386_slow
+    cycles=auto
     [sblaster]
     sbtype=sb16
     sbbase=220
