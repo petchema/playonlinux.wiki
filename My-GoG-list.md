@@ -127,7 +127,7 @@ Todo:
 * Still Life
 * Syberia 2
 * Syndicate™
-* Teenagent
+* [Teenagent] (Teenagent)
 * Thief™ 2: The Metal Age
 * Treasure Adventure Game
 * Tyrian 2000
