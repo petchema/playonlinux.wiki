@@ -103,7 +103,7 @@ Todo:
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Duke Nukem: Manhattan Project
-* Evil Genius
+* [Evil Genius] (Evil-Genius)
 * Gabriel Knight 2: The Beast Within
 * Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
 * Gobliiins pack
