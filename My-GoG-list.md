@@ -107,7 +107,7 @@ Todo:
 * Gobliiins pack
 * Gothic 2 Gold Edition
 * Gothic 3
-* Icewind Dale 2 Complete
+* [Icewind Dale 2 Complete] (Icewind-Dale-2-Complete)
 * In Cold Blood 
 * Jagged Alliance 2
 * Kingpin: Life of Crime
