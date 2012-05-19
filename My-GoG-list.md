@@ -31,6 +31,7 @@ Done:
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
 * [Icewind Dale Complete (done)] (Icewind-Dale-Complete)
+* [Icewind Dale 2 Complete (done)] (Icewind-Dale-2-Complete)
 * [Incoming + Incoming Forces (done)] (Incoming-Incoming-Forces)
 * [Incredible Machine Mega Pack, The (done)] (The-Incredible-Machine-Mega-Pack)
 * [Iron Storm (done)] (Iron-Storm)
@@ -107,7 +108,6 @@ Todo:
 * Gobliiins pack
 * Gothic 2 Gold Edition
 * Gothic 3
-* [Icewind Dale 2 Complete] (Icewind-Dale-2-Complete)
 * In Cold Blood 
 * Jagged Alliance 2
 * Kingpin: Life of Crime
