@@ -87,6 +87,7 @@ Work-In-Progress:
 * [Shadowgrounds (wip)] (Shadowgrounds)
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [XIII (wip)] (XIII)
+* [Desperados: Wanted Dead or Alive] (Desperados-Wanted-Dead-Or-Alive)
 
 Broken:
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
@@ -102,7 +103,6 @@ Todo:
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
 * Descent 3 + Expansion
-* [Desperados: Wanted Dead or Alive] (Desperados-Wanted-Dead-Or-Alive)
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Duke Nukem: Manhattan Project
