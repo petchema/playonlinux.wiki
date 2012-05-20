@@ -104,7 +104,7 @@ Todo:
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Duke Nukem: Manhattan Project
-* Gabriel Knight 2: The Beast Within
+* [Gabriel Knight 2: The Beast Within] (Gabriel-Knight-2-The-Beast-Within)
 * Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
 * Gobliiins pack
 * Gothic 2 Gold Edition
