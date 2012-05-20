@@ -10,3 +10,4 @@
         * tried with native lib for testing
     - Another game that currently crashes with "glibc detected: malloc() corruption" on my Debian Sid...
     - Other issue to check: http://bugs.winehq.org/show_bug.cgi?id=26875
+    - Single Gold rating: http://appdb.winehq.org/objectManager.php?sClass=version&iId=2344&iTestingId=71046
