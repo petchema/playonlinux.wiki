@@ -11,6 +11,7 @@ Scripts repository:
 
 Useful links:
 
+* [Inno Setup command line parameters] (http://unattended.sourceforge.net/InnoSetup_Switches_ExitCodes.html)
 * [Wine FAQ] (http://wiki.winehq.org/FAQ)
 * [Useful registry keys] (http://wiki.winehq.org/UsefulRegistryKeys)
 * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
