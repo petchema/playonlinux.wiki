@@ -9,3 +9,4 @@
         * Known lack of msacm32.dll: http://bugs.winehq.org/show_bug.cgi?id=8653
         * tried with native lib for testing
     - Another game that currently crashes with "glibc detected: malloc() corruption" on my Debian Sid...
+    - Other issue to check: http://bugs.winehq.org/show_bug.cgi?id=26875
