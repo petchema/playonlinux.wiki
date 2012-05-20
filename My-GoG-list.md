@@ -134,4 +134,4 @@ Todo:
 * UFO: Afterlight
 * Ultima™ 4: Quest of the Avatar
 * Unreal Gold
-* Uru: Complete Chronicles
+* [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
