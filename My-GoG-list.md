@@ -27,6 +27,7 @@ Done:
 * [Forgotten Realms: Demon Stone (done)] (Forgotten-Realms-Demon-Stone)
 * [Freespace 2 (done)] (Freespace-2)
 * [Gabriel Knight: Sins of the Fathers (done)] (Gabriel-Knight-1)
+* [Gabriel Knight 2: The Beast Within (done)] (Gabriel-Knight-2-The-Beast-Within)
 * [Giants: Citizen Kabuto (done)] (Giants-Citizen-Kabuto)
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
@@ -104,7 +105,6 @@ Todo:
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Duke Nukem: Manhattan Project
-* [Gabriel Knight 2: The Beast Within] (Gabriel-Knight-2-The-Beast-Within)
 * Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
 * Gobliiins pack
 * Gothic 2 Gold Edition
