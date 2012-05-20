@@ -80,6 +80,7 @@ Work-In-Progress:
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
 * [BloodRayne (wip)] (BloodRayne)
 * [Creatures Exodus] (Creatures-Exodus)
+* [Desperados: Wanted Dead or Alive] (Desperados-Wanted-Dead-Or-Alive)
 * [Evil Genius] (Evil-Genius)
 * [Lionheart: Legacy of the Crusader (wip)] (Lionheart-Legacy-Of-The-Crusader)
 * [Runaway: A Road Adventure (wip)] (Runaway-A-Road-Adventure)
@@ -87,7 +88,6 @@ Work-In-Progress:
 * [Shadowgrounds (wip)] (Shadowgrounds)
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [XIII (wip)] (XIII)
-* [Desperados: Wanted Dead or Alive] (Desperados-Wanted-Dead-Or-Alive)
 
 Broken:
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
