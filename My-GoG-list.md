@@ -102,7 +102,7 @@ Todo:
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
 * Descent 3 + Expansion
-* Desperados: Wanted Dead or Alive
+* [Desperados: Wanted Dead or Alive] (Desperados-Wanted-Dead-Or-Alive)
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Duke Nukem: Manhattan Project
