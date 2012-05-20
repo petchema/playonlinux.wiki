@@ -72,6 +72,7 @@ Done:
 * [Two Worlds (done)] (Two-Worlds)
 * [UFO: Aftermath (done)] (Ufo-Aftermath)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
+* [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
 
 Work-In-Progress:
 * [Another World: 15th Anniversary Edition] (Another-World-15th-Anniversary-Edition)
@@ -134,4 +135,3 @@ Todo:
 * UFO: Afterlight
 * Ultima™ 4: Quest of the Avatar
 * Unreal Gold
-* [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
