@@ -7,3 +7,5 @@
         * Desperados Wanted Dead or Alive	["Game/game.exe" ]
     - "ADPCM sound codec is missing !" 
         * Known lack of msacm32.dll: http://bugs.winehq.org/show_bug.cgi?id=8653
+        * tried with native lib for testing
+    - Another game that currently crashes with "glibc detected: malloc() corruption" on my Debian Sid...
