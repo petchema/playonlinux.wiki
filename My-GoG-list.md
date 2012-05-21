@@ -107,7 +107,7 @@ Todo:
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Duke Nukem: Manhattan Project
-* Gabriel Knight 3: Blood of the Sacred, Blood of the Damned
+* [Gabriel Knight 3: Blood of the Sacred, Blood of the Damned] (Gabriel-Knight-3-Blood-Of-The-Sacred-Blood-Of-The-Damned)
 * Gobliiins pack
 * Gothic 2 Gold Edition
 * Gothic 3
