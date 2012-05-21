@@ -7,3 +7,5 @@
         * Manual	["Manual.pdf" ]
         * Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned	["GK3.exe" ]
     - Need a CDROM drive, or ask for "CDROM 1" when started
+    - Intro looks ok, ingame 3D is broken
+        * DDrawRendering = gdi forces software rendering
