@@ -9,3 +9,4 @@
     - Need a CDROM drive, or ask for "CDROM 1" when started
     - Intro looks ok, ingame 3D is broken
         * DDrawRendering = gdi forces software rendering
+    - According to http://www.sierrahelp.com/Games/GabrielKnight/GK3Help.html GK3.exe accepts -width and -height parameters
