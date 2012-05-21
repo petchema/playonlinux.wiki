@@ -1,0 +1,8 @@
+* PlayOnLinux 4.1.2-dev
+    - Tested with Wine 1.4
+    - Install path Program Files/GOG.com/Gabriel Knight 3/
+    - Shortcuts:
+        * Customer Support	["Customer_support.htm" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["Manual.pdf" ]
+        * Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned	["GK3.exe" ]
