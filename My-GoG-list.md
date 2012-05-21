@@ -128,7 +128,7 @@ Todo:
 * Star Wolves
 * Still Life
 * Syberia 2
-* Syndicate™
+* [Syndicate™] (Syndicate)
 * Thief™ 2: The Metal Age
 * Treasure Adventure Game
 * Tyrian 2000
