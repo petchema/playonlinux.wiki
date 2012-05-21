@@ -6,3 +6,4 @@
         * Readme	["Readme.txt" ]
         * Manual	["Manual.pdf" ]
         * Gabriel Knight 3 - Blood of the Sacred, Blood of the Damned	["GK3.exe" ]
+    - Need a CDROM drive, or ask for "CDROM 1" when started
