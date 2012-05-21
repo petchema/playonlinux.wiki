@@ -64,6 +64,7 @@ Done:
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
 * [Stonekeep (done)] (Stonekeep)
 * [Syberia (done)] (Syberia)
+* [Syndicate™ (done)] (Syndicate)
 * [Teenagent (done)] (Teenagent)
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
 * [Tex Murphy: Under a Killing Moon (done)] (Tex-Murphy-Under-A-Killing-Moon)
@@ -128,7 +129,6 @@ Todo:
 * Star Wolves
 * Still Life
 * Syberia 2
-* [Syndicate™] (Syndicate)
 * Thief™ 2: The Metal Age
 * Treasure Adventure Game
 * Tyrian 2000
