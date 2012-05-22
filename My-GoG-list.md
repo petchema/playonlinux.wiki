@@ -107,7 +107,7 @@ Todo:
 * Descent 3 + Expansion
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
-* Duke Nukem: Manhattan Project
+* [Duke Nukem: Manhattan Project] (Duke-Nukem-Manhattan-Project)
 * Gobliiins pack
 * Gothic 2 Gold Edition
 * Gothic 3
