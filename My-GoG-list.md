@@ -124,7 +124,7 @@ Todo:
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
 * Sid Meier's Alpha Centauri™
-* Simon the Sorcerer 2
+* [Simon the Sorcerer 2] (Simon-The-Sorcerer-2)
 * Soulbringer
 * Star Wolves
 * Still Life
