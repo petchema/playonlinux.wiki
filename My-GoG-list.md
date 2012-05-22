@@ -83,6 +83,7 @@ Work-In-Progress:
 * [BloodRayne (wip)] (BloodRayne)
 * [Creatures Exodus] (Creatures-Exodus)
 * [Desperados: Wanted Dead or Alive] (Desperados-Wanted-Dead-Or-Alive)
+* [Duke Nukem: Manhattan Project] (Duke-Nukem-Manhattan-Project)
 * [Evil Genius] (Evil-Genius)
 * [Lionheart: Legacy of the Crusader (wip)] (Lionheart-Legacy-Of-The-Crusader)
 * [Runaway: A Road Adventure (wip)] (Runaway-A-Road-Adventure)
@@ -107,7 +108,6 @@ Todo:
 * Descent 3 + Expansion
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
-* [Duke Nukem: Manhattan Project] (Duke-Nukem-Manhattan-Project)
 * Gobliiins pack
 * Gothic 2 Gold Edition
 * Gothic 3
