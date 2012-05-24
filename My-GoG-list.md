@@ -61,6 +61,7 @@ Done:
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [SimCity 2000™ Special Edition (done)] (Simcity-2000-Se)
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
+* [Simon the Sorcerer 2 (done, scummvm)] (Simon-The-Sorcerer-2)
 * [Space Quest 4+5+6 (done)] (Space-Quest-4-5-6)
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
 * [Stonekeep (done)] (Stonekeep)
@@ -124,7 +125,6 @@ Todo:
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
 * Sid Meier's Alpha Centauri™
-* [Simon the Sorcerer 2] (Simon-The-Sorcerer-2)
 * Soulbringer
 * Star Wolves
 * Still Life
