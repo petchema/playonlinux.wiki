@@ -10,3 +10,4 @@
         * Config	["Config.exe" ]
         * Another World 15th Anniversary Edition	["Another World.exe" ]
     - mouse pointer stuck on center of the screen
+        * DirectInput\MouseWrapOverride => disable
