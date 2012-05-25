@@ -2,6 +2,7 @@ Done:
 * [Advent Rising (done)](Advent-Rising)
 * [Age of Wonders 3: Shadow Magic (done)](Age-of-Wonders-3-Shadow-Magic)
 * [Anachronox (done)] (Anachronox)
+* [Another World: 15th Anniversary Edition (done)] (Another-World-15th-Anniversary-Edition)
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
 * [Baldur's Gate 2 Complete (done)] (Baldurs-Gate-2)
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
@@ -79,7 +80,6 @@ Done:
 * [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
 
 Work-In-Progress:
-* [Another World: 15th Anniversary Edition] (Another-World-15th-Anniversary-Edition)
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
 * [BloodRayne (wip)] (BloodRayne)
