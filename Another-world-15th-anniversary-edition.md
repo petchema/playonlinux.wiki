@@ -9,4 +9,4 @@
         * Manual (DE)	["Manual_de.pdf" ]
         * Config	["Config.exe" ]
         * Another World 15th Anniversary Edition	["Another World.exe" ]
-    - Game is Platinum on AppDB, but it's one of the games that gets me a "glibc detected... malloc() corruption" recently on Debian Sid :(
+    - mouse pointer stuck on center of the screen
