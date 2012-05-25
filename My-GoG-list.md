@@ -18,7 +18,7 @@ Done:
 * [Dungeons & Dragons: Dragonshard (done)] (Dungeons-Dragons-Dragonshard)
 * [Earthworm Jim 1 + 2 (done)] (Earthwork-Jim-1-2)
 * [Enclave (done)] (Enclave)
-* [Evil Genius] (Evil-Genius)
+* [Evil Genius (done)] (Evil-Genius)
 * [Fallout (done)] (Fallout)
 * [Fallout 2 (done)] (Fallout-2)
 * [Fallout Tactics (done)] (Fallout-Tactics)
