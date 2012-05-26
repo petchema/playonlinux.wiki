@@ -5,3 +5,4 @@
         * Readme	["ReadMe.txt" ]
         * Manual	["manual.pdf" ]
         * Psychonauts	["Psychonauts.exe" ]
+    - Platinum on the AppDB, but GoG version just crashes
