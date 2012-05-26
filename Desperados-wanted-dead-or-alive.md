@@ -13,6 +13,6 @@
     - Single Gold rating: http://appdb.winehq.org/objectManager.php?sClass=version&iId=2344&iTestingId=71046
         * Talks about patch v1.01 http://www.spellbound.de/front_content.php?idcat=17&cat_2=&cat[2]=6&sblinkid=5
         * Applying patch breaks GoG nocd changes
-    - Some texts are rendered "hollow"
+    - Some texts are rendered "hollow": key settings, ingame tips
     - Map lack background
 
