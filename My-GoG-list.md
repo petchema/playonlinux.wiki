@@ -121,7 +121,7 @@ Todo:
 * Nations Gold Edition, The 
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
-* Psychonauts
+* [Psychonauts] (Psychonauts)
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
 * Sid Meier's Alpha Centauri™
