@@ -14,4 +14,5 @@
         * Talks about patch v1.01 http://www.spellbound.de/front_content.php?idcat=17&cat_2=&cat[2]=6&sblinkid=5
         * Applying patch breaks GoG nocd changes
     - Some texts are rendered "hollow"
+    - Map lack background
 
