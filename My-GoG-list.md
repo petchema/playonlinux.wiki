@@ -69,6 +69,7 @@ Done:
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
 * [Stonekeep (done)] (Stonekeep)
 * [Syberia (done)] (Syberia)
+* [Syberia 2 (done)] (Syberia-2)
 * [Syndicate™ (done)] (Syndicate)
 * [Teenagent (done)] (Teenagent)
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
@@ -128,7 +129,6 @@ Todo:
 * Soulbringer
 * Star Wolves
 * Still Life
-* [Syberia 2] (Syberia-2)
 * Thief™ 2: The Metal Age
 * Treasure Adventure Game
 * Tyrian 2000
