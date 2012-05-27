@@ -128,7 +128,7 @@ Todo:
 * Soulbringer
 * Star Wolves
 * Still Life
-* Syberia 2
+* [Syberia 2] (Syberia-2)
 * Thief™ 2: The Metal Age
 * Treasure Adventure Game
 * Tyrian 2000
