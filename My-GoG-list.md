@@ -90,6 +90,7 @@ Work-In-Progress:
 * [Runaway: A Road Adventure (wip)] (Runaway-A-Road-Adventure)
 * [Screamer (wip)] (Screamer)
 * [Shadowgrounds (wip)] (Shadowgrounds)
+* [Sid Meier's Alpha Centauri™ (wip)] (Sid-Meiers-Alpha-Centauri)
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [XIII (wip)] (XIII)
 
@@ -124,7 +125,6 @@ Todo:
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
-* [Sid Meier's Alpha Centauri™] (Sid-Meiers-Alpha-Centauri)
 * Soulbringer
 * Star Wolves
 * Still Life
