@@ -7,5 +7,7 @@
         * Sid Meier's Alpha Centauri	["terran.exe" ]
     - Some entries in AppDB suggest using Wine 1.5.4+ for some new features
     - Lots of clicks and looping sounds
+    - Resampling everything to 44.1k? with for i in *.wav; do sox "$i" temp.wav rate -q 44100 && mv "temp.wav" "$i"; done
+        * Improves most sound, still sound degrades at times, and some sounds (just spotted voice when you want to quit) play at half rate, 22.05k must be hardcoded for those
     - Exitcode 1
 
