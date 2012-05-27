@@ -6,3 +6,5 @@
         * Walkthrough	["Walkthrough.pdf" ]
         * Readme	["ReadMe.txt" ]
         * Syberia 2	["Syberia2.exe" ]
+    - Need native vcrun6
+    - Exitcode 1
