@@ -98,6 +98,7 @@ Broken:
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
+* [Psychonauts (broken)] (Psychonauts)
 
 Todo:
 * Alone in the Dark 1+2+3
@@ -121,7 +122,6 @@ Todo:
 * Nations Gold Edition, The 
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
-* [Psychonauts] (Psychonauts)
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
 * Sid Meier's Alpha Centauri™
