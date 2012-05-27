@@ -5,3 +5,4 @@
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
         * The Nations Gold	["gogwrap.exe" GOGNATIONSGOLD]
+    - Running bin/game.exe instead seems to work just fine
