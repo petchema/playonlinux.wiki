@@ -5,3 +5,4 @@
         * Manual	["Manual.pdf" ]
         * Readme	["readme.txt" ]
         * Sid Meier's Alpha Centauri	["terran.exe" ]
+    - Some entries in AppDB suggest using Wine 1.5.4+ for some new features
