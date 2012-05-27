@@ -5,5 +5,5 @@
         * Readme	["ReadMe.txt" ]
         * Manual	["manual.pdf" ]
         * Psychonauts	["Psychonauts.exe" ]
-    - Platinum on the AppDB, but GoG version just crashes
+    - Got one Platinum rating on the AppDB, but GoG version just crashes on me
         * Installs its own version of d3dx9_25.dll?
