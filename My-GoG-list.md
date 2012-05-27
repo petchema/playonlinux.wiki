@@ -124,7 +124,7 @@ Todo:
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
-* Sid Meier's Alpha Centauri™
+* [Sid Meier's Alpha Centauri™] (Sid-Meiers-Alpha-Centauri)
 * Soulbringer
 * Star Wolves
 * Still Life
