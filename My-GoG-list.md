@@ -121,7 +121,7 @@ Todo:
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * MDK 2
-* Nations Gold Edition, The 
+* [Nations Gold Edition, The] (The-Nations-Gold-Edition)
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
