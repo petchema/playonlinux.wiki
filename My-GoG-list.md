@@ -110,6 +110,7 @@ Todo:
 * Beneath a Steel Sky (native exists)
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
+* Commandos 2+3
 * Descent 3 + Expansion
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
@@ -122,6 +123,7 @@ Todo:
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * MDK 2
+* Normality
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
