@@ -1,5 +1,5 @@
 * PlayOnLinux 4.1.2-dev
-    - Tested with Wine 1.5.5
+    - Tested with Wine 1.3.35, 1.3.36, 1.5.0
     - Install path Program Files/GOG.com/Beyond Good and Evil/
     - Shortcuts:
         * Readme	["readme.txt" ]
