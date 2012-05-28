@@ -9,4 +9,14 @@
         * Manual             [manual.pdf]
         * Walkthrough        [walkthrough.doc]
 
+simon1.ini:
+
+    [simon1]
+    description=Simon the Sorcerer 1 (CD/Windows/English)
+    path=C:\Program Files\GOG.com\Simon the Sorcerer\
+    platform=windows
+    gameid=simon1
+    language=en
+    savepath=C:\Program Files\GOG.com\Simon the Sorcerer\
+
 
