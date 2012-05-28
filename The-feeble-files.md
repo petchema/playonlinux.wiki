@@ -10,3 +10,12 @@
         - The Feeble Files [ScummVM\scummvm.exe -c "C:\...\feeble.ini"]
         - Manual [Manual.pdf]
 
+feeble.ini:
+
+    [feeble]
+    description=The Feeble Files
+    path=C:\Program Files\GOG.com\The Feeble Files\
+    platform=windows
+    gameid=feeble
+    language=en
+    savepath=C:\Program Files\GOG.com\The Feeble Files\
