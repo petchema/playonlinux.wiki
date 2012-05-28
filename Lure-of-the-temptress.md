@@ -10,3 +10,24 @@
         * Lure of the Tempress [ScummVM\scummvm.exe -c "C:\Program Files\GOG.com\Lure of the Temptress\lure.ini" lure]
         * Manual               [Manual.pdf]
         * Solution             [solution.txt]
+
+lure.ini:
+
+    [lure]
+    description=Lure of the Temptress (VGA/DOS/English)
+    midi_gain=100
+    path=C:\Program Files\GOG.com\Lure of the Temptress\
+    aspect_ratio=true
+    music_driver=windows
+    native_mt32=true
+    subtitles=true
+    extra=VGA
+    platform=pc
+    gameid=lure
+    language=en
+    fullscreen=true
+    talkspeed=60
+    speech_mute=false
+    enable_gs=true
+    multi_midi=true
+    savepath=C:\Program Files\GOG.com\Lure of the Temptress\
