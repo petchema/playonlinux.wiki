@@ -99,6 +99,7 @@ Work-In-Progress:
 Broken:
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
+* [Gothic 2 Gold Edition (broken)] (Gothic-2-Gold-Edition)
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Psychonauts (broken)] (Psychonauts)
@@ -116,7 +117,6 @@ Todo:
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Gobliiins pack
-* [Gothic 2 Gold Edition] (Gothic-2-Gold-Edition)
 * Gothic 3
 * In Cold Blood 
 * Jagged Alliance 2
