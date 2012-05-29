@@ -116,7 +116,7 @@ Todo:
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * Gobliiins pack
-* Gothic 2 Gold Edition
+* [Gothic 2 Gold Edition] (Gothic-2-Gold-Edition)
 * Gothic 3
 * In Cold Blood 
 * Jagged Alliance 2
