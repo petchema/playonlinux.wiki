@@ -123,7 +123,7 @@ Todo:
 * Kingpin: Life of Crime
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* MDK 2
+* [MDK 2] (MDK-2)
 * Normality
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
