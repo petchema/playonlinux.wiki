@@ -108,6 +108,7 @@ Todo:
 * Arcanum: Of Steamworks and Magick Obscura
 * Arx Fatalis
 * Beneath a Steel Sky (native exists)
+* Blackwell Bundle
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
 * Commandos 2+3
@@ -131,6 +132,7 @@ Todo:
 * Soulbringer
 * Star Wolves
 * Still Life
+* Tex Murphy: The Pandora Directive
 * Thief™ 2: The Metal Age
 * Treasure Adventure Game
 * Tyrian 2000
