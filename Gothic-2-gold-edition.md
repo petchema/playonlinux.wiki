@@ -6,3 +6,5 @@
         * Manual	["manual.pdf" ]
         * Manual (Night of the Raven)	["manual_addon.pdf" ]
         * Gothic 2 Gold	["gogwrap.exe" GOGGOTHIC2GOLD]
+    - Need directmusic package for music?
+    - Need to set zVidResFullscreenX and zVidResFullscreenY to real resolution in system/Gothic.ini or crashes at startup?
