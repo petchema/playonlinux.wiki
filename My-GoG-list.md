@@ -88,6 +88,7 @@ Work-In-Progress:
 * [BloodRayne (wip)] (BloodRayne)
 * [Creatures Exodus (wip)] (Creatures-Exodus)
 * [Desperados: Wanted Dead or Alive (wip)] (Desperados-Wanted-Dead-Or-Alive)
+* [Gothic 2 Gold Edition (wip)] (Gothic-2-Gold-Edition)
 * [Lionheart: Legacy of the Crusader (wip)] (Lionheart-Legacy-Of-The-Crusader)
 * [Runaway: A Road Adventure (wip)] (Runaway-A-Road-Adventure)
 * [Screamer (wip)] (Screamer)
@@ -99,7 +100,6 @@ Work-In-Progress:
 Broken:
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
-* [Gothic 2 Gold Edition (broken)] (Gothic-2-Gold-Edition)
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Psychonauts (broken)] (Psychonauts)
