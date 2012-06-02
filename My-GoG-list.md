@@ -46,6 +46,7 @@ Done:
 * [Little Big Adventure (Relentless: Twinsen's Adventure) (done)] (Little-Big-Adventure)
 * [Lure of the Temptress (done, scummvm)] (Lure-Of-The-Temptress)
 * [Master of Orion 1+2 (done)] (Master-Of-Orion-1-2)
+* [MDK 2 (done)] (MDK-2)
 * [Might and Magic® 6-pack: Limited Edition (done)] (Might-And-Magic-6-Pack)
 * [Moto Racer (done)] (Moto-Racer)
 * [Nations Gold Edition, The (done)] (The-Nations-Gold-Edition)
@@ -123,7 +124,6 @@ Todo:
 * Kingpin: Life of Crime
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* [MDK 2] (MDK-2)
 * Normality
 * Planescape: Torment
 * Populous™ 2: Trials of the Olympian Gods
