@@ -121,7 +121,7 @@ Todo:
 * Gothic 3
 * In Cold Blood 
 * Jagged Alliance 2
-* Kingpin: Life of Crime
+* [Kingpin: Life of Crime] (Kingpin-Life-Of-Crime)
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Normality
