@@ -80,6 +80,7 @@ Done:
 * [Theme Hospital (done)] (Theme-Hospital)
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
 * [Two Worlds (done)] (Two-Worlds)
+* [UFO: Afterlight (done)] (UFO-Afterlight)
 * [UFO: Aftermath (done)] (Ufo-Aftermath)
 * [Ultima™ 4: Quest of the Avatar (done)] (Ultima-4-Quest-Of-The-Avatar)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
@@ -137,7 +138,6 @@ Todo:
 * Thief™ 2: The Metal Age
 * Treasure Adventure Game
 * Tyrian 2000
-* [UFO: Afterlight] (UFO-Afterlight)
 * Ultima® Underworld 1+2
 * Unreal Gold
 * Wing Commander™ 4: The Price of Freedom
