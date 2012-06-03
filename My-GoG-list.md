@@ -137,5 +137,5 @@ Todo:
 * Treasure Adventure Game
 * Tyrian 2000
 * UFO: Afterlight
-* Ultima™ 4: Quest of the Avatar
+* [Ultima™ 4: Quest of the Avatar] (Ultima-4-Quest-Of-The-Avatar)
 * Unreal Gold
