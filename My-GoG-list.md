@@ -81,6 +81,7 @@ Done:
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
 * [Two Worlds (done)] (Two-Worlds)
 * [UFO: Aftermath (done)] (Ufo-Aftermath)
+* [Ultima™ 4: Quest of the Avatar (done)] (Ultima-4-Quest-Of-The-Avatar)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
 
@@ -137,7 +138,6 @@ Todo:
 * Treasure Adventure Game
 * Tyrian 2000
 * UFO: Afterlight
-* [Ultima™ 4: Quest of the Avatar] (Ultima-4-Quest-Of-The-Avatar)
 * Ultima® Underworld 1+2
 * Unreal Gold
 * Wing Commander™ 4: The Price of Freedom
