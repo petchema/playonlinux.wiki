@@ -1,5 +1,7 @@
 (DOSBox)
 
+* http://www.moongates.com/u4/upgrade/upgrade.htm
+* http://xu4.sourceforge.net/
 * PlayOnLinux 4.1.2-dev
     - Tested with 1.4-dos_support_0.4
     - Install path Program Files/GOG.com/Ultima 4/
