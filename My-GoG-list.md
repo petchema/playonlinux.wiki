@@ -119,7 +119,7 @@ Todo:
 * Descent 3 + Expansion
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
-* Gobliiins pack
+* [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
 * In Cold Blood 
 * Jagged Alliance 2
