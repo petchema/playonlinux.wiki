@@ -117,7 +117,7 @@ Todo:
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
 * Commandos 2+3
-* Descent 3 + Expansion
+* [Descent 3 + Expansion] (Descent-3)
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
