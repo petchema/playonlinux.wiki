@@ -6,3 +6,5 @@
         * Manual	["MANUAL.PDF" ]
         * Readme	["readme.txt" ]
         * Kingpin	["gogwrap.exe" GOGKINGPIN]
+    - Can crash with recent nVidia drivers because version string is longer than expected
+        - http://www.linuxpoweruser.com/?cat=6
