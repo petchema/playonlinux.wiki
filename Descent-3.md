@@ -1,0 +1,1 @@
+* http://www.descentvalhalla.com/d3/help/linux_guide.aspx
