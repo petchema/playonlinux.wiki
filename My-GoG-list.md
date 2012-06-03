@@ -137,7 +137,7 @@ Todo:
 * Thief™ 2: The Metal Age
 * Treasure Adventure Game
 * Tyrian 2000
-* UFO: Afterlight
+* [UFO: Afterlight] (UFO-Afterlight)
 * Ultima® Underworld 1+2
 * Unreal Gold
 * Wing Commander™ 4: The Price of Freedom
