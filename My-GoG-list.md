@@ -41,6 +41,7 @@ Done:
 * [Incredible Machine Mega Pack, The (done)] (The-Incredible-Machine-Mega-Pack)
 * [Iron Storm (done)] (Iron-Storm)
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
+* [Kingpin: Life of Crime (done)] (Kingpin-Life-Of-Crime)
 * [Last Express, The (done)] (The-Last-Express)
 * [Legend of Grimrock (done)] (Legend-Of-Grimrock)
 * [Little Big Adventure (Relentless: Twinsen's Adventure) (done)] (Little-Big-Adventure)
@@ -121,7 +122,6 @@ Todo:
 * Gothic 3
 * In Cold Blood 
 * Jagged Alliance 2
-* [Kingpin: Life of Crime] (Kingpin-Life-Of-Crime)
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Normality
