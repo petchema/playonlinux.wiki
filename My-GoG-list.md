@@ -12,6 +12,7 @@ Done:
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
+* [Descent 3 + Expansion (done)] (Descent-3)
 * [Deus Ex™ GOTY Edition (done)] (Deus-Ex-Goty-Edition)
 * [Divine Divinity (done)] (Divine-Divinity)
 * [Dragonsphere (done)] (Dragonsphere)
@@ -117,7 +118,6 @@ Todo:
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
 * Commandos 2+3
-* [Descent 3 + Expansion] (Descent-3)
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
