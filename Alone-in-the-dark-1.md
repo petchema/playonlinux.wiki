@@ -16,6 +16,7 @@ dosboxAlone1.conf:
     [cpu]
     core=simple
     cputype=pentium_slow
+    cycles=11000
     [mixer]
     nosound=false
     rate=44100
