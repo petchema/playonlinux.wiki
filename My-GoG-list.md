@@ -134,6 +134,7 @@ Todo:
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
 * Soulbringer
+* Space Rangers 2: Reboot
 * Star Wolves
 * Still Life
 * Tex Murphy: The Pandora Directive
