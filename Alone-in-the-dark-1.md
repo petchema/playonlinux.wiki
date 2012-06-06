@@ -1,6 +1,6 @@
 (DOSBox)
 * PlayOnLinux 4.1.2-dev
-    - Tested with 1.4-dos_suppport_0.4
+    - Tested with 1.4-dos_suppport_0.5
     - Install path Program Files/GOG.com/Alone in the Dark/
     - Shortcuts:
         * Manual	["manual.pdf" ]
