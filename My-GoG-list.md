@@ -125,7 +125,7 @@ Todo:
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
 * In Cold Blood 
-* Jagged Alliance 2
+* [Jagged Alliance 2] (Jagged-Alliance-2)
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Normality
