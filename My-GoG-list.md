@@ -112,7 +112,7 @@ Broken:
 * [Psychonauts (broken)] (Psychonauts)
 
 Todo:
-* Alone in the Dark 3
+* [Alone in the Dark 3] (Alone-In-The-Dark-3)
 * Arcanum: Of Steamworks and Magick Obscura
 * Arx Fatalis
 * Beneath a Steel Sky (native exists)
