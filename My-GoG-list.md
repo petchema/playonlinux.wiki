@@ -3,6 +3,7 @@ Done:
 * [Age of Wonders 3: Shadow Magic (done)](Age-of-Wonders-3-Shadow-Magic)
 * [Alone in the Dark 1 (done)] (Alone-In-The-Dark-1)
 * [Alone in the Dark 2 (done)] (Alone-In-The-Dark-2)
+* [Alone in the Dark 3 (done)] (Alone-In-The-Dark-3)
 * [Anachronox (done)] (Anachronox)
 * [Another World: 15th Anniversary Edition (done)] (Another-World-15th-Anniversary-Edition)
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
@@ -112,7 +113,6 @@ Broken:
 * [Psychonauts (broken)] (Psychonauts)
 
 Todo:
-* [Alone in the Dark 3] (Alone-In-The-Dark-3)
 * Arcanum: Of Steamworks and Magick Obscura
 * Arx Fatalis
 * Beneath a Steel Sky (native exists)
