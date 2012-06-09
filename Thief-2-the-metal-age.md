@@ -1,8 +1,9 @@
 * PlayOnLinux 4.1.2-dev
-    - Tested with Wine 1.5.5
+    - Tested with Wine 1.3.35, 1.5.5
     - Install path Program Files/GOG.com/Thief 2/
     - Shortcuts:
         * Manual	["Manual.pdf" ]
         * Thief 2 - The Metal Age (no ddfix)	["thief2_no_ddfix.exe" ]
         * Thief 2 - The Metal Age	["thief2.exe" ]
+    - Mouse lags in menus with Wine 1.5.5 and DDFix, whereas 1.3.35 is fine!
     - Both kept on crashing upon starting a game until I installed icodecs
