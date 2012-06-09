@@ -138,7 +138,7 @@ Todo:
 * Star Wolves
 * Still Life
 * Tex Murphy: The Pandora Directive
-* Thief™ 2: The Metal Age
+* [Thief™ 2: The Metal Age] (Thief-2-The-Metal-Age)
 * Treasure Adventure Game
 * Tyrian 2000
 * Ultima® Underworld 1+2
