@@ -63,6 +63,7 @@ Done:
 * [Oddworld: Abe's Oddysee (done)] (Oddworld-Abes-Oddysee)
 * [Outcast (done)] (Outcast)
 * [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
+* [Planescape: Torment (done)] (Planetscape-Torment)
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * [Realms of Arkania 3 (done)] (Realms-Of-Arkania-3)
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
@@ -130,7 +131,6 @@ Todo:
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Normality
-* [Planescape: Torment] (Planetscape-Torment)
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
