@@ -41,6 +41,7 @@ Done:
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
 * [Icewind Dale Complete (done)] (Icewind-Dale-Complete)
 * [Icewind Dale 2 Complete (done)] (Icewind-Dale-2-Complete)
+* [In Cold Blood (done)] (In-Cold-Blood)
 * [Incoming + Incoming Forces (done)] (Incoming-Incoming-Forces)
 * [Incredible Machine Mega Pack, The (done)] (The-Incredible-Machine-Mega-Pack)
 * [Iron Storm (done)] (Iron-Storm)
@@ -126,7 +127,6 @@ Todo:
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
-* [In Cold Blood ] (In-Cold-Blood)
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Normality
