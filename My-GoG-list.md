@@ -130,7 +130,7 @@ Todo:
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Normality
-* Planescape: Torment
+* [Planescape: Torment] (Planetscape-Torment)
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
 * Sherlock Holmes: Secret of the Silver Earring
