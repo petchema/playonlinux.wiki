@@ -130,6 +130,7 @@ Todo:
 * Gothic 3
 * Lands of Lore™ 1+2
 * Little Big Adventure 2 (Twinsen's Odyssey)
+* Moto Racer 2
 * Normality
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
