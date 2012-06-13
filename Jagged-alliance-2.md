@@ -5,3 +5,4 @@
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
         * Jagged Alliance 2	["ja2.exe" ]
+* See also http://tron.homeunix.org/ja2/
