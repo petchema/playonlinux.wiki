@@ -21,6 +21,7 @@ Useful links:
 * DOSBox compatibility page http://www.dosbox.com/comp_list.php?letter=a
 * VOGONS (very old games on new systems) forums: http://vogons.zetafleet.com/
 
+* http://www.gog.com/en/mix/games_with_a_gnulinux_port
 * http://www.gog.com/en/forum/general/gog_games_that_are_working_fine_with_linux_wine
 * http://www.gog.com/en/mix/games_compatible_with_scummvm
 * http://www.gog.com/en/forum/general/dosbox_tips
