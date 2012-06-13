@@ -6,3 +6,4 @@
         * Manual	["manual.pdf" ]
         * Map	["map.pdf" ]
         * Arx Fatalis	["ARX.exe" ]
+* See also http://arx.parpg.net/
