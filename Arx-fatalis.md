@@ -6,4 +6,6 @@
         * Manual	["manual.pdf" ]
         * Map	["map.pdf" ]
         * Arx Fatalis	["ARX.exe" ]
+* Portrait not showing up on character creation screen
+    - Problem since 1.5.1 http://bugs.winehq.org/show_bug.cgi?id=30328
 * See also http://arx.parpg.net/
