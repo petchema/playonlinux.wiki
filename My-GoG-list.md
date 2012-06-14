@@ -117,9 +117,11 @@ Broken:
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Psychonauts (broken)] (Psychonauts)
 
+Won't do:
+* Beneath a Steel Sky (native exists)
+
 Todo:
 * Arcanum: Of Steamworks and Magick Obscura
-* Beneath a Steel Sky (native exists)
 * Blackwell Bundle
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
