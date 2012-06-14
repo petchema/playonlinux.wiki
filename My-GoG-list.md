@@ -7,6 +7,7 @@ Done:
 * [Anachronox (done)] (Anachronox)
 * [Another World: 15th Anniversary Edition (done)] (Another-World-15th-Anniversary-Edition)
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
+* [Arx Fatalis (done)] (Arx-Fatalis)
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
 * [Baldur's Gate 2 Complete (done)] (Baldurs-Gate-2)
 * [Betrayal at Krondor Pack (done)] (Betrayal-At-Krondor-Pack)
@@ -118,7 +119,6 @@ Broken:
 
 Todo:
 * Arcanum: Of Steamworks and Magick Obscura
-* [Arx Fatalis] (Arx-Fatalis)
 * Beneath a Steel Sky (native exists)
 * Blackwell Bundle
 * Blood (One Unit Whole Blood)
