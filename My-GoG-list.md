@@ -140,7 +140,7 @@ Todo:
 * Soulbringer
 * Space Rangers 2: Reboot
 * Star Wolves
-* Still Life
+* [Still Life] (Still-Life)
 * Tex Murphy: The Pandora Directive
 * Treasure Adventure Game
 * Tyrian 2000
