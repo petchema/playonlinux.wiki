@@ -14,6 +14,7 @@ Done:
 * [Broken Sword: Director's Cut + The Original Game (done)] (Broken-Sword-1-Directors-Cut)
 * [Broken Sword 2: Remastered + The Original Game (done)] (Broken-Sword-2-Directors-Cut)
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
+* [Commandos 2+3 (done)] (Commandos-2-3)
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
 * [Descent 3 + Expansion (done)] (Descent-3)
@@ -125,7 +126,6 @@ Todo:
 * Blackwell Bundle
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
-* [Commandos 2+3] (Commandos-2-3)
 * Dream Pinball 3D
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
