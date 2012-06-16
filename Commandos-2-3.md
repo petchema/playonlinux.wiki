@@ -8,4 +8,4 @@
         * Readme	["Commandos 3 - Destination Berlin/Readme.rtf" ]
         * Manual	["Commandos 3 - Destination Berlin/manual.pdf" ]
         * Commandos 3 - Destination Berlin	["Commandos 3 - Destination Berlin/Commandos3.exe" ]
-    - gogwrap seems to disable Alt-Tab for Commandos 2
+    - gogwrap seems to disable Alt-Tab for Commandos 2 (comm2.exe)
