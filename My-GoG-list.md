@@ -118,6 +118,7 @@ Broken:
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Psychonauts (broken)] (Psychonauts)
+* [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 
 Won't do:
 * Beneath a Steel Sky (native exists)
@@ -137,7 +138,6 @@ Todo:
 * Normality
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
-* [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 * Soulbringer
 * Space Rangers 2: Reboot
 * Star Wolves
