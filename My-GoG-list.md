@@ -137,7 +137,7 @@ Todo:
 * Normality
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
-* Sherlock Holmes: Secret of the Silver Earring
+* [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 * Soulbringer
 * Space Rangers 2: Reboot
 * Star Wolves
