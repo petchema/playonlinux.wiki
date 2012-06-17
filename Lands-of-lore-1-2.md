@@ -9,6 +9,7 @@
         * Manual	["Lands of Lore 2/manual.pdf" ]
         * Graphic mode setup	["Graphic mode setup.exe" GOGLANDSOFLORE2]
         * Lands Of Lore - Guardians of Destiny	["DOSBOX/DOSBox.exe" -conf dosboxLOL2.conf -noconsole -c "exit"]
+    - Could be worth reading http://www.rpgwatch.com/forums/showthread.php?t=10298 so there's a windows DirectX 3 version, somewhere
 
 dosboxLOL1.conf:
 
