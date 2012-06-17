@@ -132,7 +132,7 @@ Todo:
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
-* Lands of Lore™ 1+2
+* [Lands of Lore™ 1+2] (Lands-Of-Lore-1-2)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Moto Racer 2
 * Normality
