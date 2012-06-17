@@ -79,6 +79,7 @@ Done:
 * [Simon the Sorcerer 2 (done, scummvm)] (Simon-The-Sorcerer-2)
 * [Space Quest 4+5+6 (done)] (Space-Quest-4-5-6)
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
+* [Still Life (done)] (Still-Life)
 * [Stonekeep (done)] (Stonekeep)
 * [Syberia (done)] (Syberia)
 * [Syberia 2 (done)] (Syberia-2)
@@ -140,7 +141,6 @@ Todo:
 * Soulbringer
 * Space Rangers 2: Reboot
 * Star Wolves
-* [Still Life] (Still-Life)
 * Tex Murphy: The Pandora Directive
 * Treasure Adventure Game
 * Tyrian 2000
