@@ -50,6 +50,7 @@ Done:
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
 * [Jagged Alliance 2 (done)] (Jagged-Alliance-2)
 * [Kingpin: Life of Crime (done)] (Kingpin-Life-Of-Crime)
+* [Lands of Lore™ 1+2 (done)] (Lands-Of-Lore-1-2)
 * [Last Express, The (done)] (The-Last-Express)
 * [Legend of Grimrock (done)] (Legend-Of-Grimrock)
 * [Little Big Adventure (Relentless: Twinsen's Adventure) (done)] (Little-Big-Adventure)
@@ -132,7 +133,6 @@ Todo:
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
-* [Lands of Lore™ 1+2] (Lands-Of-Lore-1-2)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Moto Racer 2
 * Normality
