@@ -142,8 +142,11 @@ Todo:
 * Space Rangers 2: Reboot
 * Star Wolves
 * Tex Murphy: The Pandora Directive
+* Tom Clancy's Splinter Cell®
 * Treasure Adventure Game
 * Tyrian 2000
 * Ultima® Underworld 1+2
+* Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
 * Wing Commander™ 4: The Price of Freedom
+* Worlds of Ultima: The Savage Empire
