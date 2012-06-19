@@ -134,7 +134,7 @@ Todo:
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* Moto Racer 2
+* [Moto Racer 2] (Moto-Racer-2)
 * Normality
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
