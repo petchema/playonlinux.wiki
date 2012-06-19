@@ -3,3 +3,4 @@
     - Install path Program Files/GOG.com/Moto Racer 2/
     - Shortcut:
         * Moto Racer 2	["MotoRacer2.exe" ]
+    - Defaults to DirectDraw (not Direct3D), does not see Direct3D support
