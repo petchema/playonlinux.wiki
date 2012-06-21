@@ -115,6 +115,7 @@ Work-In-Progress:
 
 Broken:
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
+* [Dream Pinball 3D (broken)] (Dream-Pinball-3D)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
@@ -130,7 +131,6 @@ Todo:
 * Blackwell Bundle
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
-* [Dream Pinball 3D] (Dream-Pinball-3D)
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
