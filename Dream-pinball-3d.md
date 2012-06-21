@@ -9,4 +9,5 @@
         - Fixed by installing d3dx9 _before_ installing the game
     - Display freezes when hitting Enter to start a game
     - Tons of fixme:quartz:Parser_OutputPin_QueryInterface No interface for {56a868a5-0ad4-11ce-b03a-0020af0ba770}!
+        - Disappears by installing native devenum and quartz
     - Non 0 exitcode
