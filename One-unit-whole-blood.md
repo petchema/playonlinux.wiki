@@ -56,6 +56,18 @@ dosboxBlood_addon.conf:
     CRYPTIC.EXE
     exit
 
+dosboxBlood_setup.conf:
+
+    same, but
+    [autoexec]
+    @ECHO OFF
+    mount C "."
+    imgmount D game.inst -t iso
+    c:
+    cls
+    setup.exe
+    exit
+
 dosboxBlood_client.conf:
 
     same, but
