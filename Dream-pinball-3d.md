@@ -5,3 +5,4 @@
         * Manual	["Manual.pdf" ]
         * Glossary	["glossary.pdf" ]
         * Dream Pinball 3D	["dp3d.exe" ]
+    - "Erreur: Data/Table01/Textures/Data/Menu/lang/logo_1_eng.tga"
