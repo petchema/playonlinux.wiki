@@ -137,7 +137,7 @@ Todo:
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Normality
 * Populous™ 2: Trials of the Olympian Gods
-* Postal 2
+* POSTAL 2 Complete
 * Sacrifice
 * Soulbringer
 * Space Rangers 2: Reboot
