@@ -11,6 +11,7 @@ Done:
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
 * [Baldur's Gate 2 Complete (done)] (Baldurs-Gate-2)
 * [Betrayal at Krondor Pack (done)] (Betrayal-At-Krondor-Pack)
+* [Blood (One Unit Whole Blood) (done)] (One-Unit-Whole-Blood)
 * [Broken Sword: Director's Cut + The Original Game (done)] (Broken-Sword-1-Directors-Cut)
 * [Broken Sword 2: Remastered + The Original Game (done)] (Broken-Sword-2-Directors-Cut)
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
@@ -129,7 +130,6 @@ Won't do:
 Todo:
 * Arcanum: Of Steamworks and Magick Obscura
 * Blackwell Bundle
-* [Blood (One Unit Whole Blood)] (One-Unit-Whole-Blood)
 * Chessmaster® 9000
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
