@@ -130,7 +130,7 @@ Todo:
 * Blackwell Bundle
 * Blood (One Unit Whole Blood)
 * Chessmaster® 9000
-* Dream Pinball 3D
+* [Dream Pinball 3D] (Dream-Pinball-3D)
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
