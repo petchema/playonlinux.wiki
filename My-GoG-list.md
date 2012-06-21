@@ -118,6 +118,7 @@ Broken:
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
+* [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
 * [Psychonauts (broken)] (Psychonauts)
 * [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 
@@ -134,7 +135,6 @@ Todo:
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* [Moto Racer 2] (Moto-Racer-2)
 * Normality
 * Populous™ 2: Trials of the Olympian Gods
 * Sacrifice
