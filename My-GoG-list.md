@@ -143,7 +143,7 @@ Todo:
 * Space Rangers 2: Reboot
 * Star Wolves
 * Tex Murphy: The Pandora Directive
-* Tom Clancy's Splinter Cell®
+* [Tom Clancy's Splinter Cell®] (Tom-Clancys-Splinter-Cell)
 * Treasure Adventure Game
 * Tyrian 2000
 * Ultima® Underworld 1+2
