@@ -5,3 +5,5 @@
         * Manual	["manual.pdf" ]
         * Readme	["Readme.txt" ]
         * Planescape Torment	["Torment.exe" ]
+   - Compatible with Widescreen mod script
+   - Could also be worth considering: http://www.gog.com/en/news/mod_spotlight_planescape_torment_mods_guide/
