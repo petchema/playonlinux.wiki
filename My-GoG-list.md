@@ -92,6 +92,7 @@ Done:
 * [Theme Hospital (done)] (Theme-Hospital)
 * [Thief™ 2: The Metal Age (done)] (Thief-2-The-Metal-Age)
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
+* [Tom Clancy's Splinter Cell® (done)] (Tom-Clancys-Splinter-Cell)
 * [Two Worlds (done)] (Two-Worlds)
 * [UFO: Afterlight (done)] (UFO-Afterlight)
 * [UFO: Aftermath (done)] (Ufo-Aftermath)
@@ -144,7 +145,6 @@ Todo:
 * Space Rangers 2: Reboot
 * Star Wolves
 * Tex Murphy: The Pandora Directive
-* [Tom Clancy's Splinter Cell®] (Tom-Clancys-Splinter-Cell)
 * Treasure Adventure Game
 * Tyrian 2000
 * Ultima® Underworld 1+2
