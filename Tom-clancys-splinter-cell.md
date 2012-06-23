@@ -7,3 +7,4 @@
         * Readme	["Readme.rtf" ]
         * Reference Card	["reference card.pdf" ]
         * Splinter Cell	["system/SplinterCell.exe" ]
+    - According to several tests on the AppDB, it doesn't work well in fullscreen, and needs virtual desktop
