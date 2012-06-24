@@ -143,7 +143,7 @@ Todo:
 * Sacrifice
 * Soulbringer
 * Space Rangers 2: Reboot
-* Star Wolves
+* [Star Wolves] (Star-Wolves)
 * Tex Murphy: The Pandora Directive
 * Treasure Adventure Game
 * Tyrian 2000
