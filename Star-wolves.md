@@ -4,3 +4,7 @@
     - Shortcuts:
         * Manual	["manual.pdf" ]
         * Star Wolves	["StarWolves.exe" ]
+   - Display glitches:
+        * Black background below menu texts
+        * Pilot portraits rendered all white
+   - Fixed by d3dx9 package (d3dx9_36.dll?)
