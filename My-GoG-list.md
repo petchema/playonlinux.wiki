@@ -63,6 +63,7 @@ Done:
 * [Moto Racer (done)] (Moto-Racer)
 * [Nations Gold Edition, The (done)] (The-Nations-Gold-Edition)
 * [Neverwinter Nights: Diamond Edition (done, native exists)] (Neverwinter-Nights-Diamond-Edition)
+* [Normality (done)] (Normality)
 * [Nox™ (done)] (Nox)
 * [Oddworld: Abe's Exoddus (done)] (Oddworld-Abes-Exoddus)
 * [Oddworld: Abe's Oddysee (done)] (Oddworld-Abes-Oddysee)
@@ -138,7 +139,6 @@ Todo:
 * [Gobliiins pack] (Gobliiins-Pack)
 * Gothic 3
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* [Normality] (Normality)
 * Populous™ 2: Trials of the Olympian Gods
 * POSTAL 2 Complete
 * Sacrifice
