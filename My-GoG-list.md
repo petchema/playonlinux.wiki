@@ -40,6 +40,7 @@ Done:
 * [Gabriel Knight 2: The Beast Within (done)] (Gabriel-Knight-2-The-Beast-Within)
 * [Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (done)] (Gabriel-Knight-3-Blood-Of-The-Sacred-Blood-Of-The-Damned)
 * [Giants: Citizen Kabuto (done)] (Giants-Citizen-Kabuto)
+* [Gothic (done)] (Gothic)
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
 * [Icewind Dale Complete (done)] (Icewind-Dale-Complete)
@@ -134,7 +135,6 @@ Todo:
 * Chessmaster® 9000
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
-* [Gothic] (Gothic)
 * Gothic 3
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Normality
