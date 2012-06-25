@@ -16,5 +16,7 @@
     - Still very slow, most probably default settings are way too high
     - Mouse escapes, enable mousewrapoverride=force
         * Much worse. GrabFullScreen?
+            * No... DXGrab?
+                * Nope :(
     - Still black sky, black stains on the ground
 
