@@ -5,3 +5,4 @@
         * Readme	["readme.txt" ]
         * Manual	["Manual.pdf" ]
         * Gothic 3	["Gothic3.exe" ]
+    - err:d3dcompiler:compile_shader HLSL shader parsing failed.
