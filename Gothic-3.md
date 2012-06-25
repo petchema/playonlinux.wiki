@@ -8,3 +8,4 @@
         * Gothic 3	["Gothic3.exe" ]
     - err:d3dcompiler:compile_shader HLSL shader parsing failed.
         * Fixed by dxfullsetup
+    - Black sky, black stains on the ground, very slow
