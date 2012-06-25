@@ -97,6 +97,7 @@ Done:
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
 * [Tom Clancy's Splinter Cell® (done)] (Tom-Clancys-Splinter-Cell)
 * [Two Worlds (done)] (Two-Worlds)
+* [Tyrian 2000 (done)] (Tyrian-2000)
 * [UFO: Afterlight (done)] (UFO-Afterlight)
 * [UFO: Aftermath (done)] (Ufo-Aftermath)
 * [Ultima™ 4: Quest of the Avatar (done)] (Ultima-4-Quest-Of-The-Avatar)
@@ -146,7 +147,6 @@ Todo:
 * Space Rangers 2: Reboot
 * Tex Murphy: The Pandora Directive
 * Treasure Adventure Game
-* [Tyrian 2000] (Tyrian-2000)
 * Ultima® Underworld 1+2
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
