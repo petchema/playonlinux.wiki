@@ -10,3 +10,5 @@
         * Fixed by dxfullsetup
     - Black sky, black stains on the ground, very slow
     - Installed the community patch 1.74
+        * Immediately fixes some issues like keyboard remapping
+        * exitcode != 0 though
