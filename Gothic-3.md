@@ -1,0 +1,7 @@
+* PlayOnLinux 4.1.3-dev
+    - Tested with Wine 1.5.5
+    - Install path Program Files/GOG.com/Gothic 3/
+    - Shortcuts:
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
+        * Gothic 3	["Gothic3.exe" ]
