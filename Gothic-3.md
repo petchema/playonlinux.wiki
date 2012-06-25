@@ -19,4 +19,5 @@
             * No... DXGrab?
                 * Nope :(
     - Still black sky, black stains on the ground
+        * Use Direct3D/AlwaysOffscreen=enabled as a workaround http://bugs.winehq.org/show_bug.cgi?id=23012
 
