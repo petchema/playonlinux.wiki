@@ -8,6 +8,7 @@
         * Gothic 3	["Gothic3.exe" ]
     - err:d3dcompiler:compile_shader HLSL shader parsing failed.
         * Fixed by dxfullsetup
+    - Slow loading
     - Black sky, black stains on the ground, very slow
     - Installed the community patch 1.74
         * Immediately fixes some issues like keyboard remapping
