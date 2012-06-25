@@ -146,7 +146,7 @@ Todo:
 * Space Rangers 2: Reboot
 * Tex Murphy: The Pandora Directive
 * Treasure Adventure Game
-* Tyrian 2000
+* [Tyrian 2000] (Tyrian-2000)
 * Ultima® Underworld 1+2
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
