@@ -13,3 +13,5 @@
     - Installed the community patch 1.74
         * Immediately fixes some issues like keyboard remapping
         * exitcode != 0 though
+    - Still very slow, most probably default settings are way too high
+    - Mouse escapes, enable mousewrapoverride=force
