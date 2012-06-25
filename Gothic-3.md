@@ -9,3 +9,4 @@
     - err:d3dcompiler:compile_shader HLSL shader parsing failed.
         * Fixed by dxfullsetup
     - Black sky, black stains on the ground, very slow
+    - Installed the community patch 1.74
