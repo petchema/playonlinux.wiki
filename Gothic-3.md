@@ -1,3 +1,4 @@
+"Gothic 3 pb/cpt/sb rvc1.6 iv1.60.29"
 * PlayOnLinux 4.1.3-dev
     - Tested with Wine 1.5.5
     - Install path Program Files/GOG.com/Gothic 3/
@@ -6,3 +7,4 @@
         * Manual	["Manual.pdf" ]
         * Gothic 3	["Gothic3.exe" ]
     - err:d3dcompiler:compile_shader HLSL shader parsing failed.
+        * Fixed by dxfullsetup
