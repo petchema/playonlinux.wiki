@@ -15,3 +15,4 @@
         * exitcode != 0 though
     - Still very slow, most probably default settings are way too high
     - Mouse escapes, enable mousewrapoverride=force
+        * Much worse. Maybe mouse just escapes because the program is too slow?
