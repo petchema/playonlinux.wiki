@@ -12,6 +12,7 @@
         * Ship Editor	["DOSBOX/DOSBox.exe" -conf dosboxT2K_addon.conf]
         * Graphic mode setup	["Graphic mode setup.exe" GOGTYRIAN2000]
         * Tyrian 2000	["DOSBOX/DOSBox.exe" -conf dosboxT2K.conf -noconsole -c "exit"]
+* Native exists: https://code.google.com/p/opentyrian/
 
 dosboxT2K.conf:
 
