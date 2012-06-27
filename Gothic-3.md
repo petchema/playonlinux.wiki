@@ -20,4 +20,5 @@
                 * Nope :(
     - Still black sky, black stains on the ground
         * Use Direct3D/AlwaysOffscreen=enabled as a workaround http://bugs.winehq.org/show_bug.cgi?id=23012
-
+    - According to Alexey Loukianov http://appdb.winehq.org/objectManager.php?sClass=version&iId=6012&iTestingId=71819, need Timer.ThreadSafe=false in Ini/ge3.ini for good performance
+        * in GOG edition, there's no Timer.ThreadSafe key in this file...?
