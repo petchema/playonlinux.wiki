@@ -123,6 +123,7 @@ Broken:
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
 * [Dream Pinball 3D (broken)] (Dream-Pinball-3D)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
+* [Gothic 3 (broken)] (Gothic-3)
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
@@ -138,7 +139,6 @@ Todo:
 * Chessmaster® 9000
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
-* [Gothic 3] (Gothic-3)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Populous™ 2: Trials of the Olympian Gods
 * POSTAL 2 Complete
