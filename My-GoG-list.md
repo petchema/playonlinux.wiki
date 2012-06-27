@@ -143,7 +143,7 @@ Todo:
 * Populous™ 2: Trials of the Olympian Gods
 * POSTAL 2 Complete
 * Sacrifice
-* Soulbringer
+* [Soulbringer] (Soulbringer)
 * Space Rangers 2: Reboot
 * Tex Murphy: The Pandora Directive
 * Treasure Adventure Game
