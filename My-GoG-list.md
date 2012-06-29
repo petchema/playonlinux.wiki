@@ -105,6 +105,7 @@ Done:
 * [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
 
 Work-In-Progress:
+* [Broken Sword 4: The Angel of Death (Secrets of the Ark)] (Broken-Sword-4)
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
 * [BloodRayne (wip)] (BloodRayne)
@@ -120,7 +121,6 @@ Work-In-Progress:
 * [XIII (wip)] (XIII)
 
 Broken:
-* [Broken Sword 4: The Angel of Death (Secrets of the Ark) (broken)] (Broken-Sword-4)
 * [Dream Pinball 3D (broken)] (Dream-Pinball-3D)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
 * [Gothic 3 (broken)] (Gothic-3)
