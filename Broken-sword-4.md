@@ -6,6 +6,10 @@
     - http://bugs.winehq.org/show_bug.cgi?id=12966#c20: The crash seems to be due to wined3d trying to access an already freed surface (see d3d log). It's probably similar to the refcount issue with bug 10758. http://bugs.winehq.org/show_bug.cgi?id=10758
 * PlayOnLinux 4.1.3-dev
     - Tested with Wine 1.5.7
+    - Install path Program Files/GOG.com/Broken Sword - The Angel of Death/
+    - Shortcuts:
+        * Manual	["manual.pdf" ]
+        * Broken Sword - The Angel of Death	["bs4pc.exe" ]
     - "Movie projector effect"
         - Install dxfullsetup => fixed (actually only d3dx9_36.dll needed? http://appdb.winehq.org/objectManager.php?sClass=version&iId=12655&iTestingId=72355)
 
