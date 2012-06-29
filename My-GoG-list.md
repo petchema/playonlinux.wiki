@@ -129,6 +129,7 @@ Broken:
 * [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
 * [Psychonauts (broken)] (Psychonauts)
 * [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
+* [Soulbringer (broken)] (Soulbringer)
 
 Won't do:
 * Beneath a Steel Sky (native exists)
@@ -143,7 +144,6 @@ Todo:
 * Populous™ 2: Trials of the Olympian Gods
 * POSTAL 2 Complete
 * Sacrifice
-* [Soulbringer] (Soulbringer)
 * Space Rangers 2: Reboot
 * Tex Murphy: The Pandora Directive
 * Treasure Adventure Game
