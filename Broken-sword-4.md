@@ -7,7 +7,7 @@
 * PlayOnLinux 4.1.3-dev
     - Tested with Wine 1.5.7
     - "Movie projector effect"
-    - Install dxfullsetup
+        - Install dxfullsetup => fixed (actually only d3dx9_36.dll needed? http://appdb.winehq.org/objectManager.php?sClass=version&iId=12655&iTestingId=72355)
 
 * COG10:
     * Installs ok, creates shortcuts:
