@@ -137,7 +137,7 @@ Won't do:
 
 Todo:
 * Arcanum: Of Steamworks and Magick Obscura
-* Chessmaster® 9000
+* [Chessmaster® 9000] (Chessmaster-9000)
 * Duke Nukem 3D: Atomic Edition
 * Geneforge 1-5
 * [Gobliiins pack] (Gobliiins-Pack)
