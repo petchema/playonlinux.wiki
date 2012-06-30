@@ -6,3 +6,4 @@
         * Readme	["ReadMe.txt" ]
         * Chessmaster 9000	["gogwrap.exe" GOGCHESSMASTER9K]
     - gogwrap seems to run Chessmaster.exe
+    - Lots of display/ergonomic issues, only slightly improved by using directdrawrenderer = gdi
