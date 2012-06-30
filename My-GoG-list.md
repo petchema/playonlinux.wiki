@@ -139,6 +139,7 @@ Todo:
 * Arcanum: Of Steamworks and Magick Obscura
 * Chessmaster® 9000
 * Duke Nukem 3D: Atomic Edition
+* Geneforge 1-5
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Populous™ 2: Trials of the Olympian Gods
@@ -151,4 +152,5 @@ Todo:
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
 * Wing Commander™ 4: The Price of Freedom
+* Whispered World, The
 * Worlds of Ultima: The Savage Empire
