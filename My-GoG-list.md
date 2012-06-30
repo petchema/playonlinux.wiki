@@ -122,6 +122,7 @@ Work-In-Progress:
 * [XIII (wip)] (XIII)
 
 Broken:
+* [Chessmaster® 9000 (broken)] (Chessmaster-9000)
 * [Dream Pinball 3D (broken)] (Dream-Pinball-3D)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
 * [Gothic 3 (broken)] (Gothic-3)
@@ -137,7 +138,6 @@ Won't do:
 
 Todo:
 * Arcanum: Of Steamworks and Magick Obscura
-* [Chessmaster® 9000] (Chessmaster-9000)
 * Duke Nukem 3D: Atomic Edition
 * Geneforge 1-5
 * [Gobliiins pack] (Gobliiins-Pack)
