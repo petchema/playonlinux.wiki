@@ -15,6 +15,7 @@ Done:
 * [Broken Sword: Director's Cut + The Original Game (done)] (Broken-Sword-1-Directors-Cut)
 * [Broken Sword 2: Remastered + The Original Game (done)] (Broken-Sword-2-Directors-Cut)
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
+* [Broken Sword 4: The Angel of Death (Secrets of the Ark) (done)] (Broken-Sword-4)
 * [Commandos 2+3 (done)] (Commandos-2-3)
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
@@ -105,7 +106,6 @@ Done:
 * [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
 
 Work-In-Progress:
-* [Broken Sword 4: The Angel of Death (Secrets of the Ark)] (Broken-Sword-4)
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
 * [BloodRayne (wip)] (BloodRayne)
