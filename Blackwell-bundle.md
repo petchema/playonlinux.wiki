@@ -10,3 +10,4 @@
         * Episode 3 - Blackwell Convergence	["Convergence/Convergence.exe" ]
         * Setup	["Deception/winsetup.exe" ]
         * Episode 4 - Blackwell Deception	["Deception/Deception.exe" ]
+    - Exitcode != 0
