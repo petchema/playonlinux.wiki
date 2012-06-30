@@ -136,7 +136,7 @@ Won't do:
 
 Todo:
 * Arcanum: Of Steamworks and Magick Obscura
-* Blackwell Bundle
+* [Blackwell Bundle] (Blackwell-Bundle)
 * Chessmaster® 9000
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
