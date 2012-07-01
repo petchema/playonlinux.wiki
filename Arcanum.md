@@ -9,3 +9,7 @@
         * Script Maker	["ScrMaker.exe" ]
         * Reference	["Reference.html" ]
         * Arcanum Of Steamworks and Magick Obscura	["Arcanum.exe" ]
+   - Graphic bugs, mainly transparent characters
+        * I don't remember that from my old tests with COG10... Regression in Wine, or fix in COG?
+        * http://appdb.winehq.org/objectManager.php?sClass=version&iId=22375 suggest adding parameters "-No3d -doublebuffer -fullscreen"
+            - Maybe "-No3d -doublebuffer" is a good start
