@@ -1,0 +1,15 @@
+* PlayOnLinux 4.1.3-dev
+    - Tested with Wine 1.5.5
+    - Install path Program Files/GOG.com/Geneforge/
+    - Shortcuts:
+        * Manual	["Geneforge/Geneforge Manual.pdf" ]
+        * Geneforge	["Geneforge/Geneforge.exe" ]
+        * Manual	["Geneforge 2/Geneforge 2 Manual.pdf" ]
+        * Geneforge 2	["Geneforge 2/Geneforge 2.exe" ]
+        * Manual	["Geneforge 3/Geneforge 3 Manual.pdf" ]
+        * Geneforge 3	["Geneforge 3/Geneforge 3.exe" ]
+        * Manual	["Geneforge 4/Geneforge 4 Manual.pdf" ]
+        * Geneforge 4	["Geneforge 4/Geneforge 4.exe" ]
+        * Manual	["Geneforge 5/Geneforge 5 Manual.pdf" ]
+        * Geneforge 5	["Geneforge 5/Geneforge 5.exe" ]
+    - Mouse capture recommended
