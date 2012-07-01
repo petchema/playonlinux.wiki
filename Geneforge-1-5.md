@@ -13,3 +13,5 @@
         * Manual	["Geneforge 5/Geneforge 5 Manual.pdf" ]
         * Geneforge 5	["Geneforge 5/Geneforge 5.exe" ]
     - Mouse capture recommended
+        * GrabFullscreen not sufficient
+
