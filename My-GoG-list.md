@@ -138,7 +138,7 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* Arcanum: Of Steamworks and Magick Obscura
+* [Arcanum: Of Steamworks and Magick Obscura] (Arcanum)
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
