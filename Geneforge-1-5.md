@@ -14,4 +14,5 @@
         * Geneforge 5	["Geneforge 5/Geneforge 5.exe" ]
     - Mouse capture recommended
         * GrabFullscreen not sufficient
+            * Nor DXGrab... :(
 
