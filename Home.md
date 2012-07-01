@@ -16,6 +16,7 @@ Useful links:
 * [Useful registry keys] (http://wiki.winehq.org/UsefulRegistryKeys)
 * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
+* wine-bugs ML http://osdir.com/ml/wine-bugs/
 * [COG10 compatiblity database] (http://www.codeweavers.com/compatibility/search/)
 
 * DOSBox compatibility page http://www.dosbox.com/comp_list.php?letter=a
