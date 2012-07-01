@@ -16,4 +16,4 @@
         * GrabFullscreen not sufficient
             * Nor DXGrab... :(
                 * Ah, MouseWarpOverride=force does the trick
-
+    - Text clipping http://bugs.winehq.org/show_bug.cgi?id=26365
