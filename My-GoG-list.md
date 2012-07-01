@@ -112,6 +112,7 @@ Work-In-Progress:
 * [BloodRayne (wip)] (BloodRayne)
 * [Creatures Exodus (wip)] (Creatures-Exodus)
 * [Desperados: Wanted Dead or Alive (wip)] (Desperados-Wanted-Dead-Or-Alive)
+* [Geneforge 1-5 (wip)] (Geneforge-1-5)
 * [Gothic 2 Gold Edition (wip)] (Gothic-2-Gold-Edition)
 * [Gothic 3 (wip)] (Gothic-3)
 * [Lionheart: Legacy of the Crusader (wip)] (Lionheart-Legacy-Of-The-Crusader)
@@ -139,7 +140,6 @@ Won't do:
 Todo:
 * Arcanum: Of Steamworks and Magick Obscura
 * Duke Nukem 3D: Atomic Edition
-* [Geneforge 1-5] (Geneforge-1-5)
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Populous™ 2: Trials of the Olympian Gods
