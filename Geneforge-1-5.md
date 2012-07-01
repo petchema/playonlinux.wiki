@@ -15,4 +15,5 @@
     - Mouse capture recommended
         * GrabFullscreen not sufficient
             * Nor DXGrab... :(
+                * Ah, MouseWarpOverride=force does the trick
 
