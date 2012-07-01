@@ -139,7 +139,7 @@ Won't do:
 Todo:
 * Arcanum: Of Steamworks and Magick Obscura
 * Duke Nukem 3D: Atomic Edition
-* Geneforge 1-5
+* [Geneforge 1-5] (Geneforge-1-5)
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Populous™ 2: Trials of the Olympian Gods
