@@ -147,6 +147,7 @@ Todo:
 * Sacrifice
 * Space Rangers 2: Reboot
 * Tex Murphy: The Pandora Directive
+* The Chronicles of Riddick: Assault on Dark Athena
 * Treasure Adventure Game
 * Ultima® Underworld 1+2
 * Ultima Worlds of Adventure 2: Martian Dreams
