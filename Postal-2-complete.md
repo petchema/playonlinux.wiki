@@ -11,3 +11,4 @@
         * Postal 2 Apocalypse (safe mode)	["ApocalypseWeekend/System/postal2.exe" -safe]
         * Postal 2 Share The Pain	["System/Postal2.exe" ]
         * Postal 2 Apocalypse Weekend Expansion Pack	["ApocalypseWeekend/System/postal2.exe" ]
+    - MouseWarpOverride=force needed
