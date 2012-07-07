@@ -143,7 +143,7 @@ Todo:
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Populous™ 2: Trials of the Olympian Gods
-* POSTAL 2 Complete
+* [POSTAL 2 Complete] (Postal-2-Complete)
 * Sacrifice
 * Space Rangers 2: Reboot
 * Tex Murphy: The Pandora Directive
