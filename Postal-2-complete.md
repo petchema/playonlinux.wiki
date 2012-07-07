@@ -1,0 +1,13 @@
+* PlayOnLinux 4.1.4-dev
+    - Tested with Wine 1.5.5
+    - Install path Program Files/GOG.com/Postal 2 Share The Pain/
+    - Shortcuts:
+        * Help	["Help.htm" ]
+        * Manual	["Manual.pdf" ]
+        * Apocalypse Weekend Manual	["Apocalypse Weekend Manual.pdf" ]
+        * Postal 2 Share The Pain Editor	["System/UnrealEd.exe" -safe]
+        * Postal 2 Apocalypse Editor	["ApocalypseWeekend/System/UnrealEd.exe" ]
+        * Postal 2 Share The Pain (safe mode)	["System/Postal2.exe" -safe]
+        * Postal 2 Apocalypse (safe mode)	["ApocalypseWeekend/System/postal2.exe" -safe]
+        * Postal 2 Share The Pain	["System/Postal2.exe" ]
+        * Postal 2 Apocalypse Weekend Expansion Pack	["ApocalypseWeekend/System/postal2.exe" ]
