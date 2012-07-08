@@ -12,3 +12,4 @@
         * Postal 2 Share The Pain	["System/Postal2.exe" ]
         * Postal 2 Apocalypse Weekend Expansion Pack	["ApocalypseWeekend/System/postal2.exe" ]
     - MouseWarpOverride=force needed
+        * Breaks few things in the game (like, voting form)
