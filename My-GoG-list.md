@@ -1,4 +1,5 @@
 Done:
+* [Arcanum: Of Steamworks and Magick Obscura (done)] (Arcanum)
 * [Advent Rising (done)](Advent-Rising)
 * [Age of Wonders 3: Shadow Magic (done)](Age-of-Wonders-3-Shadow-Magic)
 * [Alone in the Dark 1 (done)] (Alone-In-The-Dark-1)
@@ -138,7 +139,6 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* [Arcanum: Of Steamworks and Magick Obscura] (Arcanum)
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
