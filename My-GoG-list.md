@@ -73,6 +73,7 @@ Done:
 * [Outcast (done)] (Outcast)
 * [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
 * [Planescape: Torment (done)] (Planetscape-Torment)
+* [POSTAL 2 Complete (done)] (Postal-2-Complete)
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * [Realms of Arkania 3 (done)] (Realms-Of-Arkania-3)
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
@@ -144,7 +145,6 @@ Todo:
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Populous™ 2: Trials of the Olympian Gods
-* [POSTAL 2 Complete] (Postal-2-Complete)
 * Pro Pinball Big Race USA
 * Sacrifice
 * Space Rangers 2: Reboot
