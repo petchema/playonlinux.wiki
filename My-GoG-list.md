@@ -1,5 +1,4 @@
 Done:
-* [Arcanum: Of Steamworks and Magick Obscura (done)] (Arcanum)
 * [Advent Rising (done)](Advent-Rising)
 * [Age of Wonders 3: Shadow Magic (done)](Age-of-Wonders-3-Shadow-Magic)
 * [Alone in the Dark 1 (done)] (Alone-In-The-Dark-1)
@@ -7,6 +6,7 @@ Done:
 * [Alone in the Dark 3 (done)] (Alone-In-The-Dark-3)
 * [Anachronox (done)] (Anachronox)
 * [Another World: 15th Anniversary Edition (done)] (Another-World-15th-Anniversary-Edition)
+* [Arcanum: Of Steamworks and Magick Obscura (done)] (Arcanum)
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
 * [Arx Fatalis (done)] (Arx-Fatalis)
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
