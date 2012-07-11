@@ -5,4 +5,5 @@
         * Manual	["documents/Manual.pdf" ]
         * Options	["TWWOptions.exe" ]
         * The Whispered World	["TWW.exe" ]
-    - Some sound stuttering in introduction video?
+    - Some sound stuttering in introduction videos?
+        * Does not happen with 1.3.37 (lower DDraw performance in late versions?)
