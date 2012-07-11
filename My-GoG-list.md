@@ -154,6 +154,6 @@ Todo:
 * Ultima® Underworld 1+2
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
-* Whispered World, The
+* [Whispered World, The] (The-Whispered-World)
 * Wing Commander™ 4: The Price of Freedom
 * Worlds of Ultima: The Savage Empire
