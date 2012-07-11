@@ -5,3 +5,4 @@
         * Manual	["documents/Manual.pdf" ]
         * Options	["TWWOptions.exe" ]
         * The Whispered World	["TWW.exe" ]
+    - Some sound stuttering in introduction video?
