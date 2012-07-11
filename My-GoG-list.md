@@ -105,6 +105,7 @@ Done:
 * [UFO: Afterlight (done)] (UFO-Afterlight)
 * [UFO: Aftermath (done)] (Ufo-Aftermath)
 * [Ultima™ 4: Quest of the Avatar (done)] (Ultima-4-Quest-Of-The-Avatar)
+* [Whispered World, The (done)] (The-Whispered-World)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
 
@@ -154,6 +155,5 @@ Todo:
 * Ultima® Underworld 1+2
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
-* [Whispered World, The] (The-Whispered-World)
 * Wing Commander™ 4: The Price of Freedom
 * Worlds of Ultima: The Savage Empire
