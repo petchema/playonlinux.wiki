@@ -145,7 +145,7 @@ Todo:
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* Populous™ 2: Trials of the Olympian Gods
+* [Populous™ 2: Trials of the Olympian Gods] (Populous-2)
 * Pro Pinball Big Race USA
 * Sacrifice
 * Space Rangers 2: Reboot
