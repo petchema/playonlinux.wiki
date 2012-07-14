@@ -148,7 +148,7 @@ Todo:
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Pro Pinball Big Race USA
 * Sacrifice
-* Space Rangers 2: Reboot
+* [Space Rangers 2: Reboot] (Space-Rangers-2-Reboot)
 * Tex Murphy: The Pandora Directive
 * The Chronicles of Riddick: Assault on Dark Athena
 * Treasure Adventure Game
