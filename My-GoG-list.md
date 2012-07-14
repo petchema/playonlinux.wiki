@@ -87,6 +87,7 @@ Done:
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
 * [Simon the Sorcerer 2 (done, scummvm)] (Simon-The-Sorcerer-2)
 * [Space Quest 4+5+6 (done)] (Space-Quest-4-5-6)
+* [Space Rangers 2: Reboot (done)] (Space-Rangers-2-Reboot)
 * [Star Wolves (done)] (Star-Wolves)
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
 * [Still Life (done)] (Still-Life)
@@ -148,7 +149,6 @@ Todo:
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Pro Pinball Big Race USA
 * Sacrifice
-* [Space Rangers 2: Reboot] (Space-Rangers-2-Reboot)
 * Tex Murphy: The Pandora Directive
 * The Chronicles of Riddick: Assault on Dark Athena
 * Treasure Adventure Game
