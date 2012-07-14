@@ -5,5 +5,5 @@
         * Manual	["manual.pdf" ]
         * Configure	["setup.exe" ]
         * Space Rangers 2 - Reboot	["Rangers.exe" ]
-    - Crash on entering planet missions: "Exception" "call stack: [unavailable in release] File=..\..\..\LIB\Base\Src\CWStr.cpp Line=601"
+    - Crash on entering planet missions: "Exception" "call stack: [unavailable in release] File=..\\..\\..\\LIB\\Base\\Src\\CWStr.cpp Line=601"
         * Fullscreen or windowed
