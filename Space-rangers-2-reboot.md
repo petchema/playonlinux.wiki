@@ -7,3 +7,4 @@
         * Space Rangers 2 - Reboot	["Rangers.exe" ]
     - Crash on entering planet missions: "Exception" "call stack: [unavailable in release] File=..\\..\\..\\LIB\\Base\\Src\\CWStr.cpp Line=601"
         * Fullscreen or windowed
+        * Wine 1.4: "Exception" "Access violation at address 013F9D5D in module 'MatrixGame.dll'. Read of address 00000000"
