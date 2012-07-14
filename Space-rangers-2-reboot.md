@@ -10,4 +10,4 @@
         * Wine 1.4: "Exception" "Access violation at address 013F9D5D in module 'MatrixGame.dll'. Read of address 00000000"
         * dxfullsetup package: works
     - Help badly formatted (content shifted vs. frame)
-        * Looks like a browser engine (IE?), try to install IE?
+        * Looks like a browser engine (IE?), installing ie6 packages fixes it
