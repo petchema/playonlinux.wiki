@@ -152,7 +152,7 @@ Todo:
 * Tex Murphy: The Pandora Directive
 * The Chronicles of Riddick: Assault on Dark Athena
 * Treasure Adventure Game
-* Ultima® Underworld 1+2
+* [Ultima® Underworld 1+2] (Ultima-Underworld-1-2)
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
 * Wing Commander™ 4: The Price of Freedom
