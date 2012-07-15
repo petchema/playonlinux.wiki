@@ -107,6 +107,7 @@ Done:
 * [UFO: Afterlight (done)] (UFO-Afterlight)
 * [UFO: Aftermath (done)] (Ufo-Aftermath)
 * [Ultima™ 4: Quest of the Avatar (done)] (Ultima-4-Quest-Of-The-Avatar)
+* [Ultima® Underworld 1+2 (done)] (Ultima-Underworld-1-2)
 * [Whispered World, The (done)] (The-Whispered-World)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
@@ -152,7 +153,6 @@ Todo:
 * Tex Murphy: The Pandora Directive
 * The Chronicles of Riddick: Assault on Dark Athena
 * Treasure Adventure Game
-* [Ultima® Underworld 1+2] (Ultima-Underworld-1-2)
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
 * Wing Commander™ 4: The Price of Freedom
