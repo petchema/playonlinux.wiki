@@ -139,6 +139,7 @@ Broken:
 * [Psychonauts (broken)] (Psychonauts)
 * [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 * [Soulbringer (broken)] (Soulbringer)
+* [Wing Commander™ 4: The Price of Freedom (broken)] (Wing-Commander-4)
 
 Won't do:
 * Beneath a Steel Sky (native exists)
@@ -155,5 +156,4 @@ Todo:
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
-* [Wing Commander™ 4: The Price of Freedom] (Wing-Commander-4)
 * Worlds of Ultima: The Savage Empire
