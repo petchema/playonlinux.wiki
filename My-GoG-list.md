@@ -155,5 +155,5 @@ Todo:
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
-* Wing Commander™ 4: The Price of Freedom
+* [Wing Commander™ 4: The Price of Freedom] (Wing-Commander-4)
 * Worlds of Ultima: The Savage Empire
