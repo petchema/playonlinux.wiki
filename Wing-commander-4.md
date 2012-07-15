@@ -9,4 +9,4 @@
         - known issue http://bugs.winehq.org/show_bug.cgi?id=30366
         - seems to have to do with {B87BEB7B-8D29-423f-AE4D-6582C10175AC} not being found
         - http://social.msdn.microsoft.com/Forums/en-US/windowsdirectshowdevelopment/thread/0415e24e-47e3-4782-8ae2-62c194e48414/
-        - Installing native quartz changes the message to err:ddraw:ddraw7_QueryInterface (0x163ce0)->({aca12120-3356-11d1-8fcf-00c04fc29b4e}, 0x15a8c0): No interface found
+        - Installing native quartz (and wmp9?) changes the message to err:ddraw:ddraw7_QueryInterface (0x163ce0)->({aca12120-3356-11d1-8fcf-00c04fc29b4e}, 0x15a8c0): No interface found
