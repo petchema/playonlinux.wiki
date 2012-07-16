@@ -10,9 +10,3 @@
         - to be tested further: native devenum, quartz, disable winegstreamer.dll, install ffdshow with mpeg1 and mpeg2 video decoders enabled); crashed for me (heap corruption)?
     - Need mouse fullscreen grab
     - OpenGL renderer doesn't work; 'export __GL_ExtensionStringVersion=17700' ? http://web.archiveorange.com/archive/v/4bLdgaWPls27itezqYZN
-
-* COG 10:
-    - Installs ok, creates shortcuts:
-        * BloodRayne 1 [rayne.exe]
-        * Manual       [manual.pdf]
-        * Readme       [readme.txt]
