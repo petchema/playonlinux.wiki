@@ -8,3 +8,20 @@
         * Reference Card	["reference card.pdf" ]
         * Graphic mode setup	["Graphic mode setup.exe" GOGSAVAGE]
         * The Savage Empire	["DOSBOX/DOSBox.exe" -conf dosboxSAVAGE.conf -noconsole -c "exit"]
+
+dosboxSAVAGE.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=auto
+    [autoexec]
+    @echo off
+    mount C .
+    c:
+    cd SAVAGE
+    cls
+    SAVAGE.EXE
+    exit
