@@ -111,6 +111,7 @@ Done:
 * [Whispered World, The (done)] (The-Whispered-World)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
+* [Worlds of Ultima: The Savage Empire (done)] (Worlds-Of-Ultima-The-Savage-Empire)
 
 Work-In-Progress:
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
@@ -156,4 +157,3 @@ Todo:
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
-* [Worlds of Ultima: The Savage Empire] (Worlds-Of-Ultima-The-Savage-Empire)
