@@ -23,3 +23,12 @@ rm * or rm ./*:
 
     $ rgrep 'rm\( -[rf]\)\? \(\./\)\?\*' ~/.PlayOnLinux/PlayOnLinuxData|wc -l
     76
+
+* DOSBox keyboard mapping
+    - DOSBox keyboard layouts: http://www.dosbox.com/wiki/KEYB
+    - POSIX $LANG: http://cygwin.com/cygwin-ug-net/setup-locale.html lang[_territory][.charset]
+        - lang: ISO 639-1, eventually ISO 639-3
+        - territory: ISO 3166
+    - Now all one needs is a mapping
+    - Or, a way to get the Linux (console? X?) layout
+    - and map from that instead
