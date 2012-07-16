@@ -1,5 +1,5 @@
 * PlayOnLinux:
-    - Tested with 1.4, 1.5.8
+    - Tested with 1.4
     - Install path Program Files/GOG.com/BloodRayne 1/
     - Shortcuts:
         * Readme	["readme.txt" ]
@@ -10,3 +10,6 @@
         - to be tested further: native devenum, quartz, disable winegstreamer.dll, install ffdshow with mpeg1 and mpeg2 video decoders enabled); crashed for me (heap corruption)?
     - Need mouse fullscreen grab
     - OpenGL renderer doesn't work; 'export __GL_ExtensionStringVersion=17700' ? http://web.archiveorange.com/archive/v/4bLdgaWPls27itezqYZN
+* PlayOnLinux 4.1.4-dev
+    - Tested with Wine 1.4, 1.5.8
+    - Crashes right away Unhandled page fault on write access to 0x01526000 at address 0x59dd81 (thread 0009)
