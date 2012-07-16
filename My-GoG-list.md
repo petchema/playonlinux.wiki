@@ -108,9 +108,9 @@ Done:
 * [UFO: Aftermath (done)] (Ufo-Aftermath)
 * [Ultima™ 4: Quest of the Avatar (done)] (Ultima-4-Quest-Of-The-Avatar)
 * [Ultima® Underworld 1+2 (done)] (Ultima-Underworld-1-2)
+* [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
 * [Whispered World, The (done)] (The-Whispered-World)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
-* [Uru: Complete Chronicles] (Uru-Complete-Chronicles)
 * [Worlds of Ultima: The Savage Empire (done)] (Worlds-Of-Ultima-The-Savage-Empire)
 
 Work-In-Progress:
