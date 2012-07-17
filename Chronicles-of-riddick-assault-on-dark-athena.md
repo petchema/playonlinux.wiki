@@ -10,4 +10,6 @@
         * Language Setup	["DarkAthena_Launcher.exe" ]
         * The Chronicles of Riddick - Assault on Dark Athena	["System/Win32_x86/DarkAthena.exe" ]
     - The mouse doesn't seem to work
+        * Fixed by rawinput patch
     - Performance is terrible
+    - Display ratio issue, videos at the beginning are more like squares than 4:3, and then the game has the same issue
