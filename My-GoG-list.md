@@ -154,7 +154,7 @@ Todo:
 * Pro Pinball Big Race USA
 * Sacrifice
 * Tex Murphy: The Pandora Directive
-* The Chronicles of Riddick: Assault on Dark Athena
+* [The Chronicles of Riddick: Assault on Dark Athena] (Chronicles-Of-Riddick-Assault-On-Dark-Athena)
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
