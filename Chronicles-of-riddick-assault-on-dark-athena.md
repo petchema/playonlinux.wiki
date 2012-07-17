@@ -9,3 +9,5 @@
         * Manual [Italian]	["RIDDICK_PC_MANUAL_IT.pdf" ]
         * Language Setup	["DarkAthena_Launcher.exe" ]
         * The Chronicles of Riddick - Assault on Dark Athena	["System/Win32_x86/DarkAthena.exe" ]
+    - The mouse doesn't seem to work
+    - Performance is terrible
