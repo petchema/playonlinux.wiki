@@ -148,6 +148,7 @@ Won't do:
 Todo:
 * Disciples 2 Gold
 * Duke Nukem 3D: Atomic Edition
+* Gemini Rue
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Pro Pinball Big Race USA
