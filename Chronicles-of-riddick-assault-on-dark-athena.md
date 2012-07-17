@@ -13,5 +13,5 @@
         * Fixed by rawinput patch
     - Performance is terrible
     - Display ratio issue, videos at the beginning are more like squares than 4:3, and then the game has the same issue
-        * Disable aspect=auto in settings?
+        * pixel aspect=auto -> pixel aspect=normal in settings?
         * Could be just my computer (multiscreen?)
