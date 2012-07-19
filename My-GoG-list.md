@@ -18,6 +18,7 @@ Done:
 * [Broken Sword 2: Remastered + The Original Game (done)] (Broken-Sword-2-Directors-Cut)
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (done)] (Broken-Sword-4)
+* [The Chronicles of Riddick: Assault on Dark Athena (done)] (Chronicles-Of-Riddick-Assault-On-Dark-Athena)
 * [Commandos 2+3 (done)] (Commandos-2-3)
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
@@ -154,7 +155,6 @@ Todo:
 * Pro Pinball Big Race USA
 * Sacrifice
 * Tex Murphy: The Pandora Directive
-* [The Chronicles of Riddick: Assault on Dark Athena] (Chronicles-Of-Riddick-Assault-On-Dark-Athena)
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
