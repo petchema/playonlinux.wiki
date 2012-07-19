@@ -14,5 +14,5 @@
     - Performance is terrible
     - Display ratio issue, videos at the beginning are more like squares than 4:3, and then the game has the same issue
         * pixel aspect=auto -> pixel aspect=normal in settings?
-            - users/$LOGIN/Local Settings/Application Data/Atari/The Chronicles of Riddick - Assault on Dark Athena/Environment.cfg: VID_PIXELASPECT=1.000000
+            - Program Files/GOG.com/The Chronicles of Riddick - Assault on Dark Athena/Environment.cfg:VID_PIXELASPECT=-1.000000
         * Could be just my computer (multiscreen?)
