@@ -14,3 +14,4 @@
         * Manual	["Disciples 2 - Rise of the Elves/manual.pdf" ]
         * Manual Addon	["Disciples 2 - Rise of the Elves/manual addon.pdf" ]
         * Disciples 2 - Rise of the Elves	["Disciples 2 - Rise of the Elves/Discipl2.exe" ]
+    - Many files are duplicates between the two games directory, including the two manual.pdf
