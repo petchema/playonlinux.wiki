@@ -147,7 +147,7 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* Disciples 2 Gold
+* [Disciples 2 Gold] (Disciples-2-Gold)
 * Duke Nukem 3D: Atomic Edition
 * Gemini Rue
 * [Gobliiins pack] (Gobliiins-Pack)
