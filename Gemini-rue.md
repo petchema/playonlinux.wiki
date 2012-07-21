@@ -4,3 +4,4 @@
     - Shortcuts:
         * Setup	["winsetup.exe" ]
         * Gemini Rue	["Gemini Rue.exe" ]
+    - exitcode != 0
