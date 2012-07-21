@@ -98,6 +98,7 @@ Done:
 * [Syndicate™ (done)] (Syndicate)
 * [Teenagent (done)] (Teenagent)
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
+* [Tex Murphy: The Pandora Directive (done)] (Tex-Murphy-The-Pandora-Directive)
 * [Tex Murphy: Under a Killing Moon (done)] (Tex-Murphy-Under-A-Killing-Moon)
 * [Theme Hospital (done)] (Theme-Hospital)
 * [Thief™ 2: The Metal Age (done)] (Thief-2-The-Metal-Age)
@@ -154,7 +155,6 @@ Todo:
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Pro Pinball Big Race USA
 * Sacrifice
-* [Tex Murphy: The Pandora Directive] (Tex-Murphy-The-Pandora-Directive)
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
