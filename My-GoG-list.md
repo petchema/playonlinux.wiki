@@ -24,6 +24,7 @@ Done:
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
 * [Descent 3 + Expansion (done)] (Descent-3)
 * [Deus Ex™ GOTY Edition (done)] (Deus-Ex-Goty-Edition)
+* [Disciples 2 Gold (done)] (Disciples-2-Gold)
 * [Divine Divinity (done)] (Divine-Divinity)
 * [Dragonsphere (done)] (Dragonsphere)
 * [Duke Nukem: Manhattan Project (done)] (Duke-Nukem-Manhattan-Project)
@@ -148,7 +149,6 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* [Disciples 2 Gold] (Disciples-2-Gold)
 * Duke Nukem 3D: Atomic Edition
 * [Gemini Rue] (Gemini-Rue)
 * [Gobliiins pack] (Gobliiins-Pack)
