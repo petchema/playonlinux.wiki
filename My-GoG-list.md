@@ -154,7 +154,7 @@ Todo:
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Pro Pinball Big Race USA
 * Sacrifice
-* Tex Murphy: The Pandora Directive
+* [Tex Murphy: The Pandora Directive] (Tex-Murphy-The-Pandora-Directive)
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
