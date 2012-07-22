@@ -158,4 +158,4 @@ Todo:
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
-* Witcher 2: Assassins Of Kings, The
+* [Witcher 2: Assassins Of Kings, The] (The-Witcher-2)
