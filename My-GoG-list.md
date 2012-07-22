@@ -127,6 +127,7 @@ Work-In-Progress:
 * [Gothic 2 Gold Edition (wip)] (Gothic-2-Gold-Edition)
 * [Gothic 3 (wip)] (Gothic-3)
 * [Lionheart: Legacy of the Crusader (wip)] (Lionheart-Legacy-Of-The-Crusader)
+* [Pro Pinball Big Race USA (wip)] (Pro-Pinball-Big-Race-USA)
 * [Runaway: A Road Adventure (wip)] (Runaway-A-Road-Adventure)
 * [Screamer (wip)] (Screamer)
 * [Shadowgrounds (wip)] (Shadowgrounds)
@@ -153,7 +154,6 @@ Todo:
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* [Pro Pinball Big Race USA] (Pro-Pinball-Big-Race-USA)
 * Sacrifice
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
