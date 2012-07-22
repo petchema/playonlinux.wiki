@@ -44,6 +44,7 @@ Done:
 * [Gabriel Knight: Sins of the Fathers (done)] (Gabriel-Knight-1)
 * [Gabriel Knight 2: The Beast Within (done)] (Gabriel-Knight-2-The-Beast-Within)
 * [Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (done)] (Gabriel-Knight-3-Blood-Of-The-Sacred-Blood-Of-The-Damned)
+* [Gemini Rue (done)] (Gemini-Rue)
 * [Giants: Citizen Kabuto (done)] (Giants-Citizen-Kabuto)
 * [Gothic (done)] (Gothic)
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
@@ -150,7 +151,6 @@ Won't do:
 
 Todo:
 * Duke Nukem 3D: Atomic Edition
-* [Gemini Rue] (Gemini-Rue)
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Pro Pinball Big Race USA
