@@ -4,3 +4,5 @@
     - Shortcuts:
         * Manual	["Manual.pdf" ]
         * Pro Pinball - Big Race USA	["BigRaceUSA.exe" ]
+    - Too fast keyboard autorepeat
+    - Sound bubbling
