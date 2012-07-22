@@ -153,7 +153,7 @@ Todo:
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
-* Pro Pinball Big Race USA
+* [Pro Pinball Big Race USA] (Pro-Pinball-Big-Race-USA)
 * Sacrifice
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
