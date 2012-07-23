@@ -31,3 +31,10 @@
     - witcher2.exe exits immediately
         * Fixed by installing dxfullsetup
             - According to http://appdb.winehq.org/objectManager.php?sClass=version&iId=23492, winetricks d3dcompiler_43 is sufficient?
+    - Existing (non-GOG) script
+        * use auto arch
+        * installs vcrun2010
+        * installs dxfullsetup
+        * installs dotnet40
+        * Disables UseGLSL
+        * uses POL_Wine_SetVideoDriver
