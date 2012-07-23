@@ -38,3 +38,4 @@
         * installs dotnet40
         * Disables UseGLSL
         * uses POL_Wine_SetVideoDriver
+        * setup Configurator.exe as... configurator
