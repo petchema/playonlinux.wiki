@@ -1,5 +1,5 @@
 * PlayOnLinux 4.1.4-dev
-    - Tested with Wine 1.5.5
+    - Tested with Wine 1.5.9
     - Install path Program Files/GOG.com/The Witcher 2 Enhanced Edition/
     - Shortcuts:
         * Readme	["readme_EN.rtf" ]
@@ -27,3 +27,7 @@
         * Manual [Chinese]	["manual_zh.pdf" ]
         * Kilavuz	["manual_tr.pdf" ]
         * The Witcher 2 - Assassins of Kings Enhanced Edition	["Launcher.exe" ]
+    - Launcher.exe crashes (as I understand it needs .NET 4?)
+    - witcher2.exe exits immediately
+        * Fixed by installing dxfullsetup
+            - According to http://appdb.winehq.org/objectManager.php?sClass=version&iId=23492, winetricks d3dcompiler_43 is sufficient?
