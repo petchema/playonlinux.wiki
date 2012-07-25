@@ -146,6 +146,7 @@ Broken:
 * [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 * [Soulbringer (broken)] (Soulbringer)
 * [Wing Commander™ 4: The Price of Freedom (broken)] (Wing-Commander-4)
+* [Witcher 2: Assassins Of Kings, The (broken)] (The-Witcher-2)
 
 Won't do:
 * Beneath a Steel Sky (native exists)
@@ -159,4 +160,3 @@ Todo:
 * Treasure Adventure Game
 * Ultima Worlds of Adventure 2: Martian Dreams
 * [Unreal Gold] (Unreal-Gold)
-* [Witcher 2: Assassins Of Kings, The] (The-Witcher-2)
