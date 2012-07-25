@@ -151,6 +151,7 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
+* Darkstone
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
 * Little Big Adventure 2 (Twinsen's Odyssey)
