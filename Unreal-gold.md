@@ -6,7 +6,7 @@
         * Readme	["Help/ReadMe.txt" ]
         * Unreal Gold	["gogwrap.exe" GOGUNREAL]
     - wrapper seems to run Unreal.exe with affinity on one CPU
-    - unzip http://oldunreal.com/patch/OMP-UGOLD-V0.2.zip
+    - http://appdb.winehq.org/objectManager.php?sClass=version&iId=16595&iTestingId=63897 : unzip http://oldunreal.com/patch/OMP-UGOLD-V0.2.zip
         * cp OpenGLDrv.dll $INSTALLPATH/System/OpenGlDrv.dll
         * cp OpenGlDrv.int $INSTALLPATH/System/OpenGlDrv.ini 
         * cp Unreal.exe $INSTALLPATH/System/Unreal.exe 
