@@ -13,3 +13,4 @@
         * cp UCC.exe $INSTALLPATH/System/UCC.exe 
         * cp Setup.exe $INSTALLPATH/System/
         * $INSTALLPATH/System/Unreal.ini: s/^GameRenderDevice=.*/GameRenderDevice=OpenGLDrv.OpenGLRenderDevice/
+    - http://www.oldunreal.com/specialpatches.html
