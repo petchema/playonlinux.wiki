@@ -153,8 +153,10 @@ Won't do:
 
 Todo:
 * Darkstone
+* Dreamfall: The Longest Journey
 * Duke Nukem 3D: Atomic Edition
 * [Gobliiins pack] (Gobliiins-Pack)
+* Journeyman Project 3: Legacy of Time, The
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Sacrifice
 * Treasure Adventure Game
