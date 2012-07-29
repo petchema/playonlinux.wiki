@@ -8,7 +8,7 @@
     - wrapper seems to run Unreal.exe with affinity on one CPU
     - http://appdb.winehq.org/objectManager.php?sClass=version&iId=16595&iTestingId=63897 : unzip http://oldunreal.com/patch/OMP-UGOLD-V0.2.zip
         * cp OpenGLDrv.dll $INSTALLPATH/System/OpenGlDrv.dll
-        * cp OpenGlDrv.int $INSTALLPATH/System/OpenGlDrv.ini 
+        * cp OpenGlDrv.int $INSTALLPATH/System/OpenGlDrv.int
         * cp Unreal.exe $INSTALLPATH/System/Unreal.exe 
         * cp UCC.exe $INSTALLPATH/System/UCC.exe 
         * cp Setup.exe $INSTALLPATH/System/
