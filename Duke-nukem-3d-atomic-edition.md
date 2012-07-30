@@ -65,3 +65,27 @@ dosboxDuke3D_editor.conf:
     cls
     build.exe
     exit
+
+dosboxDuke3D_client.conf:
+
+    same, but
+    [autoexec]
+    @ECHO OFF
+    mount C "."
+    c:
+    cls
+    @echo To connect to host, you must know it's IP address. Type CONNECT IP_ADDRESS and hit ENTER or type EXIT to exit.
+    
+    @echo i.e. CONNECT 123.11.12.13
+
+dosboxDuke3D_server.conf:
+
+    same, but
+    [autoexec]
+    @ECHO OFF
+    mount C "."
+    c:
+    cls
+    IPXNET STARTSERVER
+    setup.exe
+    exit
