@@ -4,3 +4,4 @@
     - Shortcuts:
         * Manual	["manual.pdf" ]
         * Journeyman Project 3 - Legacy of Time	["Legacy.exe" ]
+    - Problem with dialog boxen: http://bugs.winehq.org/show_bug.cgi?id=15396
