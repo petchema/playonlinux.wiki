@@ -158,7 +158,7 @@ Todo:
 * Darkstone
 * Dreamfall: The Longest Journey
 * [Gobliiins pack] (Gobliiins-Pack)
-* Journeyman Project 3: Legacy of Time, The
+* [Journeyman Project 3: Legacy of Time, The] (The-Journeyman-Project-3-Legacy-Of-Time)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Sacrifice
 * Treasure Adventure Game
