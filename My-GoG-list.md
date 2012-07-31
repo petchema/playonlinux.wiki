@@ -28,6 +28,7 @@ Done:
 * [Divine Divinity (done)] (Divine-Divinity)
 * [Dragonsphere (done)] (Dragonsphere)
 * [Duke Nukem: Manhattan Project (done)] (Duke-Nukem-Manhattan-Project)
+* [Duke Nukem 3D: Atomic Edition (done)] (Duke-Nukem-3D-Atomic-Edition)
 * [Dungeon Keeper™ 2 (done)] (Dungeon-Keeper-2)
 * [Dungeons & Dragons: Dragonshard (done)] (Dungeons-Dragons-Dragonshard)
 * [Earthworm Jim 1 + 2 (done)] (Earthwork-Jim-1-2)
@@ -156,7 +157,6 @@ Won't do:
 Todo:
 * Darkstone
 * Dreamfall: The Longest Journey
-* [Duke Nukem 3D: Atomic Edition] (Duke-Nukem-3D-Atomic-Edition)
 * [Gobliiins pack] (Gobliiins-Pack)
 * Journeyman Project 3: Legacy of Time, The
 * Little Big Adventure 2 (Twinsen's Odyssey)
