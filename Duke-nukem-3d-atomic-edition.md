@@ -11,7 +11,7 @@
         * Graphic mode setup	["Graphic mode setup.exe" GOGDUKE3D]
         * Duke Nukem 3D	["gogwrap.exe" GOGDUKE3D]
     - gogwrap seems to run DUKE3D.EXE with dosboxDuke3D.conf
-    - Obviously, http://www.eduke32.com/ !
+    - Obviously, http://www.eduke32.com/ and http://hrp.duke4.net/ !
 
 dosboxDuke3D.conf:
 
