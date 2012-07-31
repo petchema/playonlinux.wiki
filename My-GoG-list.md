@@ -143,6 +143,7 @@ Broken:
 * [Dream Pinball 3D (broken)] (Dream-Pinball-3D)
 * [Empire Earth: Gold Edition (broken)] (Empire-Earth-Gold-Edition)
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
+* [Journeyman Project 3: Legacy of Time, The (broken)] (The-Journeyman-Project-3-Legacy-Of-Time)
 * [Longest Journey, The (broken)] (The-Longest-Journey)
 * [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
 * [Psychonauts (broken)] (Psychonauts)
@@ -158,7 +159,6 @@ Todo:
 * Darkstone
 * Dreamfall: The Longest Journey
 * [Gobliiins pack] (Gobliiins-Pack)
-* [Journeyman Project 3: Legacy of Time, The] (The-Journeyman-Project-3-Legacy-Of-Time)
 * Little Big Adventure 2 (Twinsen's Odyssey)
 * Sacrifice
 * Treasure Adventure Game
