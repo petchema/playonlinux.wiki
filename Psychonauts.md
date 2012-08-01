@@ -7,4 +7,4 @@
         * Psychonauts	["Psychonauts.exe" ]
     - Got one Platinum rating on the AppDB, but GoG version just crashes on me
         * Installs its own version of d3dx9_25.dll?
-        * works with Wine 1.5.9
+        * works now, must have been one of those issues with too old ia32-libs' libXi
