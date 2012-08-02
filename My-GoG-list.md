@@ -159,6 +159,6 @@ Todo:
 * Darkstone
 * Dreamfall: The Longest Journey
 * [Gobliiins pack] (Gobliiins-Pack)
-* Little Big Adventure 2 (Twinsen's Odyssey)
+* [Little Big Adventure 2 (Twinsen's Odyssey)] (Little-Big-Adventure-2)
 * Sacrifice
 * Treasure Adventure Game
