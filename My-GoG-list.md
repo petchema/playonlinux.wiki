@@ -63,6 +63,7 @@ Done:
 * [Last Express, The (done)] (The-Last-Express)
 * [Legend of Grimrock (done)] (Legend-Of-Grimrock)
 * [Little Big Adventure (Relentless: Twinsen's Adventure) (done)] (Little-Big-Adventure)
+* [Little Big Adventure 2 (Twinsen's Odyssey) (done)] (Little-Big-Adventure-2)
 * [Lure of the Temptress (done, scummvm)] (Lure-Of-The-Temptress)
 * [Master of Orion 1+2 (done)] (Master-Of-Orion-1-2)
 * [MDK 2 (done)] (MDK-2)
@@ -159,6 +160,5 @@ Todo:
 * Darkstone
 * Dreamfall: The Longest Journey
 * [Gobliiins pack] (Gobliiins-Pack)
-* [Little Big Adventure 2 (Twinsen's Odyssey)] (Little-Big-Adventure-2)
 * Sacrifice
 * Treasure Adventure Game
