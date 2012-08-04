@@ -4,3 +4,5 @@
     - Shortcuts:
         * Manual	["Manual.pdf" ]
         * Darkstone	["Darkstone.exe" ]
+    - Run better in fullscreen with -32bit argument
+    - Videos do not play
