@@ -127,6 +127,7 @@ Work-In-Progress:
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
 * [BloodRayne (wip)] (BloodRayne)
 * [Creatures Exodus (wip)] (Creatures-Exodus)
+* [Darkstone (wip)] (Darkstone)
 * [Desperados: Wanted Dead or Alive (wip)] (Desperados-Wanted-Dead-Or-Alive)
 * [Geneforge 1-5 (wip)] (Geneforge-1-5)
 * [Gothic 2 Gold Edition (wip)] (Gothic-2-Gold-Edition)
@@ -157,7 +158,6 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* [Darkstone] (Darkstone)
 * Dreamfall: The Longest Journey
 * [Gobliiins pack] (Gobliiins-Pack)
 * Sacrifice
