@@ -160,5 +160,5 @@ Won't do:
 
 Todo:
 * [Gobliiins pack] (Gobliiins-Pack)
-* Sacrifice
+* [Sacrifice] (Sacrifice)
 * Treasure Adventure Game
