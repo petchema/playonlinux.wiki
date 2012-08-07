@@ -27,6 +27,7 @@ Done:
 * [Disciples 2 Gold (done)] (Disciples-2-Gold)
 * [Divine Divinity (done)] (Divine-Divinity)
 * [Dragonsphere (done)] (Dragonsphere)
+* [Dreamfall: The Longest Journey (done)] (Dreamfall-The-Longest-Journey)
 * [Duke Nukem: Manhattan Project (done)] (Duke-Nukem-Manhattan-Project)
 * [Duke Nukem 3D: Atomic Edition (done)] (Duke-Nukem-3D-Atomic-Edition)
 * [Dungeon Keeper™ 2 (done)] (Dungeon-Keeper-2)
@@ -158,7 +159,6 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* [Dreamfall: The Longest Journey] (Dreamfall-The-Longest-Journey)
 * [Gobliiins pack] (Gobliiins-Pack)
 * Sacrifice
 * Treasure Adventure Game
