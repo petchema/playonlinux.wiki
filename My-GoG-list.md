@@ -88,6 +88,7 @@ Done:
 * [Redneck Rampage Collection (done)] (Redneck-Rampage)
 * [Riven: The Sequel to Myst (done)] (Riven)
 * [Sacred Gold (done)] (Sacred-Gold)
+* [Sacrifice (done)] (Sacrifice)
 * [Sanitarium (done)] (Sanitarium)
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [SimCity 2000™ Special Edition (done)] (Simcity-2000-Se)
@@ -160,5 +161,4 @@ Won't do:
 
 Todo:
 * [Gobliiins pack] (Gobliiins-Pack)
-* [Sacrifice] (Sacrifice)
 * Treasure Adventure Game
