@@ -48,6 +48,7 @@ Done:
 * [Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (done)] (Gabriel-Knight-3-Blood-Of-The-Sacred-Blood-Of-The-Damned)
 * [Gemini Rue (done)] (Gemini-Rue)
 * [Giants: Citizen Kabuto (done)] (Giants-Citizen-Kabuto)
+* [Gobliiins pack (done)] (Gobliiins-Pack)
 * [Gothic (done)] (Gothic)
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
@@ -160,5 +161,4 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* [Gobliiins pack] (Gobliiins-Pack)
 * Treasure Adventure Game
