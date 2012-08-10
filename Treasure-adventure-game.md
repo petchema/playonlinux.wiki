@@ -11,3 +11,5 @@
         * 3X: game should show in a 1200x1200px square (based on game "pixels" of about 8px) into a 958x718px frame. Only top left of game can be seen. Is that in fact a geometric scale?
         * 4X: game should show in a 2400x2400px square (based on game "pixels" of about 16px) into a 1280x672px frame. Only top left of game can be seen. Definitely looks like a geometric scale. How frame size is computed I can't figure it out.
         * Fullscreen: hard to say, seems close to 4X, with a black frame but displayed on fullscreen with black background, so display does not cover the whole screen even in this mode.
+        - Renderer = gdi no change
+        - native dxfullsetup no change
