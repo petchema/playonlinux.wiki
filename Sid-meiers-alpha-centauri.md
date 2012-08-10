@@ -10,8 +10,10 @@
         * http://bugs.winehq.org/show_bug.cgi?id=30811 it affects only music, not what I experienced
         * Resampling everything to 44.1kHz? with for i in *.wav; do sox "$i" temp.wav rate -q 44100 && mv "temp.wav" "$i"; done
             - Improves sound significantly, still sound degrades at times, and some sounds (just spotted voice when you want to quit) play at half rate, 22.05kHz must be hardcoded for those
-        * Alpha Centauri.ini
+        * Alpha Centauri.ini [Alpha Centauri]
             - eax=0 no change
             - ds3d=0 no change
+            - Main Volume=127 Voice Volume=127 Music Volume=63 SFX Volume=95 modify volume but doesn't seem to fix the clicks
+
     - Exitcode 1
 
