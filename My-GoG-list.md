@@ -154,6 +154,7 @@ Broken:
 * [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
 * [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 * [Soulbringer (broken)] (Soulbringer)
+* [Treasure Adventure Game (broken)] (Treasure-Adventure-Game)
 * [Wing Commander™ 4: The Price of Freedom (broken)] (Wing-Commander-4)
 * [Witcher 2: Assassins Of Kings, The (broken)] (The-Witcher-2)
 
@@ -161,4 +162,3 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* [Treasure Adventure Game] (Treasure-Adventure-Game)
