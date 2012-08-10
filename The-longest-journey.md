@@ -7,3 +7,4 @@
         * The Longest Journey	["Game.exe" ]
     * Characters are not drawn
         * http://bugs.winehq.org/show_bug.cgi?id=11819
+        * Set of patches for 1.3.32 to make it work (almost perfectly) http://appdb.winehq.org/objectManager.php?sClass=version&iId=8015 "Playable with wine 1.3.32 + patches"
