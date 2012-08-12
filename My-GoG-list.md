@@ -92,6 +92,7 @@ Done:
 * [Sacrifice (done)] (Sacrifice)
 * [Sanitarium (done)] (Sanitarium)
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
+* [Sid Meier's Alpha Centauri™ (done)] (Sid-Meiers-Alpha-Centauri)
 * [SimCity 2000™ Special Edition (done)] (Simcity-2000-Se)
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
 * [Simon the Sorcerer 2 (done, scummvm)] (Simon-The-Sorcerer-2)
@@ -141,7 +142,6 @@ Work-In-Progress:
 * [Runaway: A Road Adventure (wip)] (Runaway-A-Road-Adventure)
 * [Screamer (wip)] (Screamer)
 * [Shadowgrounds (wip)] (Shadowgrounds)
-* [Sid Meier's Alpha Centauri™ (wip)] (Sid-Meiers-Alpha-Centauri)
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [XIII (wip)] (XIII)
 
