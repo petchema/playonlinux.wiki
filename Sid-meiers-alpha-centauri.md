@@ -16,6 +16,7 @@
             - Main Volume=127 Voice Volume=127 Music Volume=63 SFX Volume=95 modify volume but doesn't seem to fix the clicks
         * Looks like a sound clipping issue! Normalize to -3db? for i in *.wav; do echo "$i"; sox "$i" temp.wav gain -n -3 && mv -f "temp.wav" "$i"; done
             - Bingo!
+        * Still some looping sounds (interrupted ones?)
 
     - Exitcode 1
 
