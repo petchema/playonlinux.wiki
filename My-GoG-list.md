@@ -14,6 +14,7 @@ Done:
 * [Betrayal at Krondor Pack (done)] (Betrayal-At-Krondor-Pack)
 * [Blackwell Bundle (done)] (Blackwell-Bundle)
 * [Blood (One Unit Whole Blood) (done)] (One-Unit-Whole-Blood)
+* [BloodRayne (done)] (BloodRayne)
 * [Broken Sword: Director's Cut + The Original Game (done)] (Broken-Sword-1-Directors-Cut)
 * [Broken Sword 2: Remastered + The Original Game (done)] (Broken-Sword-2-Directors-Cut)
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
@@ -129,7 +130,6 @@ Done:
 Work-In-Progress:
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
 * [Beyond Good and Evil™ (wip)] (Beyond-Good-and-Evil)
-* [BloodRayne (wip)] (BloodRayne)
 * [Creatures Exodus (wip)] (Creatures-Exodus)
 * [Darkstone (wip)] (Darkstone)
 * [Desperados: Wanted Dead or Alive (wip)] (Desperados-Wanted-Dead-Or-Alive)
