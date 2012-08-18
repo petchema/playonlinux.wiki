@@ -9,6 +9,8 @@
           - Expected result: http://xiii.opaquit.com/view_savegame.php?savegame=06_06
           - Instead I get: http://ks369561.kimsufi.com/~petchema/gfx/xiii-canyon1.jpg
     * Reported as Bug #30194 http://bugs.winehq.org/show_bug.cgi?id=30194
+    * Tested with Wine 1.5.11, nVidia driver 304.37
+        - No change
 * COG10
     * Installs ok, creates shortcuts:
         - XIII    [system\xiii.exe]
