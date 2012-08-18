@@ -17,6 +17,7 @@ Useful links:
 * [UUID Lookup Table] (http://wiki.winehq.org/LookupUuidTable)
 * [UUID lookup] (https://mikolajapp.appspot.com/uuid/)
 * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
+* [Wine Performance] (http://wiki.winehq.org/Performance)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
 * wine-bugs ML http://osdir.com/ml/wine-bugs/
 * [COG10 compatiblity database] (http://www.codeweavers.com/compatibility/search/)
