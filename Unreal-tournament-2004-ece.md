@@ -7,3 +7,5 @@
         * Manual	["Manual/Manual.pdf" ]
         * Readme	["Help/ReadMe.int.txt" ]
         * Unreal Tournament 2004	["System/UT2004.exe" ]
+    - Need mouse fullscreen grab
+    - Performance may not be sufficient for a FPS
