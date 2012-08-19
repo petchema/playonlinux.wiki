@@ -1,0 +1,9 @@
+* (native exists?)
+    - https://www.linuxquestions.org/questions/blog/disturbed1-175451/native-ut2004-from-gog-com-3305/
+* PlayOnLinux 4.1.7-dev
+    - Tested with Wine 1.5.11
+    - Install path Program Files/GOG.com/Unreal Tournament 2004/
+    - Shortcuts:
+        * Manual	["Manual/Manual.pdf" ]
+        * Readme	["Help/ReadMe.int.txt" ]
+        * Unreal Tournament 2004	["System/UT2004.exe" ]
