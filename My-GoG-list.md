@@ -163,4 +163,7 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
+* Far Cry® 2: Fortune's Edition
 * Freedom Force vs. the 3rd Reich
+* Unreal 2: The Awakening SE
+* Unreal Tournament 2004 ECE
