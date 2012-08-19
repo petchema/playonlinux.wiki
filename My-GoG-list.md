@@ -1,6 +1,7 @@
 Done:
 * [Advent Rising (done)](Advent-Rising)
 * [Age of Wonders 3: Shadow Magic (done)](Age-of-Wonders-3-Shadow-Magic)
+* [Alien Breed + Tower Assault (done)] (Alien-Breed-Tower-Assault)
 * [Alone in the Dark 1 (done)] (Alone-In-The-Dark-1)
 * [Alone in the Dark 2 (done)] (Alone-In-The-Dark-2)
 * [Alone in the Dark 3 (done)] (Alone-In-The-Dark-3)
@@ -162,5 +163,4 @@ Won't do:
 * Beneath a Steel Sky (native exists)
 
 Todo:
-* [Alien Breed + Tower Assault] (Alien-Breed-Tower-Assault)
 * Freedom Force vs. the 3rd Reich
