@@ -2,9 +2,11 @@
     - Tested with Wine 1.5.11
     - Install path Program Files/GOG.com/Unreal 2 � The Awakening SE/
 
-0000000: 5072 6f67 7261 6d20 4669 6c65 732f 474f  Program Files/GO
-0000010: 472e 636f 6d2f 556e 7265 616c 2032 20ef  G.com/Unreal 2 .
-0000020: bfbd 2054 6865 2041 7761 6b65 6e69 6e67  .. The Awakening
+        0000000: 5072 6f67 7261 6d20 4669 6c65 732f 474f  Program Files/GO
+
+        0000010: 472e 636f 6d2f 556e 7265 616c 2032 20ef  G.com/Unreal 2 .
+
+        0000020: bfbd 2054 6865 2041 7761 6b65 6e69 6e67  .. The Awakening
 
     - Shortcuts:
         * Manual	["Program Files/GOG.com/Unreal 2 � The Awakening SE/Help/Manual.pdf" ]
