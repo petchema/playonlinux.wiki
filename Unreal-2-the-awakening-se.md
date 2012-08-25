@@ -14,3 +14,4 @@
         * Unreal 2 – The Awakening	["Program Files/GOG.com/Unreal 2 � The Awakening SE/gogwrap.exe" GOGUNREAL2]
     - Need mouse grab
     - Rename Music/*.con to avoid crash (to be investigated further?)
+    - Player moves slowly (armor?) does not feel good
