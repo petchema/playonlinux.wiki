@@ -166,4 +166,5 @@ Won't do:
 Todo:
 * Far Cry® 2: Fortune's Edition
 * Freedom Force vs. the 3rd Reich
+* Torchlight
 * [Unreal 2: The Awakening SE] (Unreal-2-The-Awakening-SE)
