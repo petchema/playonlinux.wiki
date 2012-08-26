@@ -12,7 +12,7 @@
         * Manual	["Program Files/GOG.com/Unreal 2 � The Awakening SE/Help/Manual.pdf" ]
         * Readme	["Program Files/GOG.com/Unreal 2 � The Awakening SE/Help/Readme.txt" ]
         * Unreal 2 – The Awakening	["Program Files/GOG.com/Unreal 2 � The Awakening SE/gogwrap.exe" GOGUNREAL2]
-    - gogwrap.exe sets affinity on one core and prevents alt-tab
+    - gogwrap.exe start System/Unreal2.exe with affinity on one core and prevents alt-tab
     - Need mouse grab
     - Rename Music/*.con to avoid crash (to be investigated further?)
     - Player moves slowly (armor?) does not feel good
