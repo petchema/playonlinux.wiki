@@ -32,4 +32,5 @@ Useful links:
 * http://www.gog.com/en/forum/general/gog_games_that_runs_on_linux
 
 * [Link (.lnk) Parsing Utility] (http://tzworks.net/prototype_page.php?proto_id=11)
+* [pev (PE analysis toolkit)] (http://pev.sourceforge.net/)
 * [Steam games on Linux] (http://www.steamgamesonlinux.com/)
