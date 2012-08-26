@@ -123,6 +123,7 @@ Done:
 * [Ultima® Underworld 1+2 (done)] (Ultima-Underworld-1-2)
 * [Ultima Worlds of Adventure 2: Martian Dreams (done)] (Ultima-Worlds-Of-Adventure-2-Martian-Dreams)
 * [Unreal Gold (done)] (Unreal-Gold)
+* [Unreal 2: The Awakening SE (done)] (Unreal-2-The-Awakening-SE)
 * [Uru: Complete Chronicles (done)] (Uru-Complete-Chronicles)
 * [Whispered World, The (done)] (The-Whispered-World)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
@@ -167,4 +168,3 @@ Todo:
 * Far Cry® 2: Fortune's Edition
 * Freedom Force vs. the 3rd Reich
 * Torchlight
-* [Unreal 2: The Awakening SE] (Unreal-2-The-Awakening-SE)
