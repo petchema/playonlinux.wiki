@@ -16,3 +16,4 @@
     - Need mouse grab
     - Rename Music/*.con to avoid crash (to be investigated further?)
     - Player moves slowly (armor?) does not feel good
+    - TODO: check that the script works if XMP install is selected
