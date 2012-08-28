@@ -165,6 +165,6 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* Far Cry® 2: Fortune's Edition
+* [Far Cry® 2: Fortune's Edition] (Far-Cry-2-Fortunes-Edition)
 * Freedom Force vs. the 3rd Reich
 * Torchlight
