@@ -41,6 +41,7 @@ Done:
 * [Fallout 2 (done)] (Fallout-2)
 * [Fallout Tactics (done)] (Fallout-Tactics)
 * [Far Cry® (done)] (Far-Cry)
+* [Far Cry® 2: Fortune's Edition (done)] (Far-Cry-2-Fortunes-Edition)
 * [Feeble Files, The (done, scummvm)] (The-Feeble-Files)
 * [FlatOut (done)] (Flatout)
 * [Forgotten Realms: Demon Stone (done)] (Forgotten-Realms-Demon-Stone)
@@ -165,6 +166,5 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* [Far Cry® 2: Fortune's Edition] (Far-Cry-2-Fortunes-Edition)
 * Freedom Force vs. the 3rd Reich
 * Torchlight
