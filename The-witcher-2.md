@@ -31,6 +31,7 @@
     - witcher2.exe exits immediately
         * Fixed by installing dxfullsetup
             - According to http://appdb.winehq.org/objectManager.php?sClass=version&iId=23492, winetricks d3dcompiler_43 is sufficient?
+    - Intro video displays really slowly (like, half speed)
     - Game loading never ends
     - Existing (non-GOG) script
         * uses Wine 1.4
