@@ -5,3 +5,4 @@
         * Manual	["Manual.pdf" ]
         * Readme	["Readme.txt" ]
         * Freedom Force vs the 3rd Reich	["ffvt3r.exe" ]
+    - Some small glitches around texts
