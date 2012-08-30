@@ -166,5 +166,5 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* Freedom Force vs. the 3rd Reich
+* [Freedom Force vs. the 3rd Reich] (Freedom-Force-Vs-The-3rd-Reich)
 * Torchlight
