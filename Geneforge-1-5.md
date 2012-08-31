@@ -16,4 +16,6 @@
         * GrabFullscreen not sufficient
             * Nor DXGrab... :(
                 * Ah, MouseWarpOverride=force does the trick
+        * MouseWarpOverride?
     - Text clipping http://bugs.winehq.org/show_bug.cgi?id=26365
+    - http://www.spiderwebforums.com/forum/ubbthreads.php/ubb/showflat/topic/19457/gonew/1
