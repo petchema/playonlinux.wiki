@@ -5,4 +5,6 @@
         * Manual	["Manual.pdf" ]
         * Readme	["Readme.txt" ]
         * Freedom Force vs the 3rd Reich	["ffvt3r.exe" ]
-    - Some small glitches around texts
+    - Garbage pixel lines between some characters http://ks369561.kimsufi.com/~petchema/wine/FFvsT3R.png
+        * A bit like http://bugs.winehq.org/show_bug.cgi?id=3202 but between characters
+        * Uses bundled Data/Fonts/zapray2.ttf (Zap Raygun 2? http://www.fonts.com/font/blambot/zap-raygun-v2-0/zap-raygun-2-bb-complete-family-pack)
