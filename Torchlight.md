@@ -6,6 +6,8 @@
     - Shortcuts:
         * Manual	["TorchlightManual.pdf" ]
         * Torchlight	["Torchlight.exe" ]
-    - Some texts are unreadable (black on black)
+    - Highlighted texts are unreadable (black on black instead of yellow on black)
     - Crash on return to menu into msvcr90.dll
     - More options are enabled with 1.5.12, need to check what were the settings with 1.1.44 to try to determine if issues are regressions or problem with new features
+        - Installing with existing script then changing Wine version to 1.5.12 works, so the script must be fixing things
+
