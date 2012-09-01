@@ -45,6 +45,7 @@ Done:
 * [Feeble Files, The (done, scummvm)] (The-Feeble-Files)
 * [FlatOut (done)] (Flatout)
 * [Forgotten Realms: Demon Stone (done)] (Forgotten-Realms-Demon-Stone)
+* [Freedom Force vs. the 3rd Reich (done)] (Freedom-Force-Vs-The-3rd-Reich)
 * [Freespace 2 (done)] (Freespace-2)
 * [Gabriel Knight: Sins of the Fathers (done)] (Gabriel-Knight-1)
 * [Gabriel Knight 2: The Beast Within (done)] (Gabriel-Knight-2-The-Beast-Within)
@@ -166,5 +167,4 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* [Freedom Force vs. the 3rd Reich] (Freedom-Force-Vs-The-3rd-Reich)
 * Torchlight
