@@ -167,4 +167,4 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* Torchlight
+* [Torchlight] (Torchlight)
