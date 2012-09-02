@@ -117,6 +117,7 @@ Done:
 * [Thief™ 2: The Metal Age (done)] (Thief-2-The-Metal-Age)
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
 * [Tom Clancy's Splinter Cell® (done)] (Tom-Clancys-Splinter-Cell)
+* [Torchlight (done)] (Torchlight)
 * [Two Worlds (done)] (Two-Worlds)
 * [Tyrian 2000 (done)] (Tyrian-2000)
 * [UFO: Afterlight (done)] (UFO-Afterlight)
@@ -167,4 +168,3 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* [Torchlight] (Torchlight)
