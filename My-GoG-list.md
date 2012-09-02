@@ -168,3 +168,11 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
+* Age of Wonders
+* Age of Wonders 2: The Wizard's Throne
+* Master of Magic
+* Pharaoh + Cleopatra
+* Total Annihilation: Commander Pack
+* Total Annihilation: Kingdoms + Expansion
+* Warlords Battlecry 3
+* Zeus + Poseidon (Acropolis)
