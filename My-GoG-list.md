@@ -170,9 +170,12 @@ Won't do:
 Todo:
 * Age of Wonders
 * Age of Wonders 2: The Wizard's Throne
+* Back to the Future: The Game
 * Master of Magic
 * Pharaoh + Cleopatra
+* Sam & Max: The Devil’s Playhouse
 * Total Annihilation: Commander Pack
 * Total Annihilation: Kingdoms + Expansion
+* Wallace & Gromit's Grand Adventures
 * Warlords Battlecry 3
 * Zeus + Poseidon (Acropolis)
