@@ -171,7 +171,7 @@ Todo:
 * Age of Wonders
 * Age of Wonders 2: The Wizard's Throne
 * Back to the Future: The Game
-* Master of Magic
+* [Master of Magic] (Master-Of-Magic)
 * Pharaoh + Cleopatra
 * Sam & Max: The Devil’s Playhouse
 * Total Annihilation: Commander Pack
