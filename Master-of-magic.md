@@ -10,6 +10,7 @@
         * Master of Magic	["DOSBOX/dosbox.exe" -conf dosboxMOM.conf -noconsole -c "exit"]
 
 dosboxMOM.conf:
+
     [dosbox]
     memsize=16
     [cpu]
