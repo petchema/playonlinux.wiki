@@ -175,7 +175,7 @@ Todo:
 * Pharaoh + Cleopatra
 * Sam & Max: The Devil’s Playhouse
 * Total Annihilation: Commander Pack
-* Total Annihilation: Kingdoms + Expansion
+* [Total Annihilation: Kingdoms + Expansion] (Total-Annihilation-Kingdoms-Plus-Expansion)
 * Wallace & Gromit's Grand Adventures
 * Warlords Battlecry 3
 * Zeus + Poseidon (Acropolis)
