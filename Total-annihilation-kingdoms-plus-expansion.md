@@ -9,3 +9,5 @@
         * Cartographer Map Editor	["Cartographer.exe" ]
         * Choose Renderer	["ChooseRenderer.exe" ]
         * Total Annihilation Kingdoms	["Kingdoms.exe" ]
+    - According to the AppDB page, a virtual desktop is necessary. I suspect that the game doesn't like to be given a resolution higher than what it's set to (so, use a 640x480 virtual desktop?)
+    - Need mouse capture, scrolling is controlling by moving the mouse pointer to screen borders
