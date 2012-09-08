@@ -8,4 +8,5 @@
         * Episode 4 - Double Visions	["Episode 4 - Double Visions/BackToTheFuture104.exe" ]
         * Episode 5 - OUTATIME	["Episode 5 - OUTATIME/BackToTheFuture105.exe" ]
     - bad shadows on vertexes
+        * Fixed with d3dx9_36 package
     - exitcode != 0
