@@ -15,4 +15,5 @@
         * Binary diff is small, most probably the no-cd only: GOG version is probably already 1.01
     - Some texts are rendered "hollow": key settings, ingame tips
     - Map lack background
+        * Tried (re)installing vcrun2008 before/after game (thinking about Torchlight fix), but no change
 
