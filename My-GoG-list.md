@@ -10,6 +10,7 @@ Done:
 * [Arcanum: Of Steamworks and Magick Obscura (done)] (Arcanum)
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
 * [Arx Fatalis (done)] (Arx-Fatalis)
+* [Back to the Future: The Game (done)] (Back-To-The-Future-The-Game)
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
 * [Baldur's Gate 2 Complete (done)] (Baldurs-Gate-2)
 * [Betrayal at Krondor Pack (done)] (Betrayal-At-Krondor-Pack)
@@ -172,7 +173,6 @@ Won't do:
 Todo:
 * Age of Wonders
 * Age of Wonders 2: The Wizard's Throne
-* [Back to the Future: The Game] (Back-To-The-Future-The-Game)
 * Pharaoh + Cleopatra
 * Sam & Max: The Devil’s Playhouse
 * Total Annihilation: Commander Pack
