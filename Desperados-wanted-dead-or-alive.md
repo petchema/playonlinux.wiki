@@ -1,5 +1,5 @@
-* PlayOnLinux 4.1.2-dev
-    - Tested with Wine 1.5.5
+* PlayOnLinux 4.1.2-dev, 4.1.8-dev
+    - Tested with Wine 1.5.5, 1.5.12
     - Install path Program Files/GOG.com/Desperados Wanted Dead or Alive/
     - Shortcuts:
         * Readme	["readme.txt" ]
