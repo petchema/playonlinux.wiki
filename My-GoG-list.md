@@ -119,6 +119,7 @@ Done:
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
 * [Tom Clancy's Splinter Cell® (done)] (Tom-Clancys-Splinter-Cell)
 * [Torchlight (done)] (Torchlight)
+* [Total Annihilation: Kingdoms + Expansion (done)] (Total-Annihilation-Kingdoms-Plus-Expansion)
 * [Two Worlds (done)] (Two-Worlds)
 * [Tyrian 2000 (done)] (Tyrian-2000)
 * [UFO: Afterlight (done)] (UFO-Afterlight)
@@ -175,7 +176,6 @@ Todo:
 * Pharaoh + Cleopatra
 * Sam & Max: The Devil’s Playhouse
 * Total Annihilation: Commander Pack
-* [Total Annihilation: Kingdoms + Expansion] (Total-Annihilation-Kingdoms-Plus-Expansion)
 * Wallace & Gromit's Grand Adventures
 * Warlords Battlecry 3
 * Zeus + Poseidon (Acropolis)
