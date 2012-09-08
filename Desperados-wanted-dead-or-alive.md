@@ -1,5 +1,5 @@
-* PlayOnLinux 4.1.2-dev, 4.1.8-dev
-    - Tested with Wine 1.5.5, 1.5.12
+* PlayOnLinux 4.1.2-dev
+    - Tested with Wine 1.5.5
     - Install path Program Files/GOG.com/Desperados Wanted Dead or Alive/
     - Shortcuts:
         * Readme	["readme.txt" ]
@@ -15,5 +15,8 @@
         * Binary diff is small, most probably the no-cd only: GOG version is probably already 1.01
     - Some texts are rendered "hollow": key settings, ingame tips
     - Map lack background
+* PlayOnLinux 4.1.8-dev
+    - Tested with Wine 1.5.12
+    - Same "hollow" issues
         * Tried (re)installing vcrun2008 before/after game (thinking about Torchlight fix), but no change
 
