@@ -42,3 +42,7 @@
         * Disables UseGLSL
         * uses POL_Wine_SetVideoDriver
         * setup Configurator.exe as... configurator
+    * PlayOnLinux 4.1.8-dev
+        - Tested with Wine 1.5.12
+        - Installed patches 3.1 (http://en.thewitcher.com/patch3-1/) and 3.2 (http://en.thewitcher.com/patch3-2/)
+        - No change
