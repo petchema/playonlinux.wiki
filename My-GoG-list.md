@@ -1,5 +1,6 @@
 Done:
 * [Advent Rising (done)](Advent-Rising)
+* [Age of Wonders (done)] (Age-of-Wonders)
 * [Age of Wonders 3: Shadow Magic (done)](Age-of-Wonders-3-Shadow-Magic)
 * [Alien Breed + Tower Assault (done)] (Alien-Breed-Tower-Assault)
 * [Alone in the Dark 1 (done)] (Alone-In-The-Dark-1)
@@ -171,7 +172,6 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* [Age of Wonders] (Age-of-Wonders)
 * Age of Wonders 2: The Wizard's Throne
 * Pharaoh + Cleopatra
 * Sam & Max: The Devil’s Playhouse
