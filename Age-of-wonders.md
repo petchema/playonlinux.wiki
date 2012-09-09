@@ -9,3 +9,4 @@
         * Config	["AoWSetup.exe" ]
         * Editor	["AoWEd.exe" ]
         * Age of Wonders	["Launcher.exe" AoWCompat]
+    - Black display
