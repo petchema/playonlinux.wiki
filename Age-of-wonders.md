@@ -10,3 +10,5 @@
         * Editor	["AoWEd.exe" ]
         * Age of Wonders	["Launcher.exe" AoWCompat]
     - Black display
+        * Intro video needs Indeo 3.2 to display
+        * Need to figure out how to install it (some code exists in Thief 2 for Indeo 5)
