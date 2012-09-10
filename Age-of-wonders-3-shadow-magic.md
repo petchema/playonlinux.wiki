@@ -2,6 +2,13 @@
     * Script exists for "Age of Wonders" (no specific version), but fails for GoG install
       (shortcut to wrong directory)
 
+    - Install path Program Files/GOG.com/Age of Wonders Shadow Magic/
+    - Shortcuts:
+        * Quickplay Guide	["QuickStart.pdf" ]
+        * Readme	["Readme.html" ]
+        * Config	["AoWSMSetup.exe" ]
+        * Editor	["AoWSMEd.exe" ]
+        * Age of Wonders - Shadow Magic	["Launcher.exe" AoWSMCompat]
     * Running AoWSM.exe: 
       * need virtual desktop (biscreen); Or "window" in setup, even better
       * sluggish responses
