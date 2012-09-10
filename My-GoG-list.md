@@ -174,6 +174,7 @@ Won't do:
 Todo:
 * Age of Wonders 2: The Wizard's Throne
 * Pharaoh + Cleopatra
+* Resonance
 * Sam & Max: The Devil’s Playhouse
 * Total Annihilation: Commander Pack
 * Wallace & Gromit's Grand Adventures
