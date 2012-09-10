@@ -10,13 +10,14 @@
         * Editor	["AoWSMEd.exe" ]
         * Age of Wonders - Shadow Magic	["Launcher.exe" AoWSMCompat]
     * Running AoWSM.exe: 
-      * need virtual desktop (biscreen); Or "window" in setup, even better
-      * sluggish responses
-      *  according to WineHQ: Cursor: color; Direct3D: no
+        * need virtual desktop (biscreen); Or "window" in setup, even better
+        * sluggish responses
+        *  according to WineHQ: Cursor: color; Direct3D: no
 
            * improves cursor tramatically, game still lags
 
-      * "Verrouillage du mode cible de rendu = readtex" helps somewhat
+        * "Verrouillage du mode cible de rendu = readtex" helps somewhat
+    * Running Launcher.exe AoWSMCompat works
 
 * COG10
     * Installs ok, but shortcut created (with GoG tweaks) doesn't work; 
