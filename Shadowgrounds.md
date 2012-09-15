@@ -2,7 +2,7 @@ Native demo http://demofiles.linuxgamepublishing.com/shadowgrounds/shadowgrounds
 
 * PlayOnLinux
     * Need to install WMP10
-    * 1.5.9, 1.5.11: Tab crashes still exist
+    * 1.5.9, 1.5.11, 1.5.13: Tab crashes still exist
     * 1.5.0: sometimes crashes when displaying map (Tab key)
         - Workaround: WINEDEBUG=warn+heap http://bugs.winehq.org/show_bug.cgi?id=26407
     * Lots of crashes with 1.3.35 - pattern in flashlight (intentional?),
