@@ -11,4 +11,5 @@
         * Manual           [manual.pdf]
         * Readme           [Readme.txt]
         * Readme Addon     [Readme_totsc.txt ? not found, probably Readme_addon.txt]
-
+* 
+http://www.gog.com/news/enhance_the_gameplay_in_your_edition_of_baldurs_gate_from_gogcom
