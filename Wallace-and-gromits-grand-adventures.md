@@ -1,0 +1,9 @@
+* PlayOnLinux 4.1.8-dev
+    - Tested with Wine 1.5.13
+    - Install path Program Files/GOG.com/Wallace and Gromits Grand Adventures/
+    - Shortcuts:
+        * Episode 1 - Fright of the Bumblebees	["Episode 101 - Fright of the Bumblebees/WallaceGromit101.exe" ]
+        * Episode 2 - The Last Resort	["Episode 102 - The Last Resort/WallaceGromit102.exe" ]
+        * Episode 3 - Muzzled	["Episode 103 - Muzzled/WallaceGromit103.exe" ]
+        * Episode 4 - The Bogey Man	["Episode 104 - The Bogey Man/WallaceGromit104.exe" ]
+        * Change Language	["Language.exe" ]
