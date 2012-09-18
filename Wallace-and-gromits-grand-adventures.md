@@ -9,3 +9,4 @@
         * Change Language	["Language.exe" ]
     - Need d3dx9_36
     - WASD movements with French keyboard? Oops
+        - "setxkbmap us" before Wine, "setxkbmap -print" / "xkbcomp - $DISPLAY" pair to restore layout afterward?
