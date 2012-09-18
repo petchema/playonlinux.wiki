@@ -7,3 +7,5 @@
         * Episode 3 - Muzzled	["Episode 103 - Muzzled/WallaceGromit103.exe" ]
         * Episode 4 - The Bogey Man	["Episode 104 - The Bogey Man/WallaceGromit104.exe" ]
         * Change Language	["Language.exe" ]
+    - Need d3dx9_36
+    - WASD movements with French keyboard? Oops
