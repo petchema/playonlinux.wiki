@@ -177,6 +177,6 @@ Todo:
 * Resonance
 * Sam & Max: The Devil’s Playhouse
 * Total Annihilation: Commander Pack
-* Wallace & Gromit's Grand Adventures
+* [Wallace & Gromit's Grand Adventures] (Wallace-and-Gromits-Grand-Adventures)
 * Warlords Battlecry 3
 * Zeus + Poseidon (Acropolis)
