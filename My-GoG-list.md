@@ -173,9 +173,13 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
+* Darklands
 * Pharaoh + Cleopatra
+* Pirates! Gold Plus
 * Resonance
+* RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max: The Devil’s Playhouse
+* Silver
 * Total Annihilation: Commander Pack
 * [Wallace & Gromit's Grand Adventures] (Wallace-and-Gromits-Grand-Adventures)
 * Warlords Battlecry 3
