@@ -133,6 +133,7 @@ Done:
 * [Unreal Gold (done)] (Unreal-Gold)
 * [Unreal 2: The Awakening SE (done)] (Unreal-2-The-Awakening-SE)
 * [Uru: Complete Chronicles (done)] (Uru-Complete-Chronicles)
+* [Wallace & Gromit's Grand Adventures (done)] (Wallace-and-Gromits-Grand-Adventures)
 * [Whispered World, The (done)] (The-Whispered-World)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [Worlds of Ultima: The Savage Empire (done)] (Worlds-Of-Ultima-The-Savage-Empire)
@@ -181,6 +182,5 @@ Todo:
 * Sam & Max: The Devil’s Playhouse
 * Silver
 * Total Annihilation: Commander Pack
-* [Wallace & Gromit's Grand Adventures] (Wallace-and-Gromits-Grand-Adventures)
 * Warlords Battlecry 3
 * Zeus + Poseidon (Acropolis)
