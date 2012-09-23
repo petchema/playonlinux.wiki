@@ -10,4 +10,4 @@
     - Need d3dx9_36
     - WASD movements with French keyboard? Oops
         - "setxkbmap us" before Wine, "setxkbmap -print" / "xkbcomp - $DISPLAY" pair to restore layout afterward?
-        - flaw of the original game //jeux-video.krinein.com/grandes-aventures-wallace-gromit-21861/critique-15244.html
+        - flaw of the original game http://jeux-video.krinein.com/grandes-aventures-wallace-gromit-21861/critique-15244.html
