@@ -183,4 +183,4 @@ Todo:
 * Silver
 * Total Annihilation: Commander Pack
 * Warlords Battlecry 3
-* Zeus + Poseidon (Acropolis)
+* [Zeus + Poseidon (Acropolis)] (Zeus-and-Poseidon-Acropolis)
