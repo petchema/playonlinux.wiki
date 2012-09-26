@@ -175,6 +175,7 @@ Won't do:
 
 Todo:
 * Darklands
+* Nexus: The Jupiter Incident
 * Pharaoh + Cleopatra
 * Pirates! Gold Plus
 * Resonance
