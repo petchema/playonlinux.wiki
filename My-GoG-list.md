@@ -174,14 +174,26 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
+* Conflict: Desert Storm
 * Darklands
+* Deus Ex 2: Invisible War
+* Hitman: Codename 47
+* Hitman 2: Silent Assassin
+* Legacy of Kain: Defiance
+* Legacy of Kain: Soul Reaver
+* Legacy of Kain: Soul Reaver 2
 * Nexus: The Jupiter Incident
+* Perimeter
 * Pharaoh + Cleopatra
 * Pirates! Gold Plus
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max: The Devil’s Playhouse
 * Silver
+* THIEF™ GOLD
+* Thief™ 3: Deadly Shadows
+* Tomb Raider 1+2+3
+* Tomb Raider: The Last Revelation + Chronicles
 * Total Annihilation: Commander Pack
 * Warlords Battlecry 3
 * [Zeus + Poseidon (Acropolis)] (Zeus-and-Poseidon-Acropolis)
