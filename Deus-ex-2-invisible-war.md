@@ -6,3 +6,4 @@
         * Deus Ex - Invisible War	["System/dx2.exe" ]
     - dx2.exe immediately returns with exitcode != 0 but the game goes on fine
     - Some black squares in videos
+    - Need to exit game to get correct resolution change
