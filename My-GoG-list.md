@@ -137,6 +137,7 @@ Done:
 * [Whispered World, The (done)] (The-Whispered-World)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [Worlds of Ultima: The Savage Empire (done)] (Worlds-Of-Ultima-The-Savage-Empire)
+* [Zeus + Poseidon (Acropolis) (done)] (Zeus-and-Poseidon-Acropolis)
 
 Work-In-Progress:
 * [Battle Isle Platinum] (Battle-Isle-Platinum)
@@ -196,4 +197,4 @@ Todo:
 * Tomb Raider: The Last Revelation + Chronicles
 * Total Annihilation: Commander Pack
 * Warlords Battlecry 3
-* [Zeus + Poseidon (Acropolis)] (Zeus-and-Poseidon-Acropolis)
+
