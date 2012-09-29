@@ -7,3 +7,6 @@
     - dx2.exe immediately returns with exitcode != 0 but the game goes on fine
     - Some black squares in videos
     - Need to exit game to get correct resolution change
+    - Mouse escapes the window
+        * MouseWarpOverride=force: the cursor is stuck at center of screen during menus
+        * GrabFullScreen=Y seems to work better
