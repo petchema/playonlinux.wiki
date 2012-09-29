@@ -177,7 +177,7 @@ Won't do:
 Todo:
 * Conflict: Desert Storm
 * Darklands
-* Deus Ex 2: Invisible War
+* [Deus Ex 2: Invisible War] (Deus-Ex-2-Invisible-War)
 * Hitman: Codename 47
 * Hitman 2: Silent Assassin
 * Legacy of Kain: Defiance
