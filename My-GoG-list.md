@@ -29,6 +29,7 @@ Done:
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
 * [Descent 3 + Expansion (done)] (Descent-3)
 * [Deus Ex™ GOTY Edition (done)] (Deus-Ex-Goty-Edition)
+* [Deus Ex 2: Invisible War (done)] (Deus-Ex-2-Invisible-War)
 * [Disciples 2 Gold (done)] (Disciples-2-Gold)
 * [Divine Divinity (done)] (Divine-Divinity)
 * [Dragonsphere (done)] (Dragonsphere)
@@ -177,7 +178,6 @@ Won't do:
 Todo:
 * Conflict: Desert Storm
 * Darklands
-* [Deus Ex 2: Invisible War] (Deus-Ex-2-Invisible-War)
 * Hitman: Codename 47
 * Hitman 2: Silent Assassin
 * Legacy of Kain: Defiance
