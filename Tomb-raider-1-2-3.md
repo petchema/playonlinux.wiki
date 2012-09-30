@@ -12,6 +12,7 @@
         * Manual	["Tomb Raider 3/manual.pdf" ]
         * Tomb Raider 3	["Tomb Raider 3/tomb3.exe" ]
     - gogwrap.exe seems to disable Alt-Tab for TR1
+    - Tomb Raider 2: wine: Call from 0x7b83b9f2 to unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z, aborting
     - Use of latest DOSBox (some SVN version)
 
 dosboxTR.conf:
