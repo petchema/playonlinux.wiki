@@ -15,6 +15,7 @@
     - Use of latest DOSBox (some SVN version)
 
 dosboxTR.conf:
+
     [dosbox]
     vmem=4
     memsize=16
