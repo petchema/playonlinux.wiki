@@ -11,6 +11,8 @@
     * Reported as Bug #30194 http://bugs.winehq.org/show_bug.cgi?id=30194
     * Tested with Wine 1.5.11, nVidia driver 304.37
         - No change
+    * Tested with Wine 1.5.14, nvidia driver 304.48
+        - No change
 * COG10
     * Installs ok, creates shortcuts:
         - XIII    [system\xiii.exe]
