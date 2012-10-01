@@ -187,6 +187,7 @@ Todo:
 * Perimeter
 * Pharaoh + Cleopatra
 * Pirates! Gold Plus
+* Realms of Arkania 1+2
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max: The Devil’s Playhouse
