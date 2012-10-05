@@ -21,6 +21,7 @@ Useful links:
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
 * wine-bugs ML http://osdir.com/ml/wine-bugs/
 * [COG10 compatiblity database] (http://www.codeweavers.com/compatibility/search/)
+* Enable raw sockets thru capabilities: http://appdb.winehq.org/objectManager.php?sClass=version&iId=17268
 
 * DOSBox compatibility page http://www.dosbox.com/comp_list.php?letter=a
 * VOGONS (very old games on new systems) forums: http://vogons.zetafleet.com/
