@@ -28,6 +28,7 @@ Useful links:
 
 * http://www.gog.com/en/mix/games_with_a_gnulinux_port
 * http://www.gog.com/en/forum/general/gog_games_that_are_working_fine_with_linux_wine
+* http://www.dosbox.com/wiki/GOG_games_that_use_DOSBox
 * http://www.gog.com/en/mix/games_compatible_with_scummvm
 * http://www.gog.com/en/forum/general/dosbox_tips
 * http://www.gog.com/en/forum/general/gog_games_that_runs_on_linux
