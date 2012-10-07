@@ -15,6 +15,7 @@
     - Tomb Raider 2: wine: Call from 0x7b83b9f2 to unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z, aborting
         * Fixed in Wine 1.5.8 (#26696)
     - Use of latest DOSBox (some SVN version)
+        * + Glide patch
     - http://www.playonlinux.com/fr/topic-9434-Installation_de_Tomb_Raider_123_GOG_version_avec_POL.html
 
 dosboxTR.conf:
