@@ -177,9 +177,11 @@ Won't do:
 
 Todo:
 * Conflict: Desert Storm
+* Dark Reign + Expansion
 * Darklands
 * Hitman: Codename 47
 * Hitman 2: Silent Assassin
+* Interstate '76 Arsenal, The
 * Legacy of Kain: Defiance
 * Legacy of Kain: Soul Reaver
 * Legacy of Kain: Soul Reaver 2
@@ -187,15 +189,20 @@ Todo:
 * Perimeter
 * Pharaoh + Cleopatra
 * Pirates! Gold Plus
+* Quest for Glory 1-5
 * Realms of Arkania 1+2
+* Return to Krondor
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max: The Devil’s Playhouse
 * Silver
+* SWAT 3: Tactical Game of the Year Edition
 * THIEF™ GOLD
 * Thief™ 3: Deadly Shadows
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
+* Torin's Passage
 * Total Annihilation: Commander Pack
 * Warlords Battlecry 3
+* Zork: Grand Inquisitor
 
