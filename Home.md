@@ -24,6 +24,7 @@ Useful links:
 * Enable raw sockets thru capabilities: http://appdb.winehq.org/objectManager.php?sClass=version&iId=17268
 
 * DOSBox compatibility page http://www.dosbox.com/comp_list.php?letter=a
+* [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
 * VOGONS (very old games on new systems) forums: http://vogons.zetafleet.com/
 
 * http://www.gog.com/en/mix/games_with_a_gnulinux_port
