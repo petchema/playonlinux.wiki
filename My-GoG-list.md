@@ -183,7 +183,7 @@ Todo:
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
 * Legacy of Kain: Defiance
-* Legacy of Kain: Soul Reaver
+* [Legacy of Kain: Soul Reaver] (Legacy-Of-Kain-Soul-Reaver)
 * Legacy of Kain: Soul Reaver 2
 * Nexus: The Jupiter Incident
 * Perimeter
