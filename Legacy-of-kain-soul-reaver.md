@@ -7,3 +7,4 @@
     - Selecting "DirectDraw HAL: Wine D3DDevice using WineD 3D and OpenGL" renderer
         * Displayed fine (had to change the resolution ingame to get the desired resolution though)
     - Some sound bubbling
+        * A little bit less under Wine 1.4.x it seems, even if I think there's more graphic glitches in the distance
