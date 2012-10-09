@@ -71,6 +71,7 @@ Done:
 * [Kingpin: Life of Crime (done)] (Kingpin-Life-Of-Crime)
 * [Lands of Lore™ 1+2 (done)] (Lands-Of-Lore-1-2)
 * [Last Express, The (done)] (The-Last-Express)
+* [Legacy of Kain: Soul Reaver (done)] (Legacy-Of-Kain-Soul-Reaver)
 * [Legend of Grimrock (done)] (Legend-Of-Grimrock)
 * [Little Big Adventure (Relentless: Twinsen's Adventure) (done)] (Little-Big-Adventure)
 * [Little Big Adventure 2 (Twinsen's Odyssey) (done)] (Little-Big-Adventure-2)
@@ -183,7 +184,6 @@ Todo:
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
 * Legacy of Kain: Defiance
-* [Legacy of Kain: Soul Reaver] (Legacy-Of-Kain-Soul-Reaver)
 * Legacy of Kain: Soul Reaver 2
 * Nexus: The Jupiter Incident
 * Perimeter
