@@ -13,3 +13,4 @@
     - Non 0 exitcode
     - Test with Wine 1.5.14
         - Worked once, with Offscreen rendering = pbuffer, but it could have been a coincidence
+        - New hypothesis: you have to wait for the pinball to display "reset display to low settings" before starting a game
