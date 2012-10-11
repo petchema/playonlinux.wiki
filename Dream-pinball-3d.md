@@ -16,3 +16,8 @@
         - New hypothesis: you have to wait for the pinball to display "reset display to low settings" before starting a game
         - "Automatic performance adjustement" seems to be the killer?
 
+data/menu/res.cfg:
+
+    -00000b0: 0a00 0000 0200 0000 0100 0000 0100 0000  ................
+    +00000b0: 0a00 0000 0200 0000 0100 0000 0000 0000  ................
+
