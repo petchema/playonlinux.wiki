@@ -11,3 +11,5 @@
     - Tons of fixme:quartz:Parser_OutputPin_QueryInterface No interface for {56a868a5-0ad4-11ce-b03a-0020af0ba770}!
         - Disappears by installing native devenum and quartz
     - Non 0 exitcode
+    - Test with Wine 1.5.14
+        - Worked once, with Offscreen rendering = pbuffer, but it could have been a coincidence
