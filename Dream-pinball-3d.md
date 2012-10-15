@@ -16,6 +16,7 @@
         - New hypothesis: you have to wait for the pinball to display "reset display to low settings" before starting a game
         - "Automatic performance adjustement" seems to be the killer?
             * dd if=/dev/zero of=res.cfg seek=188 bs=1 count=1 conv=notrunc
+        - Today didn't work once, wtf
 
 data/menu/res.cfg:
 
