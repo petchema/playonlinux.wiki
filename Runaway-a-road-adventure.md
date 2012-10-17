@@ -10,6 +10,7 @@
 * PlayOnLinux 4.1.9-dev
     - Tested with Wine 1.5.15
     - Installed dsound, sounds are there! Faint, but there (on purpose? Maybe that's just me expecting stronger sounds from the beginning)
+    - No native dsound, missing sounds again, so it's necessary in the end.
     - Crashes during first run, then later runs fine. Need to find out what's set during this first run
 
 * COG10:
