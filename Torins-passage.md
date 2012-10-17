@@ -7,6 +7,7 @@ DOSBox
         * Manual	["Manual.pdf" ]
         * Graphic mode setup	["Graphic mode setup.exe" GOGTORINSPASSAGE]
         * Torin's Passage	["DOSBOX/DOSBox.exe" -conf dosboxTP.conf -noconsole -c "exit"]
+    - Changed SoundBlaster IRQ from 5 to 7, as sound stutters with 5
 
 dosboxTP.conf:
 
