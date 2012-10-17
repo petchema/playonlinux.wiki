@@ -126,6 +126,7 @@ Done:
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
 * [Tom Clancy's Splinter Cell® (done)] (Tom-Clancys-Splinter-Cell)
 * [Torchlight (done)] (Torchlight)
+* [Torin's Passage (done)] (Torins-Passage)
 * [Total Annihilation: Kingdoms + Expansion (done)] (Total-Annihilation-Kingdoms-Plus-Expansion)
 * [Two Worlds (done)] (Two-Worlds)
 * [Tyrian 2000 (done)] (Tyrian-2000)
@@ -205,7 +206,6 @@ Todo:
 * Thief™ 3: Deadly Shadows
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
-* [Torin's Passage] (Torins-Passage)
 * Total Annihilation: Commander Pack
 * Warlords Battlecry 3
 * Zork: Grand Inquisitor
