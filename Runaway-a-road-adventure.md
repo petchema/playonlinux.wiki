@@ -7,6 +7,10 @@
     - Tested with Wine 1.5.8
     - No change
 
+* PlayOnLinux 4.1.9-dev
+    - Tested with Wine 1.5.15
+    - Installed dsound, sounds are there! Faint, but there (on purpose? Maybe that's just me expecting stronger sounds from the beginning) 
+
 * COG10:
     - Installs, asks for Windows Media Player 6.4
     - Creates shortcuts:
