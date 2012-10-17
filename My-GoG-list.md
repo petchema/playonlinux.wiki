@@ -205,7 +205,7 @@ Todo:
 * Thief™ 3: Deadly Shadows
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
-* Torin's Passage
+* [Torin's Passage] (Torins-Passage)
 * Total Annihilation: Commander Pack
 * Warlords Battlecry 3
 * Zork: Grand Inquisitor
