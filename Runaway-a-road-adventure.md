@@ -12,6 +12,11 @@
     - Installed dsound, sounds are there! Faint, but there (on purpose? Maybe that's just me expecting stronger sounds from the beginning)
     - No native dsound, missing sounds again, so it's necessary in the end.
     - Crashes during first run, then later runs fine. Need to find out what's set during this first run
+        - C:\windows\RUNAWAY.INI
+
+    [GUIDS]
+    VIDEO={aeb2cdd4,6e41,43ea,94,1c,83,61,cc,76,7,81}
+
 
 * COG10:
     - Installs, asks for Windows Media Player 6.4
