@@ -9,7 +9,8 @@
 
 * PlayOnLinux 4.1.9-dev
     - Tested with Wine 1.5.15
-    - Installed dsound, sounds are there! Faint, but there (on purpose? Maybe that's just me expecting stronger sounds from the beginning) 
+    - Installed dsound, sounds are there! Faint, but there (on purpose? Maybe that's just me expecting stronger sounds from the beginning)
+    - Crashes during first run, then later runs fine. Need to find out what's set during this first run
 
 * COG10:
     - Installs, asks for Windows Media Player 6.4
