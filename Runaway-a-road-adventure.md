@@ -17,7 +17,6 @@
     [GUIDS]
     VIDEO={aeb2cdd4,6e41,43ea,94,1c,83,61,cc,76,7,81}
 
-
 * COG10:
     - Installs, asks for Windows Media Player 6.4
     - Creates shortcuts:
