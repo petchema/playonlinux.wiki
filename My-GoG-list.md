@@ -200,7 +200,7 @@ Todo:
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max: The Devil’s Playhouse
-* Silver
+* [Silver] (Silver)
 * SWAT 3: Tactical Game of the Year Edition
 * THIEF™ GOLD
 * Thief™ 3: Deadly Shadows
