@@ -7,3 +7,4 @@
     - Need native quartz (and devenum?) to display correctly
     - Change screen resolution even when virtual desktop is set (but at least do it correctly; may be a 1.5.x improvement)
     - Mouse can bump on limits that are not screen boundaries
+        * MouseWarpOverride=force seems to work
