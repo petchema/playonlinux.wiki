@@ -105,6 +105,7 @@ Done:
 * [Sanitarium (done)] (Sanitarium)
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [Sid Meier's Alpha Centauri™ (done)] (Sid-Meiers-Alpha-Centauri)
+* [Silver (done)] (Silver)
 * [SimCity 2000™ Special Edition (done)] (Simcity-2000-Se)
 * [Simon the Sorcerer (done, scummvm)] (Simon-The-Sorcerer)
 * [Simon the Sorcerer 2 (done, scummvm)] (Simon-The-Sorcerer-2)
@@ -200,7 +201,6 @@ Todo:
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max: The Devil’s Playhouse
-* [Silver] (Silver)
 * SWAT 3: Tactical Game of the Year Edition
 * THIEF™ GOLD
 * Thief™ 3: Deadly Shadows
