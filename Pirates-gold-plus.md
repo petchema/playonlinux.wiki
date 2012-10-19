@@ -12,3 +12,41 @@ DOSBox
         * Manual	["Pirates GOLD/manual.pdf" ]
         * Graphic mode setup	["Graphic mode setup.exe" GOGPIRATESGOLD]
         * Pirates! GOLD	["DOSBOX/DOSBox.exe" -conf dosboxPGOLD.conf -noconsole -c "exit"]
+
+dosboxP.conf:
+
+    [dosbox]
+    memsize=30
+    [cpu]
+    core=normal
+    cycles=auto
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+    [autoexec]
+    @echo off
+    mount C .
+    C:
+    cls
+    LOADFIX
+    PIR
+    exit
+
+dosboxPGOLD.conf:
+
+    same, but
+    [autoexec]
+    @echo off
+    mount C .
+    imgmount D ".\DATA.DAT" -t iso
+    C:
+    cls
+    D:
+    CALL PIRATESG.BAT
+    exit
