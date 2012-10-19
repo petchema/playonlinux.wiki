@@ -194,7 +194,7 @@ Todo:
 * Nexus: The Jupiter Incident
 * Perimeter
 * Pharaoh + Cleopatra
-* Pirates! Gold Plus
+* [Pirates! Gold Plus] (Pirates-Gold-Plus)
 * Quest for Glory 1-5
 * Realms of Arkania 1+2
 * Return to Krondor
