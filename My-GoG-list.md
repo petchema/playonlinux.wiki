@@ -200,7 +200,7 @@ Todo:
 * Return to Krondor
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
-* Sam & Max: The Devil’s Playhouse
+* [Sam & Max: The Devil’s Playhouse] (Sam-and-Max-The-Devils-Playhouse)
 * SWAT 3: Tactical Game of the Year Edition
 * THIEF™ GOLD
 * Thief™ 3: Deadly Shadows
