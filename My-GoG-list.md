@@ -90,6 +90,7 @@ Done:
 * [Oddworld: Abe's Oddysee (done)] (Oddworld-Abes-Oddysee)
 * [Outcast (done)] (Outcast)
 * [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
+* [Pirates! Gold Plus (done)] (Pirates-Gold-Plus)
 * [Planescape: Torment (done)] (Planetscape-Torment)
 * [Populous™ 2: Trials of the Olympian Gods (done)] (Populous-2)
 * [POSTAL 2 Complete (done)] (Postal-2-Complete)
@@ -194,7 +195,6 @@ Todo:
 * Nexus: The Jupiter Incident
 * Perimeter
 * Pharaoh + Cleopatra
-* [Pirates! Gold Plus] (Pirates-Gold-Plus)
 * Quest for Glory 1-5
 * Realms of Arkania 1+2
 * Return to Krondor
