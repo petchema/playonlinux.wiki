@@ -7,3 +7,5 @@
         * Episode 3 - They Stole Max's Brain!	["Episode 303 - They Stole Max's Brain!/SamMax303.exe" ]
         * Episode 4 - Beyond the Alley of the Dolls	["Episode 304 - Beyond the Alley of the Dolls/SamMax304.exe" ]
         * Episode 5 - The City That Dares Not Sleep	["Episode 305 - The City That Dares Not Sleep/SamMax305.exe" ]
+    - Need d3dx9_36 (starting to see a pattern between Telltales games now ;) )
+    - exitcode != 0?
