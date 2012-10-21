@@ -103,6 +103,7 @@ Done:
 * [Runaway: A Road Adventure (done)] (Runaway-A-Road-Adventure)
 * [Sacred Gold (done)] (Sacred-Gold)
 * [Sacrifice (done)] (Sacrifice)
+* [Sam & Max: The Devil’s Playhouse (done)] (Sam-and-Max-The-Devils-Playhouse)
 * [Sanitarium (done)] (Sanitarium)
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [Sid Meier's Alpha Centauri™ (done)] (Sid-Meiers-Alpha-Centauri)
@@ -200,7 +201,6 @@ Todo:
 * Return to Krondor
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
-* [Sam & Max: The Devil’s Playhouse] (Sam-and-Max-The-Devils-Playhouse)
 * SWAT 3: Tactical Game of the Year Edition
 * THIEF™ GOLD
 * Thief™ 3: Deadly Shadows
