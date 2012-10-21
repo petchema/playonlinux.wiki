@@ -12,6 +12,8 @@ DOSBox
         * Manual	["Pirates GOLD/manual.pdf" ]
         * Graphic mode setup	["Graphic mode setup.exe" GOGPIRATESGOLD]
         * Pirates! GOLD	["DOSBOX/DOSBox.exe" -conf dosboxPGOLD.conf -noconsole -c "exit"]
+    - Pirates! sound (pcspeaker) is very low on my laptop
+    - Pirates! Gold gets no sound at all (?)
 
 dosboxP.conf:
 
