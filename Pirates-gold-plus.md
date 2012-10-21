@@ -14,6 +14,7 @@ DOSBox
         * Pirates! GOLD	["DOSBOX/DOSBox.exe" -conf dosboxPGOLD.conf -noconsole -c "exit"]
     - Pirates! sound (pcspeaker) is very low on my laptop
     - Pirates! Gold gets no sound at all (?)
+        * Moving everything to C:\ made it find its configuration file and fix sound
 
 dosboxP.conf:
 
