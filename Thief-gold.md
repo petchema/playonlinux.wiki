@@ -20,3 +20,4 @@
                 * GrabFullScreen=Y didn't work
                 * DXGrab=Y worked
                 * randomly freezes nonetheless :(
+                * With Wine 1.5.15, freezes immediately after entering game
