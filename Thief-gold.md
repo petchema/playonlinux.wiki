@@ -19,6 +19,6 @@
                 * ... until it loses mouse pointer and freezes
                 * GrabFullScreen=Y didn't work
                 * DXGrab=Y worked
-                * randomly freezes nonetheless :(
+                * randomly freezes nonetheless :( Mouse escaping was not the reason, but the consequence for the freeze
                 * Randomly freezes with 1.4.1 too
                 * With Wine 1.5.15, freezes immediately after entering game
