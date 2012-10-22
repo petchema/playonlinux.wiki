@@ -11,5 +11,5 @@
         * Thief Gold	["THIEF.EXE" ]
     - Test with 1.4.1 or even 1.3.37 would be interesting, as 1.5.x was laggy with Thief 2
         * 1.5.15, 1.4.1: mouse lags terribly on menu (at least)
-        * 1.3.37: almost immediate crash: Unhandled page fault on read access to 0x05614975 at address 0x5b2211 (thread 0009)
+        * 1.3.37, 1.3.27: almost immediate crash: Unhandled page fault on read access to 0x05614975 at address 0x5b2211 (thread 0009)
         * 1.2.3: when you move the mouse the cursor is responsive but the gears in background just stop... Like some kind of high priority trick
