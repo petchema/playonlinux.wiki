@@ -14,3 +14,4 @@
         * 1.3.37, 1.3.27, 1.3.23, 1.3.18, 1.3.16: almost immediate crash: Unhandled page fault on read access to 0x05614975 at address 0x5b2211 (thread 0009)
         * 1.2.3, 1.3.0, 1.3.12, 1.3.15: when you move the mouse the cursor is responsive but the gears in background just stop... Like some kind of high priority trick
         * change introduced between 1.3.15 and 1.3.16
+        * Not fixed by trying to use iv50 package instead of provided Indeo codecs
