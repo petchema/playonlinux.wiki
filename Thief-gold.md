@@ -15,3 +15,4 @@
         * 1.2.3, 1.3.0, 1.3.12, 1.3.15: when you move the mouse the cursor is responsive but the gears in background just stop... Like some kind of high priority trick
         * change introduced between 1.3.15 and 1.3.16
         * Not fixed by trying to use iv50 package instead of provided Indeo codecs
+            - But noDDFIX version works great!
