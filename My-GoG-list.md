@@ -202,7 +202,7 @@ Todo:
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * SWAT 3: Tactical Game of the Year Edition
-* THIEF™ GOLD
+* [THIEF™ GOLD] (Thief-Gold)
 * Thief™ 3: Deadly Shadows
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
