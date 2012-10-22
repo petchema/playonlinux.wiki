@@ -18,3 +18,5 @@
             - But noDDFIX version works great!
                 * ... until it loses mouse pointer and freezes
                 * GrabFullScreen=Y didn't work
+                * DXGrab=Y worked
+                * randomly freezes nonetheless :(
