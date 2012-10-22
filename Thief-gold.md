@@ -1,6 +1,7 @@
 * PlayOnLinux 4.1.9-dev
     - Tested with Wine 1.5.15
     - crash of regsrv32 during installation, devenum/quartz may need to be installed beforehand
+        * worked
     - Install path Program Files/GOG.com/Thief Gold/
     - Shortcuts:
         * Dromed	["DROMED.EXE" ]
