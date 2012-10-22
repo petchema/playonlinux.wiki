@@ -1,0 +1,11 @@
+* PlayOnLinux 4.1.9-dev
+    - Tested with Wine 1.5.15
+    - crash of regsrv32 during installation, devenum/quartz may need to be installed beforehand
+    - Install path Program Files/GOG.com/Thief Gold/
+    - Shortcuts:
+        * Dromed	["DROMED.EXE" ]
+        * Thief Gold [no ddfix]	["THIEF_no_ddfix.EXE" ]
+        * Manual	["manual.pdf" ]
+        * Reference Card	["reference card.pdf" ]
+        * Thief Gold	["THIEF.EXE" ]
+    - Test with 1.4.1 or even 1.3.37 would be interesting, as 1.5.x was laggy with Thief 2
