@@ -17,3 +17,4 @@
         * Not fixed by trying to use iv50 package instead of provided Indeo codecs
             - But noDDFIX version works great!
                 * ... until it loses mouse pointer and freezes
+                * GrabFullScreen=Y didn't work
