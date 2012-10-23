@@ -192,7 +192,7 @@ Todo:
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
 * Legacy of Kain: Defiance
-* Might and Magic® 7: For Blood and Honor™
+* [Might and Magic® 7: For Blood and Honor™] (Might-and-Magic-7-For-Blood-and-Honor)
 * Might and Magic® 8: Day of the Destroyer™
 * Nexus: The Jupiter Incident
 * Perimeter
