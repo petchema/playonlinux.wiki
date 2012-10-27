@@ -14,3 +14,39 @@ DOSBox
         * Password reference card	["Realms of Arkania 2/passwords.pdf" ]
         * Graphic mode setup	["Graphic mode setup.exe" GOGREALMS2]
         * Realms of Arkania 2	["DOSBOX/dosbox.exe" -conf dosboxrealms2.conf -noconsole -c "exit"]
+
+dosboxrealms1.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cycles=max
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+    [autoexec]
+    @ECHO OFF
+    mount C "."
+    c:
+    cls
+    intro
+    bladem
+    exit
+
+dosboxrealms2.conf:
+
+    same, but
+    [autoexec]
+    @ECHO OFF
+    mount C "."
+    c:
+    cls
+    STAR
+    exit
