@@ -198,7 +198,7 @@ Todo:
 * Perimeter
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
-* Realms of Arkania 1+2
+* [Realms of Arkania 1+2] (Realms-of-Arkania-1-2)
 * Return to Krondor
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
