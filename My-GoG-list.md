@@ -186,12 +186,15 @@ Won't do:
 Todo:
 * Beyond Divinity
 * Conflict: Desert Storm
+* Crusader: No Regret™
+* Crusader: No Remorse™ 
 * Dark Reign + Expansion
 * Darklands
 * Divinity 2: Developer's Cut
 * Hitman: Codename 47
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
+* Lands of Lore 3
 * Legacy of Kain: Defiance
 * Might and Magic® 8: Day of the Destroyer™
 * Nexus: The Jupiter Incident
@@ -208,5 +211,8 @@ Todo:
 * Tomb Raider: The Last Revelation + Chronicles
 * Total Annihilation: Commander Pack
 * Warlords Battlecry 3
+* Wing Commander™ 1+2
+* Wing Commander™ 3 Heart of the Tiger™
+* Wing Commander ®: Privateer ™
 * Zork: Grand Inquisitor
 
