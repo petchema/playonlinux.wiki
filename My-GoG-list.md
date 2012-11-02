@@ -163,7 +163,7 @@ Work-In-Progress:
 * [Screamer (wip)] (Screamer)
 * [Shadowgrounds (wip)] (Shadowgrounds)
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
-* [THIEF™ GOLD (dwip)] (Thief-Gold)
+* [THIEF™ GOLD (wip)] (Thief-Gold)
 * [XIII (wip)] (XIII)
 
 Broken:
