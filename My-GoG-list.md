@@ -97,6 +97,7 @@ Done:
 * [POSTAL 2 Complete (done)] (Postal-2-Complete)
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * [Psychonauts (done)] (Psychonauts)
+* [Realms of Arkania 1+2 (done)] (Realms-of-Arkania-1-2)
 * [Realms of Arkania 3 (done)] (Realms-Of-Arkania-3)
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
 * [Redneck Rampage Collection (done)] (Redneck-Rampage)
@@ -201,7 +202,6 @@ Todo:
 * Perimeter
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
-* [Realms of Arkania 1+2] (Realms-of-Arkania-1-2)
 * Return to Krondor
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
