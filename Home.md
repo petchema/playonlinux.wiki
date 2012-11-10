@@ -1,8 +1,8 @@
 Welcome to my PlayOnLinux GoG scripts wiki!
 
-[GoG installer] (wiki/GoG-Installer)
-
 [GoG games I own (and that I'll try to write scripts for!)] (wiki/My-GoG-list)
+
+[GoG installer] (wiki/GoG-Installer)
 
 [To Do] (wiki/Todo)
 
