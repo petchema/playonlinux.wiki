@@ -1,6 +1,13 @@
 * PlayOnLinux
     * Installs ok
     * Works perfect, but sometime exists with exitcode 1 (?)
+* COG10
+    * Installs ok, creates shortcuts for
+        - Fallout 2 [fallout2.exe]
+        - Manual [Manual.pdf]
+        - Readme [Readme.txt]
+
+GOG Installer v2
 
 * PlayOnLinux 4.1.9
     - Tested with With 1.4.1
@@ -11,10 +18,4 @@
         * Manual	["MANUAL.PDF" ]
     - Launcher seems to just stop Explorer.exe
     - Slow fade ins/fade outs
-
-* COG10
-    * Installs ok, creates shortcuts for
-        - Fallout 2 [fallout2.exe]
-        - Manual [Manual.pdf]
-        - Readme [Readme.txt]
 
