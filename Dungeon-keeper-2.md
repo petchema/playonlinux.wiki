@@ -9,3 +9,15 @@
       - Manual (manual.pdf)
       - Readme (Readme.txt)
       - Reference Card (reference_card.pdf)
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4.1
+    - Install path GOG Games/Dungeon Keeper 2/
+    - Shortcuts:
+        * Dungeon Keeper 2	["DKII-DX.exe" ]
+        * Readme	["ReadMe.txt" ]
+        * Manual	["manual.pdf" ]
+        * Reference Card	["reference_card.pdf" ]
+        * Dungeon Keeper 2 [Safe Mode]	["DKII_SOFT.EXE" ]
