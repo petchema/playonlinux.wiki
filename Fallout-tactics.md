@@ -10,3 +10,14 @@
         * Manual          [MANUAL.PDF]
         * Readme          [readme.txt]
 
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4.1
+    - Install path GOG Games/Fallout Tactics/
+    - Shortcuts:
+        * Fallout Tactics	["BOS.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["MANUAL.PDF" ]
+        * FT Tools - Readme	["EDITOR_README.txt" ]
+        * FT Tools	["FT Tools.exe" ]
