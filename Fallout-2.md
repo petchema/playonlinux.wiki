@@ -19,6 +19,7 @@ GOG Installer v2
     - Launcher seems to just stop Explorer.exe
     - Slow fade ins/fade outs
         * Disabling vsync
+        * Win95 compatibility
         * Lowering wineserver priority
         * Lowering game priority
         * Background busy loop
