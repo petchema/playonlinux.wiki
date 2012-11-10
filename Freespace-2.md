@@ -10,3 +10,14 @@
         * Readme         [readme.txt]
         * Reference card [refcard.pdf]
 
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4.1
+    - Install path GOG Games/Freespace 2/
+    - Shortcuts:
+        * Freespace 2	["FS2.exe" ]
+        * Readme	["ReadMe.txt" ]
+        * Manual	["MANUAL.PDF" ]
+        * Reference card	["refcard.pdf" ]
+        * Freespace Editor	["FRED2.exe" ]
