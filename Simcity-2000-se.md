@@ -38,3 +38,15 @@ similar, but
     cls
     SCURK.COM
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4-dos_support_0.5
+    - Install path GOG Games/SimCity 2000 Special Edition/
+    - Shortcuts:
+        * SimCity 2000 Special Edition	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\SimCity 2000 Special Edition\dosboxSC2000.conf" -conf "C:\GOG Games\SimCity 2000 Special Edition\dosboxSC2000_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGSIMCITY2000]
+        * Settings	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\SimCity 2000 Special Edition\dosboxSC2000.conf" -conf "C:\GOG Games\SimCity 2000 Special Edition\dosboxSC2000_settings.conf" -noconsole -c exit]
+        * Manual	["manual.pdf" ]
+        * Urban Renewal Kit	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\SimCity 2000 Special Edition\dosboxSC2000.conf" -conf "C:\GOG Games\SimCity 2000 Special Edition\dosboxSC2000_addon.conf" -noconsole -c exit]
