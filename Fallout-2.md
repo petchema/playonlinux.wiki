@@ -24,5 +24,6 @@ GOG Installer v2
         * Lowering game priority
         * Background busy loop
         * Using GOGLauncher
+        * gdi renderer => worse!
         * No go :(
 
