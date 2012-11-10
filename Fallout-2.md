@@ -18,4 +18,9 @@ GOG Installer v2
         * Manual	["MANUAL.PDF" ]
     - Launcher seems to just stop Explorer.exe
     - Slow fade ins/fade outs
+        * Disabling vsync
+        * Lowering wineserver priority
+        * Lowering game priority
+        * Background busy loop
+        * No go :(
 
