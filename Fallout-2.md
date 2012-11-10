@@ -23,5 +23,6 @@ GOG Installer v2
         * Lowering wineserver priority
         * Lowering game priority
         * Background busy loop
+        * Using GOGLauncher
         * No go :(
 
