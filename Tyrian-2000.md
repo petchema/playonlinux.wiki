@@ -61,3 +61,19 @@ dosboxT2K_setup.conf:
     cls
     setup.exe
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Tyrian 2000/
+    - Shortcuts:
+        * Tyrian 2000	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Tyrian 2000\dosboxT2K.conf" -conf "C:\GOG Games\Tyrian 2000\dosboxT2K_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGTYRIAN2000]
+        * Ship Editor	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Tyrian 2000\dosboxT2K.conf" -conf "C:\GOG Games\Tyrian 2000\dosboxT2K_editor.conf" -noconsole -c exit]
+        * Setup	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Tyrian 2000\dosboxT2K.conf" -conf "C:\GOG Games\Tyrian 2000\dosboxT2K_setup.conf" -noconsole -c exit]
+        * Readme	["readme.txt" ]
+        * Help	["HELPME.TXT" ]
+        * Ship Editor	["SHIPEDIT.TXT" ]
+        * Cheats	["TyrCheat.doc" ]
+        * A Guide to Tyrian	["TyrianFunDoc/Contents.html" ]
