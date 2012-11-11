@@ -33,3 +33,13 @@ dosboxSyndicate.conf:
     cls
     @main >nul: /iirq7  /idma1 /iio$220 /c0
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Syndicate/
+    - Shortcuts:
+        * Syndicate	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Syndicate\dosboxSyndicate.conf" -conf "C:\GOG Games\Syndicate\dosboxSyndicate_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGSYNDICATE]
+        * Manual	["manual.pdf" ]
