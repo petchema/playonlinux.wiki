@@ -31,3 +31,13 @@ lure.ini:
     enable_gs=true
     multi_midi=true
     savepath=C:\Program Files\GOG.com\Lure of the Temptress\
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4-scummvm_support
+    - Install path GOG Games/Lure of the Temptress/
+    - Shortcuts:
+        * Lure of the Temptress	["ScummVM/scummvm.exe" -c "C:\GOG Games\Lure of the Temptress\lure.ini" lure]
+        * Manual	["Manual.pdf" ]
+        * Solution	["solution.txt" ]
