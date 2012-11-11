@@ -21,4 +21,5 @@ GOG Installer v2
         * Manual	["MANUAL.PDF" ]
         * Reference card	["refcard.pdf" ]
         * Freespace Editor	["FRED2.exe" ]
-    - Mouse lags, in menus at least
+    - Mouse lags, in menus
+        - Most probably related to the 16bit software cursor
