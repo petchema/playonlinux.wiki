@@ -41,8 +41,8 @@ similar, but
 
 GOG Installer v2
 
-* PlayOnLinux 4.1.9
-    - Tested with With 1.4-dos_support_0.5
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4-dos_support_0.6
     - Install path GOG Games/SimCity 2000 Special Edition/
     - Shortcuts:
         * SimCity 2000 Special Edition	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\SimCity 2000 Special Edition\dosboxSC2000.conf" -conf "C:\GOG Games\SimCity 2000 Special Edition\dosboxSC2000_single.conf" -noconsole -c exit]

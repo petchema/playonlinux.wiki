@@ -12,7 +12,7 @@
 
 GOG Installer v2
 
-* PlayOnLinux 4.1.9
+* PlayOnLinux 4.1.9-dev
     - Tested with With 1.4.1
     - Installer fails to run sdbinst.exe (non fatal)
     - Install path GOG Games/Dungeon Keeper 2/

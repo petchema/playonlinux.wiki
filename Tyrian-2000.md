@@ -64,7 +64,7 @@ dosboxT2K_setup.conf:
 
 GOG Installer v2
 
-* PlayOnLinux 4.1.9
+* PlayOnLinux 4.1.9-dev
     - Tested with With 1.4-dos_support_0.6
     - Install path GOG Games/Tyrian 2000/
     - Shortcuts:

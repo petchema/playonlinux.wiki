@@ -12,7 +12,7 @@
 
 GOG Installer v2
 
-* PlayOnLinux 4.1.9
+* PlayOnLinux 4.1.9-dev
     - Tested with With 1.4.1
     - Install path GOG Games/Freespace 2/
     - Shortcuts:

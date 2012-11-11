@@ -28,7 +28,7 @@ dosboxSAVAGE.conf:
 
 GOG Installer v2
 
-* PlayOnLinux 4.1.9
+* PlayOnLinux 4.1.9-dev
     - Tested with With 1.4-dos_support_0.6
     - Install path GOG Games/Worlds of Ultima - The Savage Empire/
     - Shortcuts:

@@ -35,7 +35,7 @@ dosboxULTIMA4F.conf:
 
 GOG Installer v2
 
-* PlayOnLinux 4.1.9
+* PlayOnLinux 4.1.9-dev
     - Tested with With 1.4-dos_support_0.6
     - Install path GOG Games/Ultima 4 - Quest of the Avatar/
     - Shortcuts:
