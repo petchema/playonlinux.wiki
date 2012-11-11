@@ -22,3 +22,14 @@ dosboxDragonsphere.conf:
     cd DRAGON
     DRAGON.BAT
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Dragonsphere/
+    - Shortcuts:
+        * Dragonsphere	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Dragonsphere\dosboxDragonsphere.conf" -conf "C:\GOG Games\Dragonsphere\dosboxDragonsphere_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGDRAGONSPHERE]
+        * Manual	["manual.pdf" ]
+        * Answers	["answers.txt" ]
