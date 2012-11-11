@@ -32,3 +32,13 @@ dosboxULTIMA4F.conf:
     c:
     ultima.com
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Ultima 4 - Quest of the Avatar/
+    - Shortcuts:
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGULTIMA4FREE]
+        * Readme	["readme.rtf" ]
+        * Manual	["manual.pdf" ]
