@@ -25,3 +25,15 @@ dosboxSAVAGE.conf:
     cls
     SAVAGE.EXE
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Worlds of Ultima - The Savage Empire/
+    - Shortcuts:
+        * Worlds of Ultima - The Savage Empire	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Worlds of Ultima - The Savage Empire\dosboxSAVAGE.conf" -conf "C:\GOG Games\Worlds of Ultima - The Savage Empire\dosboxSAVAGE_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGSAVAGE]
+        * Ultimate Adventures - manual	["Ultimate Adventures - manual.pdf" ]
+        * Secret Answers	["secret answers.txt" ]
+        * Reference Card	["reference card.pdf" ]
