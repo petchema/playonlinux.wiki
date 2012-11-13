@@ -22,3 +22,71 @@ GOG Installer v2
         * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGSTARFLIGHT2]
         * Manual	["Starflight 2/manual.pdf" ]
         * Map	["Starflight 2/map.pdf" ]
+
+dosboxSF1.conf:
+
+    [cpu]
+    core=auto
+    cycles=max
+    [sblaster]
+    sbtype=sbpro1
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+
+dosboxSF1_single.conf:
+
+    [autoexec]
+    @ECHO OFF
+    mount C "..\Starflight 1"
+    @echo off
+    cls
+    c:
+    cd STARFLT
+    cd PLAY
+    STARFLT.COM
+    exit
+
+dosboxSF1_settings.conf:
+
+    [autoexec]
+    @ECHO OFF
+    mount C "..\Starflight 1"
+    @echo off
+    cls
+    c:
+    cd STARFLT
+    cd PLAY
+    call reset.bat
+    STARFLT.COM
+    exit
+
+dosboxSF2.conf:
+
+    [cpu]
+    core=auto
+    cycles=auto
+    [sblaster]
+    sbtype=sbpro1
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+
+dosboxSF2_single.conf:
+
+    [autoexec]
+    @ECHO OFF
+    mount C "..\Starflight 2"
+    @echo off
+    cls
+    c:
+    call sf2.bat
+    exit
