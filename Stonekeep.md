@@ -37,3 +37,52 @@ GOG Installer v2
         * Settings	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Stonekeep\dosboxStonekeep.conf" -conf "C:\GOG Games\Stonekeep\dosboxStonekeep_settings.conf" -noconsole -c exit]
         * Readme	["readme.TXT" ]
         * Manual	["manual.pdf" ]
+
+dosboxStoneKeep.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cycles=auto
+    [mixer]
+    prebuffer=80
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+
+dosboxStoneKeep_single.conf:
+
+    [ipx]
+    ipx=false
+    [autoexec]
+    @echo off
+    cls
+    mount C ..
+    C:
+    imgmount d ".\stonkeep.gog" -t iso -fs iso
+    # set dos4gvm=
+    cls
+    D:\data\SK.EXE %1
+    EXIT
+
+dosboxStoneKeep_settings.conf:
+
+    [ipx]
+    ipx=false
+    [autoexec]
+    echo off
+    cls
+    mount C ..
+    C:
+    imgmount d ".\stonkeep.gog" -t iso -fs iso
+    cd D:\idata\
+    CLS
+    setup.exe
+    EXIT
