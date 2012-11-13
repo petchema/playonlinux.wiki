@@ -25,3 +25,15 @@ dosbox.conf:
     CLS
     D:\data\SK.EXE %1
     EXIT
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Stonekeep/
+    - Shortcuts:
+        * Stonekeep	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Stonekeep\dosboxStonekeep.conf" -conf "C:\GOG Games\Stonekeep\dosboxStonekeep_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGSTONEKEEP]
+        * Settings	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Stonekeep\dosboxStonekeep.conf" -conf "C:\GOG Games\Stonekeep\dosboxStonekeep_settings.conf" -noconsole -c exit]
+        * Readme	["readme.TXT" ]
+        * Manual	["manual.pdf" ]
