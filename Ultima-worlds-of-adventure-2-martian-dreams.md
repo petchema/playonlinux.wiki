@@ -39,3 +39,23 @@ GOG Installer v2
         * Reference Card	["reference card.pdf" ]
         * Use of the Orb of the Moons - manual	["Use of the Orb of the Moons - manual.pdf" ]
         * Secret Answers	["secret answers.txt" ]
+
+dosboxMARTIAN.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=auto
+
+dosboxMARTIAN_single.conf:
+
+    [autoexec]
+    @echo off
+    mount C ..
+    c:
+    CD MARTIAN
+    cls
+    MARTIAN.EXE
+    exit
