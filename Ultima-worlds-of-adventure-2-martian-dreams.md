@@ -26,3 +26,16 @@ dosboxMARTIAN.conf:
     cls
     MARTIAN.EXE
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Worlds of Ultima - Martian Dreams/
+    - Shortcuts:
+        * Martian Dreams	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Worlds of Ultima - Martian Dreams\dosboxMARTIAN.conf" -conf "C:\GOG Games\Worlds of Ultima - Martian Dreams\dosboxMARTIAN_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGMARTIAN]
+        * Mysteries of the Red Planet - manual	["Mysteries of the Red Planet - manual.pdf" ]
+        * Reference Card	["reference card.pdf" ]
+        * Use of the Orb of the Moons - manual	["Use of the Orb of the Moons - manual.pdf" ]
+        * Secret Answers	["secret answers.txt" ]
