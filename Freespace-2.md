@@ -1,3 +1,4 @@
+* [Freespace Open] (http://www.hard-light.net/wiki/index.php/Main_Page)
 * PlayOnLinux 4.0.17-dev
     - Tested with Wine 1.5.0
     - Installs and runs ok
