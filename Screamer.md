@@ -55,3 +55,48 @@ dosboxScreamer_client.conf:
 dosboxScreamer_server.conf:
 
     Identical to dosboxScreamer.conf
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Screamer/
+    - Shortcuts:
+        * Screamer	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Screamer\dosboxScreamer.conf" -conf "C:\GOG Games\Screamer\dosboxScreamer_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGSCREAMER]
+        * Multiplayer	["DOSBOX/GOGDOSConfig.exe" GOGSCREAMER NET]
+        * Readme	["README.TXT" ]
+        * Manual	["manual.pdf" ]
+
+dosboxScreamer.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cycles=max
+    [mixer]
+    prebuffer=80
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    mixer=true
+    oplmode=auto
+    oplrate=22050
+
+dosboxScreamer_single.conf:
+
+    [ipx]
+    ipx=false
+    [autoexec]
+    @ECHO OFF
+    cls
+    mount C ..
+    c:
+    imgmount d ".\scream.dat" -t iso -fs iso
+    cls
+    starth.exe
+    exit
