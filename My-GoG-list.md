@@ -208,7 +208,7 @@ Todo:
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max Beyond Time and Space
 * Sam & Max Save the World
-* SWAT 3: Tactical Game of the Year Edition
+* [SWAT 3: Tactical Game of the Year Edition] (Swat-3-tgoty)
 * Tales of Monkey Island
 * Thief™ 3: Deadly Shadows
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
