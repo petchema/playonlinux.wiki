@@ -14,4 +14,4 @@
         * SWAT 3 MOD	["game/MOD.exe" ]
         * SWAT 3 - Tactical Game of The Year Edition	["game/swat.exe" ]
     - Error playing sierra.avi
-        * packages iv50
+        * Indeo => packages amstream, iv50
