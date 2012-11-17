@@ -198,7 +198,7 @@ Todo:
 * Interstate '76 Arsenal, The
 * Lands of Lore 3
 * MDK
-* Might and Magic® 8: Day of the Destroyer™
+* [Might and Magic® 8: Day of the Destroyer™] (Might-and-Magic-8-Day-of-the-Destroyer)
 * Nexus: The Jupiter Incident
 * Perimeter
 * Pharaoh + Cleopatra
