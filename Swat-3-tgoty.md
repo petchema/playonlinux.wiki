@@ -17,3 +17,4 @@
         * Indeo => packages devenum, quartz, amstream, iv50
     - wine: Unhandled page fault on read access to 0x00000074 at address 0x74 (thread 0009), starting debugger...
         * ?
+        * can be skipped with -nointro, but game will crash just the same on next video played
