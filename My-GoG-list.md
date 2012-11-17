@@ -178,6 +178,7 @@ Broken:
 * [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
 * [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 * [Soulbringer (broken)] (Soulbringer)
+* [SWAT 3: Tactical Game of the Year Edition (broken)] (Swat-3-tgoty)
 * [Treasure Adventure Game (broken)] (Treasure-Adventure-Game)
 * [Wing Commander™ 4: The Price of Freedom (broken)] (Wing-Commander-4)
 * [Witcher 2: Assassins Of Kings, The (broken)] (The-Witcher-2)
@@ -208,7 +209,6 @@ Todo:
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max Beyond Time and Space
 * Sam & Max Save the World
-* [SWAT 3: Tactical Game of the Year Edition] (Swat-3-tgoty)
 * Tales of Monkey Island
 * Thief™ 3: Deadly Shadows
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
