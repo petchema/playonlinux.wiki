@@ -83,6 +83,7 @@ Done:
 * [MDK 2 (done)] (MDK-2)
 * [Might and Magic® 6-pack: Limited Edition (done)] (Might-And-Magic-6-Pack)
 * [Might and Magic® 7: For Blood and Honor™ (done)] (Might-and-Magic-7-For-Blood-and-Honor)
+* [Might and Magic® 8: Day of the Destroyer™ (done)] (Might-and-Magic-8-Day-of-the-Destroyer)
 * [Moto Racer (done)] (Moto-Racer)
 * [Nations Gold Edition, The (done)] (The-Nations-Gold-Edition)
 * [Neverwinter Nights: Diamond Edition (done, native exists)] (Neverwinter-Nights-Diamond-Edition)
@@ -198,7 +199,6 @@ Todo:
 * Interstate '76 Arsenal, The
 * Lands of Lore 3
 * MDK
-* [Might and Magic® 8: Day of the Destroyer™] (Might-and-Magic-8-Day-of-the-Destroyer)
 * Nexus: The Jupiter Incident
 * Perimeter
 * Pharaoh + Cleopatra
