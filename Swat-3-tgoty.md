@@ -15,3 +15,5 @@
         * SWAT 3 - Tactical Game of The Year Edition	["game/swat.exe" ]
     - Error playing sierra.avi
         * Indeo => packages devenum, quartz, amstream, iv50
+    - wine: Unhandled page fault on read access to 0x00000074 at address 0x74 (thread 0009), starting debugger...
+        * ?
