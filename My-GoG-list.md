@@ -191,7 +191,7 @@ Todo:
 * Beyond Divinity
 * Conflict: Desert Storm
 * Crusader: No Regret™
-* Crusader: No Remorse™ 
+* [Crusader: No Remorse™ ] (Crusader-No-Remorse)
 * Dark Reign + Expansion
 * Darklands
 * Divinity 2: Developer's Cut
