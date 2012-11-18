@@ -11,5 +11,5 @@
 
     - Tested with 1.4.1
     - Videos render at correct speed
-    - Same issue with texts. At least some dialog boxen are visible (Exit one?) as text is shown in white (but not wrapped, exit dialog box)
+    - Same issue with texts. Some dialog boxen are visible as text is shown in white (but not wrapped, leave dialog box), others are not since they're black on black (not wrapped either)
     - No characters displayed with Direct3D, switching to Software rendering (the default, there must be a reason after all :p)
