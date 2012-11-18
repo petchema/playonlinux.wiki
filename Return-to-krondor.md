@@ -6,4 +6,4 @@
         * Customer Support	["Customer_support.htm" ]
         * Return To Krondor	["RtK.exe" ]
     - Timing issue with videos (play as fast as they can?)
-    - Texts badly rendered (bold, jagged) and not wrapped (only get first line of paragraphs, rest out of screen)
+    - Texts badly rendered (black, bold, jagged) and not wrapped (only get first line of paragraphs, rest out of screen). Text of dialog boxen not visible, black on black?
