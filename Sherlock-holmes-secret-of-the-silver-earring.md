@@ -8,3 +8,7 @@
     - Intro is ok, but ingame, characters are too tall:
         - Expected http://images.zamango.com/fr/sherlock-holmes-the-secret-of-the-silver-earring/big_1.jpg
         - Observed http://ks369561.kimsufi.com/~petchema/wine/sherlockholmes-secretofsilver-earring-tootall.jpg
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with Wine 1.5.5
+    - Aspect is ok, wtf? Xorg/nVidia driver fix?
