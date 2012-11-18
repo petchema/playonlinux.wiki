@@ -12,3 +12,6 @@
 * PlayOnLinux 4.1.9-dev
     - Tested with Wine 1.5.5
     - Aspect is ok, wtf? Xorg/nVidia driver fix?
+    - Tested with Wine 1.5.17
+    - Could only reproduce a similar problem by forcing the game fullscreen on my 16:9 monitor
+
