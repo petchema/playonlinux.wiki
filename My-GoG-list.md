@@ -207,6 +207,7 @@ Todo:
 * Quest for Glory 1-5
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
+* S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
 * Sam & Max Save the World
 * Tales of Monkey Island
