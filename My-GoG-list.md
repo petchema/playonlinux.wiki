@@ -177,6 +177,7 @@ Broken:
 * [Journeyman Project 2, The (broken)] (The-Journeyman-Project-2)
 * [Journeyman Project 3: Legacy of Time, The (broken)] (The-Journeyman-Project-3-Legacy-Of-Time)
 * [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
+* [Return to Krondor (broken)] (Return-to-Krondor)
 * [Sherlock Holmes: Secret of the Silver Earring] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 * [Soulbringer (broken)] (Soulbringer)
 * [SWAT 3: Tactical Game of the Year Edition (broken)] (Swat-3-tgoty)
@@ -204,7 +205,6 @@ Todo:
 * Perimeter
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
-* [Return to Krondor] (Return-to-Krondor)
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max Beyond Time and Space
