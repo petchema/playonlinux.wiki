@@ -7,3 +7,4 @@
         * Return To Krondor	["RtK.exe" ]
     - Timing issue with videos (play as fast as they can?)
     - Texts badly rendered (black, bold, jagged) and not wrapped (only get first line of paragraphs, rest out of screen). Text of dialog boxen not visible, black on black?
+    - Game seems to react strangely, as if very laggy, but it's hard to understand what's going on
