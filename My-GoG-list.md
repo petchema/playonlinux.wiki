@@ -204,7 +204,7 @@ Todo:
 * Perimeter
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
-* Return to Krondor
+* [Return to Krondor] (Return-to-Krondor)
 * Resonance
 * RollerCoaster Tycoon 2: Triple Thrill Pack
 * Sam & Max Beyond Time and Space
