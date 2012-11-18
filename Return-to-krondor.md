@@ -9,6 +9,7 @@
     - Texts badly rendered (black, bold, jagged) and not wrapped (only get first line of paragraphs, rest out of screen). Text of dialog boxen not visible, black on black?
     - Game seems to react strangely, as if very laggy, but it's hard to understand what's going on
 
+
     - Tested with 1.4.1
     - Videos render at correct speed
     - Same issue with texts. Some dialog boxen are visible as text is shown in white (but not wrapped, leave dialog box), others are not since they're black on black (not wrapped either)
