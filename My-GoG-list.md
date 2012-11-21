@@ -206,7 +206,7 @@ Todo:
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
 * Resonance
-* RollerCoaster Tycoon 2: Triple Thrill Pack
+* [RollerCoaster Tycoon 2: Triple Thrill Pack] (Rollercoaster-Tycoon-2-Triple-Thrill-Pack)
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
 * Sam & Max Save the World
