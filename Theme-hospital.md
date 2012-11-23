@@ -65,3 +65,61 @@ dosboxTH_server.conf:
     cls
     HOSPITAL.EXE
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Theme Hospital/
+    - Shortcuts:
+        * Theme Hospital	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Theme Hospital\dosboxTH.conf" -conf "C:\GOG Games\Theme Hospital\dosboxTH_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGTHEMEHOSPITAL]
+        * Multiplayer	["DOSBOX/GOGDOSConfig.exe" GOGTHEMEHOSPITAL NET]
+        * Settings	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Theme Hospital\dosboxTH.conf" -conf "C:\GOG Games\Theme Hospital\dosboxTH_settings.conf" -noconsole -c exit]
+        * Manual	["manual.pdf" ]
+
+dosboxTH.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=auto
+    [mixer]
+    rate=44100
+    blocksize=2048
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=44100
+
+dosboxTH_single.conf:
+
+    [autoexec]
+    @echo off
+    mount C ..
+    
+    c:
+    cls
+    HOSPITAL.EXE
+    exit
+
+dosboxTH_settings.conf:
+
+    [autoexec]
+    @echo off
+    cls
+    mount C ..
+    c:
+    cd sound
+    cls
+    setsound.exe
+    exit
