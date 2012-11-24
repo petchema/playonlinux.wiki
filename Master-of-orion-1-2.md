@@ -178,3 +178,111 @@ GOG Installer v2
         * Settings	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Master of Orion 1 and 2\Master of Orion 2\dosboxMOO2.conf" -conf "C:\GOG Games\Master of Orion 1 and 2\Master of Orion 2\dosboxMOO2_settings.conf" -noconsole -c exit]
         * Readme	["Master of Orion 2/README.TXT" ]
         * Manual	["Master of Orion 2/Manual.PDF" ]
+
+dosboxMOO1.conf:
+
+    [dosbox]
+    memsize=16
+    [render]
+    scaler=hq2x
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=auto
+    [mixer]
+    rate=44100
+    blocksize=2048
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=22050
+
+dosboxMOO1_single.conf:
+
+    [autoexec]
+    @ECHO OFF
+    mount C "..\Master of Orion"
+    c:
+    cls
+    orion.exe
+    exit
+
+dosboxMOO2.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=auto
+    [mixer]
+    rate=44100
+    blocksize=2048
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=22050
+
+dosboxMOO2_single.conf:
+
+    [autoexec]
+    @ECHO OFF
+    mount C "..\Master of Orion 2"
+    c:
+    cls
+    orion2.exe
+    exit
+
+dosboxMOO2_settings.conf:
+
+    [autoexec]
+    @echo off
+    mount C "..\Master of Orion 2"
+    c:
+    cls
+    SETSOUND.EXE
+    exit
+
+dosboxMOO2_client.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @echo off
+    mount C "..\Master of Orion 2"
+    c:
+    cls
+    IPXNET CONNECT 127.0.0.1
+    orion2.exe
+    exit
+
+dosboxMOO2_server.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @echo off
+    mount C "..\Master of Orion 2"
+    c:
+    cls
+    IPXNET STARTSERVER
+    orion2.exe
+    exit
