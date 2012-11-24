@@ -160,3 +160,21 @@ dosboxMOO2_server.conf:
     IPXNET STARTSERVER
     orion2.exe
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Master of Orion 1 and 2/
+    - Shortcuts:
+        * Master of Orion	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Master of Orion 1 and 2\Master of Orion\dosboxMOO1.conf" -conf "C:\GOG Games\Master of Orion 1 and 2\Master of Orion\dosboxMOO1_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGMASTEROFORION1]
+        * Readme	["Master of Orion/README.TXT" ]
+        * Manual	["Master of Orion/manual.pdf" ]
+        * Reference Card	["Master of Orion/ReferenceCard.pdf" ]
+        * Master of Orion 2	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Master of Orion 1 and 2\Master of Orion 2\dosboxMOO2.conf" -conf "C:\GOG Games\Master of Orion 1 and 2\Master of Orion 2\dosboxMOO2_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGMASTEROFORION2]
+        * Multiplayer	["DOSBOX/GOGDOSConfig.exe" GOGMASTEROFORION2 NET]
+        * Settings	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Master of Orion 1 and 2\Master of Orion 2\dosboxMOO2.conf" -conf "C:\GOG Games\Master of Orion 1 and 2\Master of Orion 2\dosboxMOO2_settings.conf" -noconsole -c exit]
+        * Readme	["Master of Orion 2/README.TXT" ]
+        * Manual	["Master of Orion 2/Manual.PDF" ]
