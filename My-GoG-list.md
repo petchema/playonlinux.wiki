@@ -105,6 +105,7 @@ Done:
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
 * [Redneck Rampage Collection (done)] (Redneck-Rampage)
 * [Riven: The Sequel to Myst (done)] (Riven)
+* [RollerCoaster Tycoon 2: Triple Thrill Pack (done)] (Rollercoaster-Tycoon-2-Triple-Thrill-Pack)
 * [Runaway: A Road Adventure (done)] (Runaway-A-Road-Adventure)
 * [Sacred Gold (done)] (Sacred-Gold)
 * [Sacrifice (done)] (Sacrifice)
@@ -206,7 +207,6 @@ Todo:
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
 * Resonance
-* [RollerCoaster Tycoon 2: Triple Thrill Pack] (Rollercoaster-Tycoon-2-Triple-Thrill-Pack)
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
 * Sam & Max Save the World
