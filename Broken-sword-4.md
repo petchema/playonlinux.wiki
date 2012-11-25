@@ -17,3 +17,12 @@
     * Installs ok, creates shortcuts:
         - Broken Sword - The Angel of Death [bs4pc.exe]
         - Manual                            [Manual.pdf]
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.5.7
+    - Install path GOG Games/Broken Sword - The Angel of Death/
+    - Shortcuts:
+        * Broken Sword - The Angel of Death	["bs4pc.exe" -language=english]
+        * Manual	["manual.pdf" ]
