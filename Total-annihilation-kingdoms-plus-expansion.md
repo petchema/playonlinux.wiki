@@ -17,7 +17,7 @@ GOG Installer v2
 
 * PlayOnLinux 4.1.9-dev
     - Tested with With 1.4.1
-    - FoxitReader error message during installation
+    - FoxitReader error message during installation (only happened on first installation... ?)
     - Install path GOG Games/Total Annihilation Kingdoms/
     - Shortcuts:
         * Total Annihilation Kingdoms	["Kingdoms.exe" ]
