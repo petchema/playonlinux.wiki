@@ -207,6 +207,8 @@ Todo:
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
 * Resonance
+* Return to Mysterious Island
+* Robin Hood: The Legend of Sherwood
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
 * Sam & Max Save the World
