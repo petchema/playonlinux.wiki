@@ -120,7 +120,7 @@ dosboxPOPULOUS2_client.conf:
 
 dosboxPOPULOUS2_server.conf:
 
-[ipx]
+    [ipx]
     Enable=1
     Connection=1
     ipx=true
