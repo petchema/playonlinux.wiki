@@ -60,3 +60,74 @@ dosboxPOPULOUS2_server.conf:
     cls
     Pop2 /ss /h
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4-dos_support_0.6
+    - Install path GOG Games/Populous 2/
+    - Shortcuts:
+        * Populous 2	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Populous 2\dosboxPOPULOUS2.conf" -conf "C:\GOG Games\Populous 2\dosboxPOPULOUS2_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGPOPULOUS2]
+        * Multiplayer	["DOSBOX/GOGDOSConfig.exe" GOGPOPULOUS2 NET]
+        * Manual	["manual.pdf" ]
+
+dosboxPOPULOUS2.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=20000
+    [mixer]
+    rate=44100
+    blocksize=1024
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=44100
+
+dosboxPOPULOUS2_single.conf:
+
+    [autoexec]
+    mount C ..
+    c:
+    cls
+    call GO.BAT
+    exit
+
+dosboxPOPULOUS2_client.conf:
+
+    [ipx]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    mount C ..
+    c:
+    IPXNET CONNECT 127.0.0.1
+    cls
+    call GO.BAT
+    exit
+
+dosboxPOPULOUS2_server.conf:
+
+[ipx]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    mount C ..
+    c:
+    IPXNET STARTSERVER
+    cls
+    Pop2 /ss /h
+    exit
