@@ -104,6 +104,7 @@ Done:
 * [Realms of Arkania 3 (done)] (Realms-Of-Arkania-3)
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
 * [Redneck Rampage Collection (done)] (Redneck-Rampage)
+* [Resonance (done)] (Resonance)
 * [Riven: The Sequel to Myst (done)] (Riven)
 * [RollerCoaster Tycoon 2: Triple Thrill Pack (done)] (Rollercoaster-Tycoon-2-Triple-Thrill-Pack)
 * [Runaway: A Road Adventure (done)] (Runaway-A-Road-Adventure)
@@ -206,7 +207,6 @@ Todo:
 * Perimeter
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
-* [Resonance] (Resonance)
 * Return to Mysterious Island
 * Robin Hood: The Legend of Sherwood
 * S2: Silent Storm Gold Edition
