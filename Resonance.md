@@ -6,3 +6,4 @@
     - Shortcuts:
         * Readme	["README.txt" ]
         * Resonance	["winsetup.exe" ]
+    - Exitcode != 0
