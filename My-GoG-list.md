@@ -206,7 +206,7 @@ Todo:
 * Perimeter
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
-* Resonance
+* [Resonance] (Resonance)
 * Return to Mysterious Island
 * Robin Hood: The Legend of Sherwood
 * S2: Silent Storm Gold Edition
