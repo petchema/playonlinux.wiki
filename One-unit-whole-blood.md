@@ -166,3 +166,35 @@ dosboxBlood_addon.conf:
     cls 
     CRYPTIC.EXE
     exit
+
+dosboxBlood_client.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @ECHO OFF
+    mount C ".."
+    c: 
+    imgmount D game.ins -t iso 
+    cls 
+    IPXNET CONNECT 127.0.0.1
+    setup.exe
+    exit
+
+dosboxBlood_server.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @ECHO OFF
+    mount C ".."
+    c: 
+    imgmount D game.ins -t iso 
+    cls 
+    IPXNET STARTSERVER
+    setup.EXE
+    exit
