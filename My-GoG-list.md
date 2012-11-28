@@ -193,6 +193,7 @@ Won't do:
 
 Todo:
 * Beyond Divinity
+* Carmageddon Max Pack
 * Conflict: Desert Storm
 * Crusader: No Regret™
 * Dark Reign + Expansion
