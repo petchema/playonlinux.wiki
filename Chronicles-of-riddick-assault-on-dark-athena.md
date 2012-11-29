@@ -25,10 +25,11 @@ GOG Installer v2
         * Default interface leaks some resource, need to use /nogui parameter to work around it
     - Install path GOG Games/The Chronicles of Riddick - Assault on Dark Athena/
     - Shortcuts:
-        * The Chronicles of Riddick - Assault on Dark Athena	["GOG Games/The Chronicles of Riddick - Assault on Dark Athena/System/Win32_x86/DarkAthena.exe" ]
-        * Manual	["GOG Games/The Chronicles of Riddick - Assault on Dark Athena/RIDDICK_PC_MANUAL_GB.pdf" ]
-        * Manual [French]	["GOG Games/The Chronicles of Riddick - Assault on Dark Athena/RIDDICK_PC_MANUAL_FR.pdf" ]
-        * Manual [Spanish]	["GOG Games/The Chronicles of Riddick - Assault on Dark Athena/RIDDICK_PC_MANUAL_ES.pdf" ]
-        * Manual [German]	["GOG Games/The Chronicles of Riddick - Assault on Dark Athena/RIDDICK_PC_MANUAL_DE.pdf" ]
-        * Manual [Italian]	["GOG Games/The Chronicles of Riddick - Assault on Dark Athena/RIDDICK_PC_MANUAL_IT.pdf" ]
+        * The Chronicles of Riddick - Assault on Dark Athena	["System/Win32_x86/DarkAthena.exe" ]
+        * Manual	["RIDDICK_PC_MANUAL_GB.pdf" ]
+        * Manual [French]	["RIDDICK_PC_MANUAL_FR.pdf" ]
+        * Manual [Spanish]	["RIDDICK_PC_MANUAL_ES.pdf" ]
+        * Manual [German]	["RIDDICK_PC_MANUAL_DE.pdf" ]
+        * Manual [Italian]	["RIDDICK_PC_MANUAL_IT.pdf" ]
+
 
