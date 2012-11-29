@@ -13,13 +13,25 @@
 
     - optim registry (all defaults those days):
 
-      REGEDIT4
+    REGEDIT4
       
-      [HKEY_CURRENT_USER\Software\Wine\Direct3D]
-      "DirectDrawRender"="opengl"
-      "OffscreenRenderingMode"="fbo"
-      "PixelShaderMode"="enabled"
-      "RenderTargetLockMode"="textex"
-      "UseGLSL"="enabled"
-      "VideoMemorySize"="512"
+    [HKEY_CURRENT_USER\Software\Wine\Direct3D]
+    "DirectDrawRender"="opengl"
+    "OffscreenRenderingMode"="fbo"
+    "PixelShaderMode"="enabled"
+    "RenderTargetLockMode"="textex"
+    "UseGLSL"="enabled"
+    "VideoMemorySize"="512"
 
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4.1
+    - Install path GOG Games/The Witcher Enhanced Edition Director's Cut/
+    - Shortcuts:
+        * The Witcher Enhanced Edition Director's Cut	["launcher.exe" ]
+        * Readme	["readme.rtf" ]
+        * Manual	["manual.pdf" ]
+    - Fails with wine: Unimplemented function msvcp80.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z called at address 0x7b83ba92 (thread 0025), starting debugger...
+        * Fixed with Wine 1.5.8
+        * Wine 1.5.18 has more Witcher fixes, switching to 1.5.18
