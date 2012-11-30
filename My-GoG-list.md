@@ -219,7 +219,7 @@ Todo:
 * Tomb Raider: The Last Revelation + Chronicles
 * Total Annihilation: Commander Pack
 * Warlords Battlecry 3
-* Wing Commander™ 1+2
+* [Wing Commander™ 1+2] (Wing-Commander-1-2)
 * Wing Commander™ 3 Heart of the Tiger™
 * Wing Commander ®: Privateer ™
 * Zork: Grand Inquisitor
