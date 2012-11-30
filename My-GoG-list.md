@@ -203,7 +203,7 @@ Todo:
 * Hitman: Codename 47
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
-* Lands of Lore 3
+* [Lands of Lore 3] (Lands-of-Lore-3)
 * MDK
 * Nexus: The Jupiter Incident
 * Perimeter
