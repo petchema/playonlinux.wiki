@@ -139,6 +139,7 @@ Done:
 * [Tom Clancy's Splinter Cell® (done)] (Tom-Clancys-Splinter-Cell)
 * [Torchlight (done)] (Torchlight)
 * [Torin's Passage (done)] (Torins-Passage)
+* [Total Annihilation: Commander Pack (done)] (Total-Annihilation-Commander-Pack)
 * [Total Annihilation: Kingdoms + Expansion (done)] (Total-Annihilation-Kingdoms-Plus-Expansion)
 * [Two Worlds (done)] (Two-Worlds)
 * [Tyrian 2000 (done)] (Tyrian-2000)
@@ -218,7 +219,6 @@ Todo:
 * Thief™ 3: Deadly Shadows
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
-* [Total Annihilation: Commander Pack] (Total-Annihilation-Commander-Pack)
 * Warlords Battlecry 3
 * Wing Commander™ 3 Heart of the Tiger™
 * Wing Commander ®: Privateer ™
