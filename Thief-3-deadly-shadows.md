@@ -4,3 +4,4 @@
     - Shortcuts:
         * Manual	["manual.pdf" ]
         * Thief - Deadly Shadows	["System/t3.exe" ]
+    - black squares in videos
