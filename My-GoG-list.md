@@ -218,7 +218,7 @@ Todo:
 * Thief™ 3: Deadly Shadows
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
-* Total Annihilation: Commander Pack
+* [Total Annihilation: Commander Pack] (Total-Annihilation-Commander-Pack)
 * Warlords Battlecry 3
 * Wing Commander™ 3 Heart of the Tiger™
 * Wing Commander ®: Privateer ™
