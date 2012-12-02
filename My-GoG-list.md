@@ -216,7 +216,7 @@ Todo:
 * Sam & Max Beyond Time and Space
 * Sam & Max Save the World
 * Tales of Monkey Island
-* Thief™ 3: Deadly Shadows
+* [Thief™ 3: Deadly Shadows] (Thief-3-Deadly-Shadows)
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
 * Warlords Battlecry 3
