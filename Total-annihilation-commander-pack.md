@@ -10,3 +10,4 @@
         * Readme - The Core Contingency	["Taccread.txt" ]
         * Readme - Editor	["TAEread.txt" ]
         * Editor	["TAE.EXE" ]
+    - Complains about version of DirectX, seems to work but is annoying
