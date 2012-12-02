@@ -11,3 +11,4 @@
         * Readme - Editor	["TAEread.txt" ]
         * Editor	["TAE.EXE" ]
     - Complains about version of DirectX, seems to work but is annoying
+        * Fixed by switching to win98 compatibility
