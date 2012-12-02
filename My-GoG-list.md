@@ -71,6 +71,7 @@ Done:
 * [Jagged Alliance 2 (done)] (Jagged-Alliance-2)
 * [Kingpin: Life of Crime (done)] (Kingpin-Life-Of-Crime)
 * [Lands of Lore™ 1+2 (done)] (Lands-Of-Lore-1-2)
+* [Lands of Lore 3 (done)] (Lands-of-Lore-3)
 * [Last Express, The (done)] (The-Last-Express)
 * [Legacy of Kain: Defiance (done)] (Legacy-of-Kain-Defiance)
 * [Legacy of Kain: Soul Reaver (done)] (Legacy-Of-Kain-Soul-Reaver)
@@ -203,7 +204,6 @@ Todo:
 * Hitman: Codename 47
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
-* [Lands of Lore 3] (Lands-of-Lore-3)
 * MDK
 * Nexus: The Jupiter Incident
 * Perimeter
