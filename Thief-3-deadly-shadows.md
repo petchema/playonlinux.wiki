@@ -5,3 +5,6 @@
         * Manual	["manual.pdf" ]
         * Thief - Deadly Shadows	["System/t3.exe" ]
     - black squares in videos
+        * Play fine in mplayer
+        * So, either a problem with binkw32.dll version (1.5.21.0) (doubtful)
+        * Or some problem with Wine integration (color overflow, simple/double buffering... ?)
