@@ -8,3 +8,5 @@
         * Play fine in mplayer
         * So, either a problem with binkw32.dll version (1.5.21.0) (doubtful)
         * Or some problem with Wine integration (color overflow, simple/double buffering... ?)
+    - Need mouse capture
+    - Stuck once when leaving the game. Oh well
