@@ -135,6 +135,7 @@ Done:
 * [Tex Murphy: Under a Killing Moon (done)] (Tex-Murphy-Under-A-Killing-Moon)
 * [Theme Hospital (done)] (Theme-Hospital)
 * [Thief™ 2: The Metal Age (done)] (Thief-2-The-Metal-Age)
+* [Thief™ 3: Deadly Shadows (done)] (Thief-3-Deadly-Shadows)
 * [Tom Clancy's Ghost Recon® (done)] (Tom-Clancys-Ghost-Recon)
 * [Tom Clancy's Splinter Cell® (done)] (Tom-Clancys-Splinter-Cell)
 * [Torchlight (done)] (Torchlight)
@@ -216,7 +217,6 @@ Todo:
 * Sam & Max Beyond Time and Space
 * Sam & Max Save the World
 * Tales of Monkey Island
-* [Thief™ 3: Deadly Shadows] (Thief-3-Deadly-Shadows)
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
 * Warlords Battlecry 3
