@@ -196,7 +196,7 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* Beyond Divinity
+* [Beyond Divinity] (Beyond-Divinity)
 * Carmageddon Max Pack
 * Conflict: Desert Storm
 * Crusader: No Regret™
