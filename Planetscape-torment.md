@@ -17,3 +17,4 @@ GOG Installer v2
         * Planescape Torment	["Torment.exe" ]
         * Readme	["Readme.txt" ]
         * Manual	["manual.pdf" ]
+    - "An assertion failed in F:\Torment\Source\chitin\Chitin.cpp at line number 1393 - Programmer says: Error initializing key table, bad key file"
