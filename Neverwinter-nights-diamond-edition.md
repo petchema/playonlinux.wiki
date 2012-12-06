@@ -22,3 +22,20 @@
         * Readme (Hordes of the Underdark)   [HotUreadme.txt]
         * Readme (Shadows of Undrentide)     [SoUreadme.txt]
     - Seems to work just fine, videos, game,...
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.3.27
+    - Installer crashes
+        * Default interface leaks some resource, need to use /nogui parameter to work around it
+    - Install path GOG Games/Neverwinter Nights Diamond Edition/
+    - Shortcuts:
+        * Neverwinter Nights Diamond Edition	["nwmain.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["NWN_OnlineManual.pdf" ]
+        * Manual (Hordes of the Underdark)	["NWNHordes_Manual.pdf" ]
+        * Manual (Shadows of Undrentide)	["NWN_SoU_OnlineManual.pdf" ]
+        * Neverwinter Nights (Safe Mode)	["nwmain.exe" +TestNewModule "xyz"]
+        * Settings	["nwconfig.exe" ]
+        * NWN Toolset	["nwtoolset.exe" ]
