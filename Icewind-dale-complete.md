@@ -23,3 +23,7 @@ GOG Installer v2
         * Readme (Heart of Winter)	["readme_addon.TXT" ]
         * Readme (Trials of the Luremaster)	["readme_addon2.txt" ]
         * Config	["Config.exe" ]
+    - 1.3.27, 1.3.37, 1.4, 1.4.1, 1.5.0, 1.5.3, 1.5.4
+        * intro videos sound stuttering
+    - 1.5.5, 1.5.7, 1.5.18
+        * no intro videos stuttering
