@@ -18,3 +18,5 @@ GOG Installer v2
         * Readme	["Readme.txt" ]
         * Manual	["manual.pdf" ]
     - "An assertion failed in F:\Torment\Source\chitin\Chitin.cpp at line number 1393 - Programmer says: Error initializing key table, bad key file"
+        * Seems GOG found it funny to have 2 Torment.exe, and POL_Shortcut picks the wrong one
+
