@@ -18,5 +18,8 @@ GOG Installer v2
         * Readme	["Readme.txt" ]
         * Manual	["manual.pdf" ]
     - "An assertion failed in F:\Torment\Source\chitin\Chitin.cpp at line number 1393 - Programmer says: Error initializing key table, bad key file"
-        * Seems GOG found it funny to have 2 Torment.exe, and POL_Shortcut picks the wrong one
+        * They're 2 Torment.exe because GOG used WeiDU, and POL_Shortcut picks the wrong one
     - Mouse cursor trails
+        * Again because of WeiDU patch already installed
+    - Fix is to uninstall then remove WeiDU
+        * Fixes compatibility issue with widescreen install script too
