@@ -7,3 +7,13 @@
         * Planescape Torment	["Torment.exe" ]
    - Compatible with Widescreen mod script
    - Could also be worth considering: http://www.gog.com/en/news/mod_spotlight_planescape_torment_mods_guide/
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4.1
+    - Install path GOG Games/Planescape Torment/
+    - Shortcuts:
+        * Planescape Torment	["Torment.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["manual.pdf" ]
