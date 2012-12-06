@@ -4,3 +4,13 @@
     - Shortcuts:
         * Readme	["README.htm" ]
         * Icewind Dale II	["IWD2.exe" ]
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4.1
+    - Install path GOG Games/Icewind Dale II/
+    - Shortcuts:
+        * Icewind Dale II	["IWD2.exe" ]
+        * Readme	["README.htm" ]
+        * Config	["Config.exe" ]
