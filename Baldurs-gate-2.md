@@ -13,3 +13,16 @@
         * Readme Addon     [Readme_totsc.txt ? not found, probably Readme_addon.txt]
 * 
 http://www.gog.com/news/enhance_the_gameplay_in_your_edition_of_baldurs_gate_from_gogcom
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4.1
+    - Install path GOG Games/Baldur's Gate 2/
+    - Shortcuts:
+        * Baldur's Gate 2 Complete	["BGMain.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["manual.pdf" ]
+        * Readme - ToB	["readme_addon.txt" ]
+        * Config	["BGConfig.exe" ]
+        * Character Viewer	["CharView.exe" ]
