@@ -12,3 +12,17 @@
         * Readme Addon	["Readme_totsc.txt" ]
         * Baldur's Gate	["Baldur.exe" ]
         * Config	["Config.exe" ]
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4.1
+    - Install path GOG Games/Baldur's Gate/
+    - Shortcuts:
+        * Baldur's Gate - The Original Saga	["BGMain.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["MANUAL.PDF" ]
+        * Map	["MAP.pdf" ]
+        * Manual - TotSC	["MANUAL_addon.PDF" ]
+        * Readme - TotSC	["Readme_totsc.txt" ]
+        * Config	["Config.exe" ]
