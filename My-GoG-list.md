@@ -203,7 +203,7 @@ Todo:
 * Dark Reign + Expansion
 * Darklands
 * Divinity 2: Developer's Cut
-* Hitman: Codename 47
+* [Hitman: Codename 47] (Hitman-Codename-47)
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
 * MDK
