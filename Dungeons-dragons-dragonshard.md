@@ -11,3 +11,13 @@
         * Manual                             [manual.pdf]
         * Readme                             [Readme.txt]
 
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4.1
+    - Install path GOG Games/Dungeons and Dragons - Dragonshard/
+    - Shortcuts:
+        * Dungeons and Dragons - Dragonshard	["Dragonshard.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["manual.pdf" ]
+        * Editor	["DNDEditor.exe" ]
