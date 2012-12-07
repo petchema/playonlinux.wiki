@@ -8,3 +8,13 @@
         - Demon Stone  [demonlaunch.exe]
         - Manual       [Manual.pdf]
         - Readme       [Readme.txt]
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4.1
+    - Install path GOG Games/Demon Stone/
+    - Shortcuts:
+        * Demon Stone	["demonlaunch.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["manual.pdf" ]
