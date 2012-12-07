@@ -16,6 +16,7 @@ Done:
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
 * [Baldur's Gate 2 Complete (done)] (Baldurs-Gate-2)
 * [Betrayal at Krondor Pack (done)] (Betrayal-At-Krondor-Pack)
+* [Beyond Divinity (done)] (Beyond-Divinity)
 * [Blackwell Bundle (done)] (Blackwell-Bundle)
 * [Blood (One Unit Whole Blood) (done)] (One-Unit-Whole-Blood)
 * [BloodRayne (done)] (BloodRayne)
@@ -196,7 +197,6 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
-* [Beyond Divinity] (Beyond-Divinity)
 * Carmageddon Max Pack
 * Conflict: Desert Storm
 * Crusader: No Regret™
