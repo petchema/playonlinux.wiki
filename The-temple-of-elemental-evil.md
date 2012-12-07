@@ -14,3 +14,14 @@
 * Circle Of 8 Modpack 7.0.0 (NC)
     - Annoucement http://www.co8.org/forum/announcement.php?f=54
     - Download http://www.moddb.com/mods/circle-of-eight-modpack/news/circle-of-eight-modpacks-700-and-700-nc-released
+
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.3.36
+    - Install path GOG Games/Temple of Elemental Evil/
+    - Shortcuts:
+        * Temple of Elemental Evil	["ToEE.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["Manual.pdf" ]
+
