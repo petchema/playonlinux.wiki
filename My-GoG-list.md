@@ -62,6 +62,7 @@ Done:
 * [Gothic (done)] (Gothic)
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
+* [Hitman: Codename 47 (done)] (Hitman-Codename-47)
 * [Icewind Dale Complete (done)] (Icewind-Dale-Complete)
 * [Icewind Dale 2 Complete (done)] (Icewind-Dale-2-Complete)
 * [In Cold Blood (done)] (In-Cold-Blood)
@@ -203,7 +204,6 @@ Todo:
 * Dark Reign + Expansion
 * Darklands
 * Divinity 2: Developer's Cut
-* [Hitman: Codename 47] (Hitman-Codename-47)
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
 * MDK
