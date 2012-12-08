@@ -7,3 +7,4 @@
         * WASD Keyboard Layout	["keybindings_WASD.pdf" ]
         * Setup	["Setup.exe" ]
         * Hitman Codename 47	["hitman.exe" ]
+    - Exitcode != 0
