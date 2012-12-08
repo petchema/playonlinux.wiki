@@ -8,3 +8,4 @@
         * Setup	["Setup.exe" ]
         * Hitman Codename 47	["hitman.exe" ]
     - Exitcode != 0
+    - Has OpenGL support, should I select that by default?
