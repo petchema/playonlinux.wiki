@@ -209,7 +209,7 @@ Todo:
 * Interstate '76 Arsenal, The
 * MDK
 * Nexus: The Jupiter Incident
-* Perimeter
+* [Perimeter] (Perimeter)
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
 * Return to Mysterious Island
