@@ -113,6 +113,7 @@ Done:
 * [Runaway: A Road Adventure (done)] (Runaway-A-Road-Adventure)
 * [Sacred Gold (done)] (Sacred-Gold)
 * [Sacrifice (done)] (Sacrifice)
+* [Sam & Max Save the World (done)] (Sam-and-Max-Save-the-World)
 * [Sam & Max: The Devil’s Playhouse (done)] (Sam-and-Max-The-Devils-Playhouse)
 * [Sanitarium (done)] (Sanitarium)
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
@@ -215,7 +216,6 @@ Todo:
 * Robin Hood: The Legend of Sherwood
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
-* [Sam & Max Save the World] (Sam-and-Max-Save-the-World)
 * Tales of Monkey Island
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
