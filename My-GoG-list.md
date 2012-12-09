@@ -215,7 +215,7 @@ Todo:
 * Robin Hood: The Legend of Sherwood
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
-* Sam & Max Save the World
+* [Sam & Max Save the World] (Sam-and-Max-Save-the-World)
 * Tales of Monkey Island
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
