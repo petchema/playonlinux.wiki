@@ -97,6 +97,7 @@ Done:
 * [Oddworld: Abe's Oddysee (done)] (Oddworld-Abes-Oddysee)
 * [Outcast (done)] (Outcast)
 * [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
+* [Perimeter (done)] (Perimeter)
 * [Pirates! Gold Plus (done)] (Pirates-Gold-Plus)
 * [Planescape: Torment (done)] (Planetscape-Torment)
 * [Populous™ 2: Trials of the Olympian Gods (done)] (Populous-2)
@@ -209,7 +210,6 @@ Todo:
 * Interstate '76 Arsenal, The
 * MDK
 * Nexus: The Jupiter Incident
-* [Perimeter] (Perimeter)
 * Pharaoh + Cleopatra
 * Quest for Glory 1-5
 * Return to Mysterious Island
