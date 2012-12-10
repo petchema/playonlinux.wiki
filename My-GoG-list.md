@@ -204,7 +204,7 @@ Todo:
 * Conflict: Desert Storm
 * Crusader: No Regret™
 * Dark Reign + Expansion
-* Darklands
+* [Darklands] (Darklands)
 * Divinity 2: Developer's Cut
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
