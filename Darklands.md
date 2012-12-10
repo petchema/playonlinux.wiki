@@ -8,34 +8,34 @@
 
 dosboxDarklands.conf:
 
-[dosbox]
-memsize=16
-[cpu]
-core=auto
-cputype=auto
-cycles=10000
-[mixer]
-rate=44100
-blocksize=1024
-prebuffer=240
-[sblaster]
-sbtype=sb16
-sbbase=220
-irq=5
-dma=1
-hdma=5
-sbmixer=true
-oplmode=auto
-oplemu=default
-oplrate=44100
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=10000
+    [mixer]
+    rate=44100
+    blocksize=1024
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=44100
 
 dosboxDarklands_single.conf:
 
-[autoexec]
-mount C ..
-#imgmount D "..\GAME.GOG" -t iso
-C:
-CD DARKLAND
-cls
-DARKLAND.EXE 
-exit
+    [autoexec]
+    mount C ..
+    #imgmount D "..\GAME.GOG" -t iso
+    C:
+    CD DARKLAND
+    cls
+    DARKLAND.EXE 
+    exit
