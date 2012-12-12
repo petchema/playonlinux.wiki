@@ -4,6 +4,8 @@ Welcome to my PlayOnLinux GoG scripts wiki!
 
 [GoG installer] (wiki/GoG-Installer)
 
+[Tests setup] (wiki/Tests-Setup)
+
 [To Do] (wiki/Todo)
 
 Scripts repository:
