@@ -200,25 +200,33 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
+* Bioforge
+* Cannon Fodder
 * Carmageddon Max Pack
 * Conflict: Desert Storm
 * Crusader: No Regret™
 * Dark Reign + Expansion
 * [Darklands] (Darklands)
 * Divinity 2: Developer's Cut
+* Duke Nukem 1+2
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
 * MDK
+* Medal of Honor: Allied Assault War Chest
 * Nexus: The Jupiter Incident
 * Pharaoh + Cleopatra
+* Puddle
 * Quest for Glory 1-5
 * Return to Mysterious Island
 * Robin Hood: The Legend of Sherwood
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
+* Space Colony HD
+* Startopia
 * Tales of Monkey Island
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
+* Urban Chaos
 * Warlords Battlecry 3
 * Wing Commander™ 3 Heart of the Tiger™
 * Wing Commander ®: Privateer ™
