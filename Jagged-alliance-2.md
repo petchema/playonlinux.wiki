@@ -6,3 +6,4 @@
         * Manual	["manual.pdf" ]
         * Jagged Alliance 2	["ja2.exe" ]
 * See also http://tron.homeunix.org/ja2/
+    - http://www.jeuxlinux.fr/article_print-203.html
