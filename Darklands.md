@@ -5,6 +5,7 @@
         * Darklands	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Darklands\dosboxDarklands.conf" -conf "C:\GOG Games\Darklands\dosboxDarklands_single.conf" -noconsole -c exit]
         * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGDARKLANDS]
         * Manual	["manual.pdf" ]
+    - README.TXT contains instructions on how to switch between Soundcard and Soundcard + MIDI
 
 dosboxDarklands.conf:
 
