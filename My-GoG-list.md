@@ -29,6 +29,7 @@ Done:
 * [Crusader: No Remorse™ (done)] (Crusader-No-Remorse)
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
+* [Darklands (done)] (Darklands)
 * [Descent 3 + Expansion (done)] (Descent-3)
 * [Deus Ex™ GOTY Edition (done)] (Deus-Ex-Goty-Edition)
 * [Deus Ex 2: Invisible War (done)] (Deus-Ex-2-Invisible-War)
@@ -206,7 +207,6 @@ Todo:
 * Conflict: Desert Storm
 * Crusader: No Regret™
 * Dark Reign + Expansion
-* [Darklands] (Darklands)
 * Divinity 2: Developer's Cut
 * Duke Nukem 1+2
 * Hitman 2: Silent Assassin
