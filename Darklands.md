@@ -29,6 +29,8 @@ dosboxDarklands.conf:
     oplmode=auto
     oplemu=default
     oplrate=44100
+    [gus]
+    gus=false
 
 dosboxDarklands_single.conf:
 
