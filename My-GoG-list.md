@@ -213,7 +213,7 @@ Todo:
 * Interstate '76 Arsenal, The
 * MDK
 * Medal of Honor: Allied Assault War Chest
-* Nexus: The Jupiter Incident
+* [Nexus: The Jupiter Incident] (Nexus-the-Jupiter-Incident)
 * Pharaoh + Cleopatra
 * Puddle
 * Quest for Glory 1-5
