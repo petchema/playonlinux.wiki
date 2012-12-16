@@ -85,6 +85,7 @@ Done:
 * [Lure of the Temptress (done, scummvm)] (Lure-Of-The-Temptress)
 * [Master of Magic (done)] (Master-Of-Magic)
 * [Master of Orion 1+2 (done)] (Master-Of-Orion-1-2)
+* [MDK (done)] (MDK)
 * [MDK 2 (done)] (MDK-2)
 * [Might and Magic® 6-pack: Limited Edition (done)] (Might-And-Magic-6-Pack)
 * [Might and Magic® 7: For Blood and Honor™ (done)] (Might-and-Magic-7-For-Blood-and-Honor)
@@ -214,7 +215,6 @@ Todo:
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
 * Ishar Compilation
-* [MDK] (MDK)
 * Medal of Honor: Allied Assault War Chest
 * Pharaoh + Cleopatra
 * Puddle
