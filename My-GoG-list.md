@@ -214,7 +214,7 @@ Todo:
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
 * Ishar Compilation
-* MDK
+* [MDK] (MDK)
 * Medal of Honor: Allied Assault War Chest
 * Pharaoh + Cleopatra
 * Puddle
