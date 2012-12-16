@@ -9,4 +9,4 @@
         * MDK (D3D)	["Mdk.exe" ]
         * MDK (3dfx)	["MDK3DFX.EXE" ]
         * nGlide Settings	["nglide_config.exe" ]
-    - GOGLauncher seems to run MDK_soft.EXE
+    - GOGLauncher seems to run MDK_soft.EXE, probably with an indexed palette because it totally sucks under X :p
