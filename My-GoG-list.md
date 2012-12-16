@@ -210,8 +210,10 @@ Todo:
 * Dark Reign + Expansion
 * Divinity 2: Developer's Cut
 * Duke Nukem 1+2
+* Heroes of Might and Magic® 3: Complete Edition
 * Hitman 2: Silent Assassin
 * Interstate '76 Arsenal, The
+* Ishar Compilation
 * MDK
 * Medal of Honor: Allied Assault War Chest
 * Pharaoh + Cleopatra
@@ -221,6 +223,8 @@ Todo:
 * Robin Hood: The Legend of Sherwood
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
+* Screamer 2
+* Snapshot
 * Space Colony HD
 * Startopia
 * Tales of Monkey Island
