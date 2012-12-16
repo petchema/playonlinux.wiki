@@ -92,6 +92,7 @@ Done:
 * [Moto Racer (done)] (Moto-Racer)
 * [Nations Gold Edition, The (done)] (The-Nations-Gold-Edition)
 * [Neverwinter Nights: Diamond Edition (done, native exists)] (Neverwinter-Nights-Diamond-Edition)
+* [Nexus: The Jupiter Incident (done)] (Nexus-the-Jupiter-Incident)
 * [Normality (done)] (Normality)
 * [Nox™ (done)] (Nox)
 * [Oddworld: Abe's Exoddus (done)] (Oddworld-Abes-Exoddus)
@@ -213,7 +214,6 @@ Todo:
 * Interstate '76 Arsenal, The
 * MDK
 * Medal of Honor: Allied Assault War Chest
-* [Nexus: The Jupiter Incident] (Nexus-the-Jupiter-Incident)
 * Pharaoh + Cleopatra
 * Puddle
 * Quest for Glory 1-5
