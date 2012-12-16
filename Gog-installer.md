@@ -8,3 +8,5 @@
         - Or maybe it crashes because it cannot find MFC42.DLL
     - Somehow tries to fiddle to screens configuration at the end of installation
         - Seems only fixed by Wine 1.5.9+ :(
+    - [HKEY_CURRENT_USER\Software\GOG.com] DefaultMD5: "OFF"
+        - Could be worth tweaking?
