@@ -212,7 +212,7 @@ Todo:
 * Divinity 2: Developer's Cut
 * Duke Nukem 1+2
 * Heroes of Might and Magic® 3: Complete Edition
-* Hitman 2: Silent Assassin
+* [Hitman 2: Silent Assassin] (Hitman-2-Silent-Assassin)
 * Interstate '76 Arsenal, The
 * Ishar Compilation
 * Medal of Honor: Allied Assault War Chest
