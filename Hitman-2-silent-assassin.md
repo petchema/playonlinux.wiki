@@ -1,0 +1,8 @@
+* PlayOnLinux 4.1.9-dev
+    - A non-GOG script exists
+    - Tested with Wine 1.5.19
+    - Install path Program Files/GOG.com/Hitman 2 Silent Assassin/
+    - Shortcuts:
+        * Config	["config.exe" ]
+        * Manual	["manual.pdf" ]
+        * Hitman 2 Silent Assassin	["hitman2.exe" ]
