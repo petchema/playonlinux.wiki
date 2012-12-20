@@ -20,3 +20,17 @@
 
     - Exitcode 1
 
+GOG Installer v2
+
+* PlayOnLinux 4.1.9-dev
+    - Tested with With 1.4.1
+    - Complain about sdbinst.exe (not fatal)
+    - Install path GOG Games/Sid Meier's Alpha Centauri/
+    - Shortcuts:
+        * Sid Meier's Alpha Centauri	["terran.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
+        * Sid Meier's Alien Crossfire	["terranx.exe" ]
+        * Readme	["readme_ac.txt" ]
+        * Run Faction Editor	["facedit.exe" ]
+
