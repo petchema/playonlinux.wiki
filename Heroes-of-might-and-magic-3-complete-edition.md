@@ -1,0 +1,12 @@
+* PlayOnLinux 4.1.9-dev
+    - Tested with Wine 1.5.19
+    - Install path Program Files/GOG.com/Heroes of Might and Magic 3 Complete/
+    - Shortcuts:
+        * Manual Armageddon's Blade	["Heroes3_AB_Manual.pdf" ]
+        * Manual	["Heroes3_Manual.pdf" ]
+        * Manual The Shadow of Death	["Heroes3_SoD_Manual.pdf" ]
+        * Tutorial	["Heroes3_Tutorial.pdf" ]
+        * Readme	["README.TXT" ]
+        * Heroes 3 Campaign Editor	["h3ccmped.exe" ]
+        * Heroes 3 Map Editor	["h3maped.exe" ]
+        * Heroes of Might and Magic 3 Complete	["gogwrap.exe" GOGHOMM3COMPLETE]
