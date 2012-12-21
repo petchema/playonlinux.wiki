@@ -17,3 +17,4 @@
         * Run the .exe,
         * Shortcut:
             * HoMM3 HD	["HD3_Launcher.exe" ]
+        * Launcher exitcode != 0
