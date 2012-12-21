@@ -102,6 +102,7 @@ Done:
 * [Outcast (done)] (Outcast)
 * [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
 * [Perimeter (done)] (Perimeter)
+* [Pharaoh + Cleopatra (done)] (Pharaoh-plus-Cleopatra)
 * [Pirates! Gold Plus (done)] (Pirates-Gold-Plus)
 * [Planescape: Torment (done)] (Planetscape-Torment)
 * [Populous™ 2: Trials of the Olympian Gods (done)] (Populous-2)
@@ -219,7 +220,6 @@ Todo:
 * Ishar Compilation
 * Medal of Honor: Allied Assault War Chest
 * Original War
-* [Pharaoh + Cleopatra] (Pharaoh-plus-Cleopatra)
 * Puddle
 * Quest for Glory 1-5
 * Return to Mysterious Island
