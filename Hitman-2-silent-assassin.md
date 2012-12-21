@@ -6,3 +6,5 @@
         * Config	["config.exe" ]
         * Manual	["manual.pdf" ]
         * Hitman 2 Silent Assassin	["hitman2.exe" ]
+    - Some AppDB report red water problem (on Mac, but still)
+        * Need mor testing
