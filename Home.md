@@ -11,7 +11,6 @@ Welcome to my PlayOnLinux GoG scripts wiki!
 Scripts repository:
 
 * [Stable branch] (https://github.com/petchema/playonlinux/tree/master)
-* [Development branch] (https://github.com/petchema/playonlinux/tree/dev) (deprecated, I'm working on master now)
 
 Useful links:
 
