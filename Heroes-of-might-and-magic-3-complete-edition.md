@@ -11,3 +11,4 @@
         * Heroes 3 Map Editor	["h3maped.exe" ]
         * Heroes of Might and Magic 3 Complete	["gogwrap.exe" GOGHOMM3COMPLETE]
     - the wrapper runs Heroes3.exe maximized
+    - Game runs in 800x600, HD patch: http://www.gog.com/forum/heroes_of_might_and_magic_series/homm3_hd
