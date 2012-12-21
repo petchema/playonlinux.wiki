@@ -203,6 +203,7 @@ Won't do:
 * [Unreal Tournament 2004 ECE (native exists)] (Unreal-Tournament-2004-ECE)
 
 Todo:
+* 1nsane
 * Bioforge
 * Cannon Fodder
 * Carmageddon Max Pack
@@ -213,9 +214,11 @@ Todo:
 * Duke Nukem 1+2
 * Heroes of Might and Magic® 3: Complete Edition
 * [Hitman 2: Silent Assassin] (Hitman-2-Silent-Assassin)
+* Incredipede
 * Interstate '76 Arsenal, The
 * Ishar Compilation
 * Medal of Honor: Allied Assault War Chest
+* Original War
 * Pharaoh + Cleopatra
 * Puddle
 * Quest for Glory 1-5
@@ -226,6 +229,7 @@ Todo:
 * Screamer 2
 * Snapshot
 * Space Colony HD
+* Spycraft the Great Game
 * Startopia
 * Tales of Monkey Island
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
