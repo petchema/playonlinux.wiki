@@ -214,7 +214,7 @@ Todo:
 * Dark Reign + Expansion
 * Divinity 2: Developer's Cut
 * Duke Nukem 1+2
-* Heroes of Might and Magic® 3: Complete Edition
+* [Heroes of Might and Magic® 3: Complete Edition] (Heroes-of-Might-and-Magic-3-Complete-Edition)
 * Incredipede
 * Interstate '76 Arsenal, The
 * Ishar Compilation
