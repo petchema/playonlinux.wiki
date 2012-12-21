@@ -219,7 +219,7 @@ Todo:
 * Ishar Compilation
 * Medal of Honor: Allied Assault War Chest
 * Original War
-* Pharaoh + Cleopatra
+* [Pharaoh + Cleopatra] (Pharaoh-plus-Cleopatra)
 * Puddle
 * Quest for Glory 1-5
 * Return to Mysterious Island
