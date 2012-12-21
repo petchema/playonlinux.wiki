@@ -10,3 +10,4 @@
         * Heroes 3 Campaign Editor	["h3ccmped.exe" ]
         * Heroes 3 Map Editor	["h3maped.exe" ]
         * Heroes of Might and Magic 3 Complete	["gogwrap.exe" GOGHOMM3COMPLETE]
+    - the wrapper runs Heroes3.exe maximized
