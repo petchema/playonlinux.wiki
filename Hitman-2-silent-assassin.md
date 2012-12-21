@@ -7,4 +7,4 @@
         * Manual	["manual.pdf" ]
         * Hitman 2 Silent Assassin	["hitman2.exe" ]
     - Some AppDB report red water problem (on Mac, but still)
-        * Need mor testing
+        * Problem confirmed when I reached the pool, something's also wrong with glass reflections
