@@ -64,6 +64,7 @@ Done:
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
 * [Hitman: Codename 47 (done)] (Hitman-Codename-47)
+* [Hitman 2: Silent Assassin (done)] (Hitman-2-Silent-Assassin)
 * [Icewind Dale Complete (done)] (Icewind-Dale-Complete)
 * [Icewind Dale 2 Complete (done)] (Icewind-Dale-2-Complete)
 * [In Cold Blood (done)] (In-Cold-Blood)
@@ -213,7 +214,6 @@ Todo:
 * Divinity 2: Developer's Cut
 * Duke Nukem 1+2
 * Heroes of Might and Magic® 3: Complete Edition
-* [Hitman 2: Silent Assassin] (Hitman-2-Silent-Assassin)
 * Incredipede
 * Interstate '76 Arsenal, The
 * Ishar Compilation
