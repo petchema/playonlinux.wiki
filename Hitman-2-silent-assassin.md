@@ -8,3 +8,5 @@
         * Hitman 2 Silent Assassin	["hitman2.exe" ]
     - Some AppDB report red water problem (on Mac, but still)
         * Problem confirmed when I reached the pool, something's also wrong with glass reflections
+        * Workaround is to disable environmental bump mapping
+            - "DisableEMBM 1" >> Hitman2.ini
