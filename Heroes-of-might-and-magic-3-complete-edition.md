@@ -12,3 +12,8 @@
         * Heroes of Might and Magic 3 Complete	["gogwrap.exe" GOGHOMM3COMPLETE]
     - the wrapper runs Heroes3.exe maximized
     - Game runs in 800x600, HD patch: http://www.gog.com/forum/heroes_of_might_and_magic_series/homm3_hd
+        * => https://sites.google.com/site/heroes3hd/eng/download
+        * => https://dl.dropbox.com/u/56675299/HoMM3%20HD%203.25f.exe
+        * Run the .exe,
+        * Shortcut:
+            * HoMM3 HD	["HD3_Launcher.exe" ]
