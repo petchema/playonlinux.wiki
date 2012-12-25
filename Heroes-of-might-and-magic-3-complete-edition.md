@@ -1,3 +1,4 @@
+* There's a Linux version, by Loki Games (is it still sold?)
 * PlayOnLinux 4.1.9-dev
     - Tested with Wine 1.5.19
     - Install path Program Files/GOG.com/Heroes of Might and Magic 3 Complete/
