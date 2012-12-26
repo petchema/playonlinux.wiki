@@ -195,6 +195,7 @@ Broken:
 * [Journeyman Project 3: Legacy of Time, The (broken)] (The-Journeyman-Project-3-Legacy-Of-Time)
 * [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
 * [Return to Krondor (broken)] (Return-to-Krondor)
+* [Robin Hood: The Legend of Sherwood (broken)] (Robin-Hood-The-Legend-of-Sherwood)
 * [Soulbringer (broken)] (Soulbringer)
 * [SWAT 3: Tactical Game of the Year Edition (broken)] (Swat-3-tgoty)
 * [Treasure Adventure Game (broken)] (Treasure-Adventure-Game)
@@ -223,7 +224,6 @@ Todo:
 * Puddle
 * Quest for Glory 1-5
 * Return to Mysterious Island
-* [Robin Hood: The Legend of Sherwood] (Robin-Hood-The-Legend-of-Sherwood)
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
 * Screamer 2
