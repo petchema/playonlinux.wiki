@@ -223,7 +223,7 @@ Todo:
 * Puddle
 * Quest for Glory 1-5
 * Return to Mysterious Island
-* Robin Hood: The Legend of Sherwood
+* [Robin Hood: The Legend of Sherwood] (Robin-Hood-The-Legend-of-Sherwood)
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
 * Screamer 2
