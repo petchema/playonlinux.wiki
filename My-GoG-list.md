@@ -63,6 +63,7 @@ Done:
 * [Gothic (done)] (Gothic)
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2)
+* [Heroes of Might and Magic® 3: Complete Edition (done)] (Heroes-of-Might-and-Magic-3-Complete-Edition)
 * [Hitman: Codename 47 (done)] (Hitman-Codename-47)
 * [Icewind Dale Complete (done)] (Icewind-Dale-Complete)
 * [Icewind Dale 2 Complete (done)] (Icewind-Dale-2-Complete)
@@ -214,7 +215,6 @@ Todo:
 * Dark Reign + Expansion
 * Divinity 2: Developer's Cut
 * Duke Nukem 1+2
-* [Heroes of Might and Magic® 3: Complete Edition] (Heroes-of-Might-and-Magic-3-Complete-Edition)
 * Incredipede
 * Interstate '76 Arsenal, The
 * Ishar Compilation
