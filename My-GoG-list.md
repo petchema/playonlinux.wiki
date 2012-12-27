@@ -226,7 +226,7 @@ Todo:
 * Return to Mysterious Island
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
-* Screamer 2
+* [Screamer 2] (Screamer-2)
 * Snapshot
 * Space Colony HD
 * Spycraft the Great Game
