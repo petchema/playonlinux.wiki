@@ -122,6 +122,7 @@ Done:
 * [Sam & Max Save the World (done)] (Sam-and-Max-Save-the-World)
 * [Sam & Max: The Devil’s Playhouse (done)] (Sam-and-Max-The-Devils-Playhouse)
 * [Sanitarium (done)] (Sanitarium)
+* [Screamer 2 (done)] (Screamer-2)
 * [Septerra Core: Legacy of the Creator (done)] (Septerra-Core)
 * [Sherlock Holmes: Secret of the Silver Earring (done)] (Sherlock-Holmes-Secret-Of-The-Silver-Earring)
 * [Sid Meier's Alpha Centauri™ (done)] (Sid-Meiers-Alpha-Centauri)
@@ -226,7 +227,6 @@ Todo:
 * Return to Mysterious Island
 * S2: Silent Storm Gold Edition
 * Sam & Max Beyond Time and Space
-* [Screamer 2] (Screamer-2)
 * Snapshot
 * Space Colony HD
 * Spycraft the Great Game
