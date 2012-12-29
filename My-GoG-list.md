@@ -226,7 +226,7 @@ Todo:
 * Quest for Glory 1-5
 * Return to Mysterious Island
 * S2: Silent Storm Gold Edition
-* Sam & Max Beyond Time and Space
+* [Sam & Max Beyond Time and Space] (Sam-and-Max-Beyond-Time-and-Space)
 * Snapshot
 * Space Colony HD
 * Spycraft the Great Game
