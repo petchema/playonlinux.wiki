@@ -8,3 +8,4 @@
     - Terrible sound quality (in menus at least), lots of high harmonics (low quality upsampling?)
         * Does not happen with 1.4.1, looks like a regression
     - Page fault on read when quitting game
+        * suggested chmod -R 777 ~/Warlords\ Battlecry\ III makes no difference
