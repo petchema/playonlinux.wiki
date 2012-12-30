@@ -235,7 +235,7 @@ Todo:
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
 * Urban Chaos
-* Warlords Battlecry 3
+* [Warlords Battlecry 3] (Warlords-Battlecry-3)
 * Wing Commander™ 3 Heart of the Tiger™
 * Wing Commander ®: Privateer ™
 * Zork: Grand Inquisitor
