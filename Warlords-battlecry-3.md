@@ -9,3 +9,5 @@
         * Does not happen with 1.4.1, looks like a regression
     - Page fault on read when quitting game
         * suggested chmod -R 777 ~/Warlords\ Battlecry\ III makes no difference
+        * switching to win98 compatibilit doesn't help
+        * installing directplay package (or equivalent manual procedure described in the AppDB) doesn't help either
