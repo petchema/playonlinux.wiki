@@ -120,6 +120,7 @@ Done:
 * [Sacred Gold (done)] (Sacred-Gold)
 * [Sacrifice (done)] (Sacrifice)
 * [Sam & Max Save the World (done)] (Sam-and-Max-Save-the-World)
+* [Sam & Max Beyond Time and Space (done)] (Sam-and-Max-Beyond-Time-and-Space)
 * [Sam & Max: The Devil’s Playhouse (done)] (Sam-and-Max-The-Devils-Playhouse)
 * [Sanitarium (done)] (Sanitarium)
 * [Screamer 2 (done)] (Screamer-2)
@@ -226,7 +227,6 @@ Todo:
 * Quest for Glory 1-5
 * Return to Mysterious Island
 * S2: Silent Storm Gold Edition
-* [Sam & Max Beyond Time and Space] (Sam-and-Max-Beyond-Time-and-Space)
 * Snapshot
 * Space Colony HD
 * Spycraft the Great Game
