@@ -11,3 +11,6 @@
         * suggested chmod -R 777 ~/Warlords\ Battlecry\ III makes no difference
         * switching to win98 compatibility doesn't help
         * installing directplay package (or equivalent manual procedure described in the AppDB) doesn't help either
+    - Sometimes game starts minimized, or when game ends you get back to a minimized launcher
+    - Exiting a game (Alt-Q) ends in a game crash
+
