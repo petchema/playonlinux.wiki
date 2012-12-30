@@ -21,3 +21,4 @@ Alternate test setup:
         - Neverwinter Nights: crash
         - League of Legends: crash when entering game
     * ?
+        - for LoL the minimum system requirements seem to be 512MB VRAM, so it's not such a good test
