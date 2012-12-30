@@ -5,3 +5,5 @@
         * Readme	["Readme.txt" ]
         * Manual	["Manual.pdf" ]
         * Warlords Battlecry 3	["Battlecry III.exe" ]
+    - Terrible sound quality, lots of high harmonics (low quality upsampling?)
+    - Page fault on read when quitting game
