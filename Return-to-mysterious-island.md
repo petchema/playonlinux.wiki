@@ -6,3 +6,7 @@
         * Manual	["RTMI_Manual_EN.pdf" ]
         * Language Setup	["Language.exe" ]
         * Return to Mysterious Island	["RtMI.exe" ]
+    - Returns control immediately with an exitcode != 0, but the game goes on
+    - Interface elements disappear immediately
+        * Workaround is to disable hardware acceleration
+            config.ini: [OPTION] bUseHardware=0
