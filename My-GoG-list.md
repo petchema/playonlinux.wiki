@@ -230,7 +230,7 @@ Todo:
 * S2: Silent Storm Gold Edition
 * Snapshot
 * Space Colony HD
-* Spycraft the Great Game
+* [Spycraft the Great Game] (Spycraft-the-Great-Game)
 * Startopia
 * Tales of Monkey Island
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
