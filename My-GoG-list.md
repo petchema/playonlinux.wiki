@@ -226,7 +226,7 @@ Todo:
 * Original War
 * Puddle
 * Quest for Glory 1-5
-* Return to Mysterious Island
+* [Return to Mysterious Island] (Return-to-Mysterious-Island)
 * S2: Silent Storm Gold Edition
 * Snapshot
 * Space Colony HD
