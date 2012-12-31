@@ -134,6 +134,7 @@ Done:
 * [Simon the Sorcerer 2 (done, scummvm)] (Simon-The-Sorcerer-2)
 * [Space Quest 4+5+6 (done)] (Space-Quest-4-5-6)
 * [Space Rangers 2: Reboot (done)] (Space-Rangers-2-Reboot)
+* [Spycraft the Great Game (done)] (Spycraft-the-Great-Game)
 * [Star Wolves (done)] (Star-Wolves)
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
 * [Still Life (done)] (Still-Life)
@@ -230,7 +231,6 @@ Todo:
 * S2: Silent Storm Gold Edition
 * Snapshot
 * Space Colony HD
-* [Spycraft the Great Game] (Spycraft-the-Great-Game)
 * Startopia
 * Tales of Monkey Island
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
