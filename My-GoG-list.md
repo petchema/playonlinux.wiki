@@ -187,6 +187,7 @@ Work-In-Progress:
 * [Shadowgrounds (wip)] (Shadowgrounds)
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [THIEF™ GOLD (wip)] (Thief-Gold)
+* [Warlords Battlecry 3 (wip)] (Warlords-Battlecry-3)
 * [XIII (wip)] (XIII)
 
 Broken:
@@ -235,7 +236,6 @@ Todo:
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
 * Urban Chaos
-* [Warlords Battlecry 3] (Warlords-Battlecry-3)
 * Wing Commander™ 3 Heart of the Tiger™
 * Wing Commander ®: Privateer ™
 * Zork: Grand Inquisitor
