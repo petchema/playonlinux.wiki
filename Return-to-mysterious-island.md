@@ -9,4 +9,16 @@
     - Returns control immediately with an exitcode != 0, but the game goes on
     - Interface elements disappear immediately
         * Workaround is to disable hardware acceleration
-            config.ini: [OPTION] bUseHardware=0
+
+Users/Profile1/config.ini: 
+
+    [OPTION]
+    bUseHardware=0
+    bUse32=0
+
+config.ini:
+
+    [OPTION]
+    bUseHardware=0
+    bUse32BitsSprites=0
+    bUse32BitsScreen=0
