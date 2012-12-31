@@ -114,6 +114,7 @@ Done:
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
 * [Redneck Rampage Collection (done)] (Redneck-Rampage)
 * [Resonance (done)] (Resonance)
+* [Return to Mysterious Island (done)] (Return-to-Mysterious-Island)
 * [Riven: The Sequel to Myst (done)] (Riven)
 * [RollerCoaster Tycoon 2: Triple Thrill Pack (done)] (Rollercoaster-Tycoon-2-Triple-Thrill-Pack)
 * [Runaway: A Road Adventure (done)] (Runaway-A-Road-Adventure)
@@ -226,7 +227,6 @@ Todo:
 * Original War
 * Puddle
 * Quest for Glory 1-5
-* [Return to Mysterious Island] (Return-to-Mysterious-Island)
 * S2: Silent Storm Gold Edition
 * Snapshot
 * Space Colony HD
