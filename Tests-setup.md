@@ -21,4 +21,4 @@ Alternate test setup:
         - Neverwinter Nights: crash
         - League of Legends: crash when entering game
     * ?
-        - for LoL the recommended system requirements seem to be 512MB VRAM, so it's not such a good test (minimum seems to be 64MB http://lol.garena.com/support/general-support/80-graphics-troubleshooting )
+        - for LoL the recommended system requirements seem to be 512MB VRAM, so it's not such a good test (minimum seems to be 64MB though http://lol.garena.com/support/general-support/80-graphics-troubleshooting )
