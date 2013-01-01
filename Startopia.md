@@ -5,3 +5,5 @@
         * Manual	["Manual.pdf" ]
         * StarTopia	["startopia.exe" ]
     - Capturing mouse may be a good idea, since view can be changed by moving mouse to the edges
+* Resources
+    - http://www.rakrent.com/rtsc/rtsc_startopia.htm
