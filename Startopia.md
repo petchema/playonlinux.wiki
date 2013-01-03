@@ -5,6 +5,9 @@
         * Manual	["Manual.pdf" ]
         * StarTopia	["startopia.exe" ]
     - Capturing mouse may be a good idea, since view can be changed by moving mouse to the edges
+    - Wine 1.4.1, 1.5.7: "Something very funny about your videocard"
+    - Wine 1.5.9: stopped responding when leaving game
+    - Wine 1.5.10, 1.5.11, 1.5.15: ok
 * Resources
     - http://www.rakrent.com/rtsc/rtsc_startopia.htm
     - https://home.comcast.net/~tom_forsyth/startopia/CardID.tom
