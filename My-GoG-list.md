@@ -137,6 +137,7 @@ Done:
 * [Spycraft the Great Game (done)] (Spycraft-the-Great-Game)
 * [Star Wolves (done)] (Star-Wolves)
 * [Starflight™ 1+2 (done)] (Starflight-1-2)
+* [Startopia (done)] (Startopia)
 * [Still Life (done)] (Still-Life)
 * [Stonekeep (done)] (Stonekeep)
 * [Syberia (done)] (Syberia)
@@ -231,7 +232,6 @@ Todo:
 * S2: Silent Storm Gold Edition
 * Snapshot
 * Space Colony HD
-* [Startopia] (Startopia)
 * Tales of Monkey Island
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
