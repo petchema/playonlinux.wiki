@@ -7,6 +7,8 @@
     - Puddle: XML parsing error C:\user\$LOGIN\Mes documents\Puddle\Settings.dat not found
     - Wine 1.4.1:
 
+dump:
+
     wine: Unhandled page fault on read access to 0x0600000d at address 0x600000d (thread 0009), starting debugger...
     Unhandled exception: page fault on read access to 0x0600000d in 32-bit code (0x0600000d).
     Register dump:
