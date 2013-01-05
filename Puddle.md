@@ -72,7 +72,6 @@ dump:
     	00000026    0
     [POL_Wine] Message: Wine return: 5
 
-/dump
-
+* PlayOnLinux 4.1.9-dev
     - Wine 1.4 + dotnet20sp2
         * Launcher starts
