@@ -80,3 +80,4 @@ page fault on exit:
     - Tested with Wine 1.3.37, 1.4.1
     - Same crash on exit
     - Can be silenced by POL_Call POL_Install_DisableCrashDialog + POL_Shortcut_QuietDebug (ugly)
+    - Seems to be a known issue: http://portingteam.com/files/file/6422-conflict-desert-storm/ Oh, well
