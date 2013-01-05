@@ -79,3 +79,4 @@ page fault on exit:
 * PlayOnLinux 4.1.9-dev
     - Tested with Wine 1.3.37
     - Same crash on exit
+    - Can be silenced by POL_Call POL_Install_DisableCrashDialog + POL_Shortcut_QuietDebug (ugly)
