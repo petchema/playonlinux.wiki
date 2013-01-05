@@ -218,7 +218,7 @@ Todo:
 * Bioforge
 * Cannon Fodder
 * Carmageddon Max Pack
-* Conflict: Desert Storm
+* [Conflict: Desert Storm] (Conflict-Desert-Storm)
 * Crusader: No Regret™
 * Dark Reign + Expansion
 * Divinity 2: Developer's Cut
