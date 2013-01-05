@@ -227,7 +227,7 @@ Todo:
 * Ishar Compilation
 * Medal of Honor: Allied Assault War Chest
 * Original War
-* Puddle
+* [Puddle] (Puddle)
 * Quest for Glory 1-5
 * S2: Silent Storm Gold Edition
 * Snapshot
