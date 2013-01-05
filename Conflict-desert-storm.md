@@ -77,6 +77,6 @@ page fault on exit:
     00000021 explorer.exe
     	00000022    0
 * PlayOnLinux 4.1.9-dev
-    - Tested with Wine 1.3.37
+    - Tested with Wine 1.3.37, 1.4.1
     - Same crash on exit
     - Can be silenced by POL_Call POL_Install_DisableCrashDialog + POL_Shortcut_QuietDebug (ugly)
