@@ -1,0 +1,5 @@
+* PlayOnLinux 4.1.9-dev
+    - Tested with Wine 1.5.20
+    - Install path Program Files/GOG.com/Puddle/
+    - Shortcut:
+        * Puddle	["Launcher.exe" ]
