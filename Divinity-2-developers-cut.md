@@ -23,3 +23,4 @@
     - install packages vcrun2005, vcrun2008, wmp9, wmpcodecs, quartz, devenum: crash
     - install packages vcrun2005, vcrun2008, wmp9, wmpcodecs, quartz, devenum, dxfullsetup: starts
     - On my hardware, not more than 4~5 fps on lowest settings
+    - wmp9 package only supports 32bit prefixes
