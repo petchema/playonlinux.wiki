@@ -221,7 +221,7 @@ Todo:
 * Carmageddon Max Pack
 * Crusader: No Regret™
 * Dark Reign + Expansion
-* Divinity 2: Developer's Cut
+* [Divinity 2: Developer's Cut] (Divinity-2-Developers-Cut)
 * Duke Nukem 1+2
 * Incredipede
 * Interstate '76 Arsenal, The
