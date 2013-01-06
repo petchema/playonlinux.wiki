@@ -23,4 +23,5 @@
     - install packages vcrun2005, vcrun2008, wmp9, wmpcodecs, quartz, devenum: crash
     - install packages vcrun2005, vcrun2008, wmp9, wmpcodecs, quartz, devenum, dxfullsetup: starts
     - On my hardware, not more than 4~5 fps on lowest settings
+    - Problem with climbing, as soon as the ground slope raises, the character hits "invisible walls"; Most effective workaround is the to jump ahead 
     - wmp9 package only supports 32bit prefixes
