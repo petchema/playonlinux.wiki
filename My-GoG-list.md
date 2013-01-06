@@ -181,6 +181,7 @@ Work-In-Progress:
 * [Creatures Exodus (wip)] (Creatures-Exodus)
 * [Darkstone (wip)] (Darkstone)
 * [Desperados: Wanted Dead or Alive (wip)] (Desperados-Wanted-Dead-Or-Alive)
+* [Divinity 2: Developer's Cut (wip)] (Divinity-2-Developers-Cut)
 * [Geneforge 1-5 (wip)] (Geneforge-1-5)
 * [Gothic 2 Gold Edition (wip)] (Gothic-2-Gold-Edition)
 * [Gothic 3 (wip)] (Gothic-3)
@@ -221,7 +222,6 @@ Todo:
 * Carmageddon Max Pack
 * Crusader: No Regret™
 * Dark Reign + Expansion
-* [Divinity 2: Developer's Cut] (Divinity-2-Developers-Cut)
 * Duke Nukem 1+2
 * Incredipede
 * Interstate '76 Arsenal, The
