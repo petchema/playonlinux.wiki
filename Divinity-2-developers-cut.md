@@ -3,7 +3,7 @@
         * Wine 1.3.23
         * vcrun2005
         * vcrun2008
-        * POL_Install_wmp9
+        * wmp9
         * wmpcodecs
         * quartz
         * devenum
@@ -11,6 +11,7 @@
         * dxfullsetup
         * physx
     - Tested with Wine 1.5.21
+    - "Install DirectX 9.0c?" No
     - Install path Program Files/GOG.com/Divinity 2 Developers Cut/
     - Shortcuts:
         * Manual	["manual.pdf" ]
@@ -18,3 +19,4 @@
         * Divinity 2 [Developer Mode]	["bin/Divinity2-debug.exe" ]
         * Divinity 2 Developer's Cut	["bin/Divinity2.exe" ]
         * NVIDIA PhysX Properties	["windows/system32/PhysX.cpl" ]
+    - wine: Unhandled page fault on read access to 0x00000008 at address 0x1008605 (thread 0009), starting debugger...
