@@ -26,6 +26,7 @@ Done:
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (done)] (Broken-Sword-4)
 * [The Chronicles of Riddick: Assault on Dark Athena (done)] (Chronicles-Of-Riddick-Assault-On-Dark-Athena)
 * [Commandos 2+3 (done)] (Commandos-2-3)
+* [Conflict: Desert Storm (done)] (Conflict-Desert-Storm)
 * [Crusader: No Remorse™ (done)] (Crusader-No-Remorse)
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
@@ -218,7 +219,6 @@ Todo:
 * Bioforge
 * Cannon Fodder
 * Carmageddon Max Pack
-* [Conflict: Desert Storm] (Conflict-Desert-Storm)
 * Crusader: No Regret™
 * Dark Reign + Expansion
 * Divinity 2: Developer's Cut
