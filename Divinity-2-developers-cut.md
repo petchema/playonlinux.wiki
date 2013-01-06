@@ -22,6 +22,9 @@
     - wine: Unhandled page fault on read access to 0x00000008 at address 0x1008605 (thread 0009), starting debugger...
     - install packages vcrun2005, vcrun2008, wmp9, wmpcodecs, quartz, devenum: crash
     - install packages vcrun2005, vcrun2008, wmp9, wmpcodecs, quartz, devenum, dxfullsetup: starts
+    - install packages wmp9, wmpcodecs, quartz, devenum, dxfullsetup: starts
+    - install packages wmp9, wmpcodecs, quartz, devenum, d3dx9_36: starts
+    - install packages wmp9, wmpcodecs, d3dx9_36: stops on a strange house inside picture, with stairs, don't remember seeing it before (or maybe it's normally displayed for a split second?
     - On my hardware, not more than 4~5 fps on lowest settings
     - Problem with climbing, as soon as the ground slope raises, the character hits "invisible walls"; Most effective workaround is the to jump ahead 
     - wmp9 package only supports 32bit prefixes
