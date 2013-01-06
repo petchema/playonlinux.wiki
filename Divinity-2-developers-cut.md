@@ -22,3 +22,4 @@
     - wine: Unhandled page fault on read access to 0x00000008 at address 0x1008605 (thread 0009), starting debugger...
     - install packages vcrun2005, vcrun2008, wmp9, wmpcodecs, quartz, devenum: crash
     - install packages vcrun2005, vcrun2008, wmp9, wmpcodecs, quartz, devenum, dxfullsetup: starts
+    - On my hardware, not more than 4~5 fps on lowest settings
