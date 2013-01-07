@@ -18,3 +18,4 @@
         * Mod Launcher	["ModLauncher.exe" ]
         * Mod Setup Creator	["Utils/MMSC/Meaaov_ModSetupCompiler.exe" ]
         * Original War	["Owar.exe" ]
+    - On first run, displays a dialog box with just an Ok button before displaying the launcher (?)
