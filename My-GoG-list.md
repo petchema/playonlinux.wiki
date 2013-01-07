@@ -227,7 +227,7 @@ Todo:
 * Interstate '76 Arsenal, The
 * Ishar Compilation
 * Medal of Honor: Allied Assault War Chest
-* Original War
+* [Original War] (Original-War)
 * Quest for Glory 1-5
 * S2: Silent Storm Gold Edition
 * Snapshot
