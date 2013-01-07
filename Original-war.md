@@ -21,6 +21,8 @@
     - On first run, displays a dialog box with just an Ok button before displaying the launcher (?)
         * Probably related to some "autodetection":
 
+Registry diff:
+
     [Software\\Altar\\Original War]
     "EO_VidTit"="0"
     "RunAutoDet"="0"
