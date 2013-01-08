@@ -55,5 +55,5 @@ dosboxREGRET_settings.conf:
     imgmount d "..\game.gog" -t iso -fs iso
     c:
     cls
-    Install.EXE
+    install.EXE
     exit
