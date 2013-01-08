@@ -48,7 +48,7 @@ dosboxREGRET_single.conf:
     REGRET.EXE
     exit
 
-dosboxCRUSADER_settings.conf:
+dosboxREGRET_settings.conf:
 
     [autoexec]
     mount C ..
