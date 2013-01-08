@@ -221,7 +221,7 @@ Todo:
 * Bioforge
 * Cannon Fodder
 * Carmageddon Max Pack
-* Crusader: No Regret™
+* [Crusader: No Regret™] (Crusader-No-Regret)
 * Dark Reign + Expansion
 * Duke Nukem 1+2
 * Incredipede
