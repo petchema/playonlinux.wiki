@@ -100,6 +100,7 @@ Done:
 * [Nox™ (done)] (Nox)
 * [Oddworld: Abe's Exoddus (done)] (Oddworld-Abes-Exoddus)
 * [Oddworld: Abe's Oddysee (done)] (Oddworld-Abes-Oddysee)
+* [Original War (done)] (Original-War)
 * [Outcast (done)] (Outcast)
 * [Painkiller Black Edition (done)] (Painkiller-Black-Edition)
 * [Perimeter (done)] (Perimeter)
@@ -227,7 +228,6 @@ Todo:
 * Interstate '76 Arsenal, The
 * Ishar Compilation
 * Medal of Honor: Allied Assault War Chest
-* [Original War] (Original-War)
 * Quest for Glory 1-5
 * S2: Silent Storm Gold Edition
 * Snapshot
