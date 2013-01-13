@@ -227,7 +227,7 @@ Todo:
 * Incredipede
 * Interstate '76 Arsenal, The
 * Ishar Compilation
-* Medal of Honor: Allied Assault War Chest
+* [Medal of Honor: Allied Assault War Chest] (Medal-Of-Honor-Allied-Assault-War-Chest)
 * Quest for Glory 1-5
 * S2: Silent Storm Gold Edition
 * Snapshot
