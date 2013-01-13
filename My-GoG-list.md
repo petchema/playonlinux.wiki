@@ -28,6 +28,7 @@ Done:
 * [Commandos 2+3 (done)] (Commandos-2-3)
 * [Conflict: Desert Storm (done)] (Conflict-Desert-Storm)
 * [Crusader: No Remorse™ (done)] (Crusader-No-Remorse)
+* [Crusader: No Regret™ (done)] (Crusader-No-Regret)
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
 * [Darklands (done)] (Darklands)
@@ -221,7 +222,6 @@ Todo:
 * Bioforge
 * Cannon Fodder
 * Carmageddon Max Pack
-* [Crusader: No Regret™] (Crusader-No-Regret)
 * Dark Reign + Expansion
 * Duke Nukem 1+2
 * Incredipede
