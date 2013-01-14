@@ -21,7 +21,7 @@ mohaa_disabled extenstions.reg:
 * PlayOnLinux 4.1.9-dev
     - Wine 1.4.1, 1.5.7: CPU 100% nothing moves for several seconds
         - POL_Install_VideoDriver: same, but could still be a good idea
-    - Wine 1.5.11, 1.5.15, 1.5.20: crash
+    - Wine 1.5.9, 1.5.11, 1.5.15, 1.5.20: crash
     - Wine 1.1.42: seems better (?)
     - Wine 1.2.3: some slow downs
     - Need to test each version for some time to be really sure
