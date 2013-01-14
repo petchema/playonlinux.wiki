@@ -222,6 +222,7 @@ Todo:
 * Bioforge
 * Cannon Fodder
 * Carmageddon Max Pack
+* Commandos Ammo Pack
 * Dark Reign + Expansion
 * Duke Nukem 1+2
 * Incredipede
