@@ -26,3 +26,4 @@ mohaa_disabled extenstions.reg:
     - Wine 1.2.3: some slow downs
     - Need to test each version for some time to be really sure
     - GC_DONT_GC=1: no change
+    - set affinity to one cpu: no change
