@@ -90,6 +90,7 @@ Done:
 * [Master of Orion 1+2 (done)] (Master-Of-Orion-1-2)
 * [MDK (done)] (MDK)
 * [MDK 2 (done)] (MDK-2)
+* [Medal of Honor: Allied Assault War Chest (done)] (Medal-Of-Honor-Allied-Assault-War-Chest)
 * [Might and Magic® 6-pack: Limited Edition (done)] (Might-And-Magic-6-Pack)
 * [Might and Magic® 7: For Blood and Honor™ (done)] (Might-and-Magic-7-For-Blood-and-Honor)
 * [Might and Magic® 8: Day of the Destroyer™ (done)] (Might-and-Magic-8-Day-of-the-Destroyer)
@@ -228,7 +229,6 @@ Todo:
 * Incredipede
 * Interstate '76 Arsenal, The
 * Ishar Compilation
-* [Medal of Honor: Allied Assault War Chest] (Medal-Of-Honor-Allied-Assault-War-Chest)
 * Quest for Glory 1-5
 * S2: Silent Storm Gold Edition
 * Snapshot
