@@ -12,3 +12,6 @@
         * Editor	["TAE.EXE" ]
     - Complains about version of DirectX, seems to work but is annoying
         * Fixed by switching to win98 compatibility
+    - 1.4.1, 1.5.0: unimplemented function msvcp90.dll.??0?$basic_ifstream@DU?$char_traits@D@std@@@std@@QAE@XZ, aborting
+    - 1.5.7, 1.5.8: black screen
+    - 1.5.12: ok
