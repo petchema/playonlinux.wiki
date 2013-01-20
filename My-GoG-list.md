@@ -220,6 +220,7 @@ Won't do:
 
 Todo:
 * 1nsane
+* Avernum: The Complete Saga
 * Bioforge
 * Cannon Fodder
 * Carmageddon Max Pack
