@@ -228,7 +228,7 @@ Todo:
 * Dark Reign + Expansion
 * Duke Nukem 1+2
 * Incredipede
-* Interstate '76 Arsenal, The
+* [Interstate '76 Arsenal, The] (The-Interstate-76-Arsenal)
 * Ishar Compilation
 * Quest for Glory 1-5
 * S2: Silent Storm Gold Edition
