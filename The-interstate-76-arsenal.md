@@ -8,4 +8,4 @@
         * Interstate '76 Nitro Pack (glide)	["Interstate 76 Nitro Pack/nitro.exe" -glide]
         * Interstate '76 Nitro Pack	["Interstate 76 Nitro Pack/nitro.exe" ]
         * Manual	["Manual.pdf" ]
-    - "plain" seems to crash, but "glide" seems to work
+    - "plain" seems to crash, but "glide" seems to work (dgVoodoo 1.50b2 included)
