@@ -10,4 +10,5 @@
         * Manual	["Manual.pdf" ]
     - Enabled win98 compatibility
     - "plain" seems to crash, but "-d3d" and "-glide" seem to work (OpenGlide 0.0.9b5 included)
-    - Wine 1.4.1: Unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z (after introduction)
+    - Wine 1.4.1, 1.5.7: Unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z (after introduction)
+    - Wine 1.5.8: starts ok
