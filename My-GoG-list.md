@@ -72,6 +72,7 @@ Done:
 * [In Cold Blood (done)] (In-Cold-Blood)
 * [Incoming + Incoming Forces (done)] (Incoming-Incoming-Forces)
 * [Incredible Machine Mega Pack, The (done)] (The-Incredible-Machine-Mega-Pack)
+* [Interstate '76 Arsenal, The (done)] (The-Interstate-76-Arsenal)
 * [Iron Storm (done)] (Iron-Storm)
 * [Jack Orlando: A Cinematic Adventure (DC) (done)] (Jack-Orlando-Directors-Cut)
 * [Jagged Alliance 2 (done)] (Jagged-Alliance-2)
@@ -228,7 +229,6 @@ Todo:
 * Dark Reign + Expansion
 * Duke Nukem 1+2
 * Incredipede
-* [Interstate '76 Arsenal, The] (The-Interstate-76-Arsenal)
 * Ishar Compilation
 * Quest for Glory 1-5
 * S2: Silent Storm Gold Edition
