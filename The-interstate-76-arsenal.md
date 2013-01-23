@@ -9,4 +9,4 @@
         * Interstate '76 Nitro Pack	["Interstate 76 Nitro Pack/nitro.exe" ]
         * Manual	["Manual.pdf" ]
     - Enabled win98 compatibility
-    - "plain" seems to crash, but "-d3d" and "-glide" seem to work (dgVoodoo 1.50b2 included)
+    - "plain" seems to crash, but "-d3d" and "-glide" seem to work (OpenGlide 0.0.9b5 included)
