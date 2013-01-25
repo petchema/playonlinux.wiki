@@ -8,4 +8,5 @@
         * Customer Support	["Customer_support.htm" ]
         * Dark Reign - The Future of War	["Dark Reign - Original Game.exe" ]
     - Crashes right away
+    - Both .exe are UPX packed Autohotkey executables
     - Wine 1.2.3: missing MSVCP90.dll
