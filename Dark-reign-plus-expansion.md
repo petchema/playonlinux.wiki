@@ -10,3 +10,9 @@
     - Crashes right away
     - Both .exe are UPX packed Autohotkey executables
     - Wine 1.2.3: missing MSVCP90.dll
+    - starts with:
+        * Wine 1.4.1
+        * Win98 compatibility
+        * all DLLs from game directory overridden as native,build
+        * Start DKREIGN.EXE
+    - But then doesn't find the CD when it starts, and prevents running Single player (no idea how to start expansion)
