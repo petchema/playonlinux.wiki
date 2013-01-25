@@ -226,7 +226,7 @@ Todo:
 * Cannon Fodder
 * Carmageddon Max Pack
 * Commandos Ammo Pack
-* Dark Reign + Expansion
+* [Dark Reign + Expansion] (Dark-Reign-plus-Expansion)
 * Duke Nukem 1+2
 * Incredipede
 * Ishar Compilation
