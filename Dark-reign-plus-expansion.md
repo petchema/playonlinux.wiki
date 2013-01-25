@@ -1,0 +1,9 @@
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.5.22
+    - Install path Program Files/GOG.com/Dark Reign/
+    - Shortcuts:
+        * Dark Reign - The Rise of the Shadowhand	["Dark Reign - Expansion.exe" ]
+        * Manual	["Manual.pdf" ]
+        * Readme	["readme.txt" ]
+        * Customer Support	["Customer_support.htm" ]
+        * Dark Reign - The Future of War	["Dark Reign - Original Game.exe" ]
