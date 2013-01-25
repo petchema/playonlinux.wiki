@@ -29,4 +29,7 @@
     - On my hardware, not more than 4~5 fps on lowest settings
     - Problem with climbing, as soon as the ground slope raises, the character hits "invisible walls"; Most effective workaround is the to jump forward
         * Could be because of my low fps, but for now it's a deal breaker, moving to WIP
+        * a bit better since I fixed my videocard cooling
+        * seems better by enabling "lockstep" mode
+        * still, box responsiveness becomes terrible when cpu usage reaches 100%
     - wmp9 package only supports 32bit prefixes
