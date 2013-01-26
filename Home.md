@@ -20,6 +20,7 @@ Useful links:
 * [UUID Lookup Table] (http://wiki.winehq.org/LookupUuidTable)
 * [UUID lookup] (https://mikolajapp.appspot.com/uuid/)
 * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
+* [Enable raw sockets in Wine] (http://wine-wiki.org/index.php/Wine_Raw_Sockets)
 * [Wine Performance] (http://wiki.winehq.org/Performance)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
 * wine-bugs ML http://osdir.com/ml/wine-bugs/
