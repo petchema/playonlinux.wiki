@@ -17,3 +17,6 @@
         * all DLLs from game directory overridden as native,build
         * Start DKREIGN.EXE
     - But then doesn't find the CD when it starts, and prevents running Single player (no idea how to start expansion)
+    - exitcode != 0
+    - starting DKREIGN.EXE seems to be the only thing that makes a difference
+
