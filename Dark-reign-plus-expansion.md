@@ -12,6 +12,7 @@
     - Wine 1.2.3: missing MSVCP90.dll
     - starts with:
         * Wine 1.4.1
+        * Virtual desktop set to 640x480
         * Win98 compatibility
         * all DLLs from game directory overridden as native,build
         * Start DKREIGN.EXE
