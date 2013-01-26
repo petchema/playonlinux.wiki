@@ -33,6 +33,7 @@ Done:
 * [Dark Fall: The Journal (done)] (Dark-Fall)
 * [Dark Fall 2: Lights Out (done)] (Dark-Fall-2)
 * [Darklands (done)] (Darklands)
+* [Dark Reign + Expansion (done)] (Dark-Reign-plus-Expansion)
 * [Descent 3 + Expansion (done)] (Descent-3)
 * [Deus Ex™ GOTY Edition (done)] (Deus-Ex-Goty-Edition)
 * [Deus Ex 2: Invisible War (done)] (Deus-Ex-2-Invisible-War)
@@ -226,7 +227,6 @@ Todo:
 * Cannon Fodder
 * Carmageddon Max Pack
 * Commandos Ammo Pack
-* [Dark Reign + Expansion] (Dark-Reign-plus-Expansion)
 * Duke Nukem 1+2
 * Incredipede
 * Ishar Compilation
