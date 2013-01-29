@@ -177,6 +177,7 @@ Done:
 * [Wallace & Gromit's Grand Adventures (done)] (Wallace-and-Gromits-Grand-Adventures)
 * [Whispered World, The (done)] (The-Whispered-World)
 * [Wing Commander™ 1+2 (done)] (Wing-Commander-1-2)
+* [Wing Commander™ 3 Heart of the Tiger™ (done)] (Wing-Commander-3-Heart-of-the-Tiger)
 * [Witcher: Enhanced Edition, The (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [Worlds of Ultima: The Savage Empire (done)] (Worlds-Of-Ultima-The-Savage-Empire)
 * [Zeus + Poseidon (Acropolis) (done)] (Zeus-and-Poseidon-Acropolis)
@@ -238,7 +239,6 @@ Todo:
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
 * Urban Chaos
-* [Wing Commander™ 3 Heart of the Tiger™] (Wing-Commander-3-Heart-of-the-Tiger)
 * Wing Commander ®: Privateer ™
 * Zork: Grand Inquisitor
 
