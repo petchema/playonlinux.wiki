@@ -151,6 +151,7 @@ Done:
 * [Syberia (done)] (Syberia)
 * [Syberia 2 (done)] (Syberia-2)
 * [Syndicate™ (done)] (Syndicate)
+* [Tales of Monkey Island (done)] (Tales-of-Monkey-Island)
 * [Teenagent (done)] (Teenagent)
 * [Temple of Elemental Evil, The (done)] (The-Temple-of-Elemental-Evil)
 * [Tex Murphy: The Pandora Directive (done)] (Tex-Murphy-The-Pandora-Directive)
@@ -235,7 +236,6 @@ Todo:
 * S2: Silent Storm Gold Edition
 * Snapshot
 * Space Colony HD
-* [Tales of Monkey Island] (Tales-of-Monkey-Island)
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
 * Urban Chaos
