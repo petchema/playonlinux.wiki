@@ -235,7 +235,7 @@ Todo:
 * S2: Silent Storm Gold Edition
 * Snapshot
 * Space Colony HD
-* Tales of Monkey Island
+* [Tales of Monkey Island] (Tales-of-Monkey-Island)
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
 * Urban Chaos
