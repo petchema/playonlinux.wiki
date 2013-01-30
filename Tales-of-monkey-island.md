@@ -7,3 +7,5 @@
         * Chapter 3 - Lair of the Leviathan	["Lair of the Leviathan/MonkeyIsland103.exe" ]
         * Chapter 4 - The Trial and Execution of Guybrush Threepwood	["The Trial and Execution of Guybrush Threepwood/MonkeyIsland104.exe" ]
         * Chapter 5 - Rise of the Pirate God	["Rise of the Pirate God/MonkeyIsland105.exe" ]
+    - d3dx9_36 package required (non fatal, but black screen...)
+    - exitcode != 0
