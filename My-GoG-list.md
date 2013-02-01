@@ -234,7 +234,7 @@ Todo:
 * Ishar Compilation
 * Pro Pinball Timeshock
 * Quest for Glory 1-5
-* S2: Silent Storm Gold Edition
+* [S2: Silent Storm Gold Edition] (S2-Silent-Storm-Gold-Edition)
 * Snapshot
 * Space Colony HD
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
