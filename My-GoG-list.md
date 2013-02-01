@@ -232,6 +232,7 @@ Todo:
 * Duke Nukem 1+2
 * Incredipede
 * Ishar Compilation
+* Pro Pinball Timeshock
 * Quest for Glory 1-5
 * S2: Silent Storm Gold Edition
 * Snapshot
