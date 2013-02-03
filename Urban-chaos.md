@@ -6,3 +6,4 @@
         * Urban Chaos	["fallen.exe" ]
     - No mouse in menus (could be normal?)
     - Polygon glitches on the characters
+        * Picked all default values (HW accelerated, 24bpp display)
