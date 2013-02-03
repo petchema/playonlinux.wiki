@@ -1,0 +1,6 @@
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.5.23
+    - Install path Program Files/GOG.com/Urban Chaos/
+    - Shortcuts:
+        * Manual	["Manual.pdf" ]
+        * Urban Chaos	["fallen.exe" ]
