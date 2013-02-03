@@ -126,6 +126,7 @@ Done:
 * [Riven: The Sequel to Myst (done)] (Riven)
 * [RollerCoaster Tycoon 2: Triple Thrill Pack (done)] (Rollercoaster-Tycoon-2-Triple-Thrill-Pack)
 * [Runaway: A Road Adventure (done)] (Runaway-A-Road-Adventure)
+* [S2: Silent Storm Gold Edition (done)] (S2-Silent-Storm-Gold-Edition)
 * [Sacred Gold (done)] (Sacred-Gold)
 * [Sacrifice (done)] (Sacrifice)
 * [Sam & Max Save the World (done)] (Sam-and-Max-Save-the-World)
@@ -234,7 +235,6 @@ Todo:
 * Ishar Compilation
 * Pro Pinball Timeshock
 * Quest for Glory 1-5
-* [S2: Silent Storm Gold Edition] (S2-Silent-Storm-Gold-Edition)
 * Snapshot
 * Space Colony HD
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
