@@ -4,3 +4,5 @@
     - Shortcuts:
         * Manual	["Manual.pdf" ]
         * Urban Chaos	["fallen.exe" ]
+    - No mouse in menus (could be normal?)
+    - Polygon glitches on the characters
