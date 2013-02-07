@@ -13,3 +13,11 @@
         * I don't remember that from my old tests with COG10... Regression in Wine, or fix in COG?
         * http://appdb.winehq.org/objectManager.php?sClass=version&iId=22375 suggest adding parameters "-No3d -doublebuffer -fullscreen"
             - Maybe "-No3d -doublebuffer" is a good start
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Arcanum/
+    - Shortcuts:
+        * Arcanum Of Steamworks and Magick Obscura	["Arcanum.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
+
