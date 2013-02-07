@@ -23,3 +23,5 @@
         * Editor	["bin/FC2Editor.exe" ]
         * Benchmark	["bin/FC2BenchmarkTool.exe" ]
         * Dedicated Server	["bin/FC2ServerLauncher.exe" ]
+    - Tested with 1.4.1
+        * Same crash as non-GOG script
