@@ -18,7 +18,7 @@ Les logiciels suivants seront également installés : Polices de base, Paquet r
         - Server Command Table	[Server_Command_Table.pdf]
         - Using the FarCry dedicated server [Using the FarCry dedicated server.rtf]
 * PlayOnLinux 4.1.10-dev
-    - Tested with Wine 1.3.36
+    - Tested with Wine 1.4.1
     - Install path GOG Games/Far Cry/
     - Shortcuts:
         * Far Cry	["Bin32/FarCry.exe" ]
