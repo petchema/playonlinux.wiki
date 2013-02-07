@@ -19,3 +19,15 @@
         * Shortcut:
             * HoMM3 HD	["HD3_Launcher.exe" ]
         * Launcher exitcode != 0
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.5.16
+    - Install path GOG Games/Heroes of Might and Magic 3 Complete/
+    - Shortcuts:
+        * Heroes of Might and Magic 3 Complete	["Heroes3.exe" ]
+        * Readme	["README.TXT" ]
+        * Manual	["Heroes3_Manual.pdf" ]
+        * Manual Armageddon's Blade	["Heroes3_AB_Manual.pdf" ]
+        * Manual The Shadow of Death	["Heroes3_SoD_Manual.pdf" ]
+        * Tutorial	["Heroes3_Tutorial.pdf" ]
+        * Heroes 3 Campaign Editor	["h3ccmped.exe" ]
+        * Heroes 3 Map Editor	["h3maped.exe" ]
