@@ -8,3 +8,11 @@
         * Reference Card	["reference card.pdf" ]
         * Splinter Cell	["system/SplinterCell.exe" ]
     - According to several tests on the AppDB, it doesn't work well in fullscreen, and needs virtual desktop
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Splinter Cell/
+    - Shortcuts:
+        * Tom Clancy's Splinter Cell	["system/SplinterCell.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["Manual.pdf" ]
+        * Reference Card	["reference card.pdf" ]
