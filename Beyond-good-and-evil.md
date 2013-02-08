@@ -12,7 +12,7 @@
 this can be fixed by selecting "Built-in Output" in SettingsApplication.exe sound tab. 
         * Then you get desync/delayed/cropped sounds... Giving up for now
 * PlayOnLinux 4.1.10-dev
-    - Tested with Wine 1.5.5
+    - Tested with Wine 1.5.5, 1.5.23
     - error message about sdbinst
     - Install path GOG Games/Beyond Good and Evil/
     - Shortcuts:
@@ -20,3 +20,4 @@ this can be fixed by selecting "Built-in Output" in SettingsApplication.exe soun
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
         * Beyond Good and Evil Settings	["SettingsApplication.exe" ]
+    - Same issues with sound, no change
