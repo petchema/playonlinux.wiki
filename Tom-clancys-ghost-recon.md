@@ -8,3 +8,10 @@
         * Manual                   [GR manual.pdf]
         * Readme                   [GR ReadMe.txt]
     - Directory Program Files\GOG.com\Tom Clancy�s Ghost Recon   grr
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.5.2
+    - Install path GOG Games/Ghost Recon/
+    - Shortcuts:
+        * Tom Clancy's Ghost Recon	["GhostRecon.exe" ]
+        * Readme	["ReadMe.txt" ]
+        * Manual	["manual.pdf" ]
