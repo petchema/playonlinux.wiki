@@ -11,4 +11,12 @@
         * According to Crossover (http://www.codeweavers.com/compatibility/browse/name/?app_id=3753;tips=1)
 this can be fixed by selecting "Built-in Output" in SettingsApplication.exe sound tab. 
         * Then you get desync/delayed/cropped sounds... Giving up for now
-
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.5.5
+    - error message about sdbinst
+    - Install path GOG Games/Beyond Good and Evil/
+    - Shortcuts:
+        * Beyond Good and Evil	["BGE.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["manual.pdf" ]
+        * Beyond Good and Evil Settings	["SettingsApplication.exe" ]
