@@ -7,3 +7,12 @@
         * Readme	["Readme.txt" ]
         * Setup	["MM8Setup.Exe" ]
         * Might and Magic VIII - Day of the Destroyer	["MM8.exe" ]
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Might and Magic VIII - Day of the Destroyer/
+    - Shortcuts:
+        * Might and Magic VIII - Day of the Destroyer	["MM8.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["MANUAL.PDF" ]
+        * Reference Card	["Reference_card.PDF" ]
+        * Setup	["MM8Setup.Exe" ]
