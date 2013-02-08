@@ -16,3 +16,6 @@
         * Manual	["MANUAL.PDF" ]
         * Reference Card	["Reference_card.PDF" ]
         * Setup	["MM8Setup.Exe" ]
+    - unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z
+        * Implemented in Wine 1.5.8
+        * So the published script was broken? Oops
