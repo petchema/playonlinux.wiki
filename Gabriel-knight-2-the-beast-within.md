@@ -22,3 +22,51 @@ dosboxGK2.conf:
     cd \
     SIERRA.EXE .\resource.cfg 
     exit
+
+* PlayOnLinux 4.1.10-dev
+    - Tested with 1.4-dos_support_0.6
+    - Install path GOG Games/Gabriel Knight 2 - The Beast Within/
+    - Shortcuts:
+        * Gabriel Knight 2 - The Beast Within	["DOSBOX/DOSBox.exe" -conf "..\dosboxGK2.conf" -conf "..\dosboxGK2_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGGABRIELKNIGHT2]
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
+
+dosboxGK2.conf:
+
+    [dosbox]
+    memsize=8
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=max
+    [mixer]
+    rate=22050
+    blocksize=2048
+    prebuffer=40
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=7
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=22050
+    [gus]
+    gus=false
+
+dosboxGK2_single.conf:
+
+    [IPX]
+    Enable=0
+    Connection=0
+    ipx=false
+    [autoexec]
+    @ECHO OFF
+    mount C ".."
+    c:
+    cls
+    sierra .\resource.cfg
+    exit
