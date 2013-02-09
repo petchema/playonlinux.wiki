@@ -18,3 +18,6 @@
         * Map	["MAP.PDF" ]
         * Reference Card	["Reference_card.PDF" ]
         * Options	["MM7Setup.exe" ]
+    - Unhandled exception: unimplemented function msvcp90.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z
+        * Damn, I did the same mistake as with M&M8 :(
+        * Fixed in Wine 1.5.8
