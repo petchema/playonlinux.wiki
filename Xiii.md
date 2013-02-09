@@ -18,3 +18,10 @@
         - XIII    [system\xiii.exe]
         - Manual  [Support\English\Manual.pdf]
         - Readme  [Support\English\Readme.doc]
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.5.0
+    - Install path GOG Games/XIII/
+    - Shortcuts:
+        * XIII	["system/XIII.exe" ]
+        * Readme	["Readme.doc" ]
+        * Manual	["Manual.pdf" ]
