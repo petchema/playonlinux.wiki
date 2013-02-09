@@ -16,4 +16,24 @@ From my understanding:
         * Customer Support                     [Customer_support.htm]
         * Manual                               [Manual.pdf]
         * Readme                               [README.txt]
+* PlayOnLinux 4.1.10-dev
+    - Tested with 1.4-dos_support_0.6
+    - Install path GOG Games/Gabriel Knight - Sins of the Fathers/
+    - Shortcuts:
+        * Gabriel Knight - Sins of the Fathers	["DOSBOX/DOSBox.exe" -conf "..\dosboxGK.conf" -conf "..\dosboxGK_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGGABRIELKNIGHT1]
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
 
+dosboxGK.conf:
+
+[dosbox]
+memsize=8
+[cpu]
+core=auto
+cputype=auto
+cycles=max
+[mixer]
+rate=22050
+blocksize=2048
+prebuffer=40
