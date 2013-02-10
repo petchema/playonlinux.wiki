@@ -8,3 +8,8 @@
         * Moto Racer [MotoRacer.exe]
         * FAQ        [faq_uk.txt]
         * Readme     [readme.txt]
+
+* TODO: test Wine General troubleshooting trick
+
+    [HKCU\Software\Wine\X11 Driver] 
+    ScreenDepth=16
