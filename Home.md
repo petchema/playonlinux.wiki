@@ -16,6 +16,7 @@ Useful links:
 
 * [Inno Setup command line parameters] (http://unattended.sourceforge.net/InnoSetup_Switches_ExitCodes.html)
 * [Wine FAQ] (http://wiki.winehq.org/FAQ)
+* [General Wine Troubleshooting] (http://wine-wiki.org/index.php/General_Wine_Troubleshooting)
 * [Useful registry keys] (http://wiki.winehq.org/UsefulRegistryKeys)
 * [UUID Lookup Table] (http://wiki.winehq.org/LookupUuidTable)
 * [UUID lookup] (https://mikolajapp.appspot.com/uuid/)
