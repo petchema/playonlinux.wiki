@@ -26,4 +26,4 @@
         * Readme	["Readme.doc" ]
         * Manual	["Manual.pdf" ]
     - Tested with Wine 1.4.1, 1.5.8, 1.5.15, 1.5.16, 1.5.20, 1.5.18, 1.5.17
-        * 1.5.18 fixes issues with fogs and smokes (easily testable with "05 Kellownee Lake 03.pro" game save)
+        * 1.5.18 fixes issues with fogs and smokes (easily testable with "05 Kellownee Lake 03.pro" game save http://xiii.opaquit.com/view_savegame.php?savegame=05_03)
