@@ -11,5 +11,5 @@
 
 * TODO: test Wine General troubleshooting trick
 
-    [HKCU\Software\Wine\X11 Driver] 
+    [HKCU\Software\Wine\X11 Driver]
     ScreenDepth=16
