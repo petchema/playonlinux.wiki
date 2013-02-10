@@ -175,6 +175,7 @@ Done:
 * [Ultima Worlds of Adventure 2: Martian Dreams (done)] (Ultima-Worlds-Of-Adventure-2-Martian-Dreams)
 * [Unreal Gold (done)] (Unreal-Gold)
 * [Unreal 2: The Awakening SE (done)] (Unreal-2-The-Awakening-SE)
+* [Urban Chaos (done)] (Urban-Chaos)
 * [Uru: Complete Chronicles (done)] (Uru-Complete-Chronicles)
 * [Wallace & Gromit's Grand Adventures (done)] (Wallace-and-Gromits-Grand-Adventures)
 * [Whispered World, The (done)] (The-Whispered-World)
@@ -239,7 +240,6 @@ Todo:
 * Space Colony HD
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Tomb Raider: The Last Revelation + Chronicles
-* [Urban Chaos] (Urban-Chaos)
 * Wing Commander ®: Privateer ™
 * Zork: Grand Inquisitor
 
