@@ -8,3 +8,5 @@
     - Polygon glitches on the characters
         * Picked all default values (HW accelerated, 1024x768x24bpp display)
         * Does not happen in software rendering, but the geometric approximations of texture mapping are killing
+        * Works better with 1.4.1
+    - Exits when restarting a level
