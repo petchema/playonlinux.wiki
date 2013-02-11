@@ -1,0 +1,20 @@
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.5.23
+    - read access error during installation? Corruption? Try /nogui?
+    - Install path GOG Games/Avernum Series/
+    - Shortcuts:
+        * Avernum	["Avernum/Avernum.exe" ]
+        * Map of Avernum	["Avernum/Mapofavernum.bmp" ]
+        * Avernum 2	["Avernum 2/Avernum 2.exe" ]
+        * Map of Avernum	["Avernum 2/Avernum 2 Map.BMP" ]
+        * Avernum 3	["Avernum 3/Avernum 3.exe" ]
+        * Manual	["Avernum 3/Avernum 3 Manual, Order Form.pdf" ]
+        * Blades of Avernum	["Blades of Avernum/Blades of Avernum.exe" ]
+        * Manual	["Blades of Avernum/Blades of Avernum Manual, Order Form.pdf" ]
+        * Avernum 4	["Avernum 4/Avernum 4.exe" ]
+        * Manual	["Avernum 4/Avernum 4 Instructions.pdf" ]
+        * Avernum 5	["Avernum 5/Avernum 5.exe" ]
+        * Manual	["Avernum 5/Avernum_5_Instructions.pdf" ]
+        * Avernum 6	["Avernum 6/Avernum 6.exe" ]
+        * Manual	["Avernum 6/Avernum 6 Instructions.pdf" ]
+        * Avernum 6 DirectX	["Avernum 6/Avernum 6 DX.exe" ]
