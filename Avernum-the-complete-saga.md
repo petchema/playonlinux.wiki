@@ -1,6 +1,7 @@
 * PlayOnLinux 4.1.10-dev
     - Tested with Wine 1.5.23
     - read access error during installation? Corruption? Try /nogui?
+        * Redownload, not corruption
     - Install path GOG Games/Avernum Series/
     - Shortcuts:
         * Avernum	["Avernum/Avernum.exe" ]
