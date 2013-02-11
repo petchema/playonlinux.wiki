@@ -227,7 +227,7 @@ Won't do:
 
 Todo:
 * 1nsane
-* Avernum: The Complete Saga
+* [Avernum: The Complete Saga] (Avernum-the-Complete-Saga)
 * Cannon Fodder
 * Carmageddon Max Pack
 * Commandos Ammo Pack
