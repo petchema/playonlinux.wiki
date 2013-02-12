@@ -2,6 +2,7 @@
     - Tested with Wine 1.5.23
     - read access error during installation? Corruption? Try /nogui?
         * Redownload, not corruption
+        * Not reproduced... Got a similar problem with another program the same day, must have been something fishy
     - Install path GOG Games/Avernum Series/
     - Shortcuts:
         * Avernum	["Avernum/Avernum.exe" ]
