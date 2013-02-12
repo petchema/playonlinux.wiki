@@ -21,5 +21,5 @@
         * Manual	["Avernum 6/Avernum 6 Instructions.pdf" ]
         * Avernum 6 DirectX	["Avernum 6/Avernum 6 DX.exe" ]
     - Mouse lags on some screens of Avernum 4
-    - Avernum 4 and 5 do not always start reliably (segfault, no sound)
+    - Avernum 4 do not always start reliably (segfault, or no sound)
         * Try to enable "ask about resolution change" as a workaround
