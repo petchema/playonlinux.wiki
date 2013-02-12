@@ -12,6 +12,7 @@ Done:
 * [Arcanum: Of Steamworks and Magick Obscura (done)] (Arcanum)
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
 * [Arx Fatalis (done)] (Arx-Fatalis)
+* [Avernum: The Complete Saga (done)] (Avernum-the-Complete-Saga)
 * [Back to the Future: The Game (done)] (Back-To-The-Future-The-Game)
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
 * [Baldur's Gate 2 Complete (done)] (Baldurs-Gate-2)
@@ -227,7 +228,6 @@ Won't do:
 
 Todo:
 * 1nsane
-* [Avernum: The Complete Saga] (Avernum-the-Complete-Saga)
 * Cannon Fodder
 * Carmageddon Max Pack
 * Commandos Ammo Pack
