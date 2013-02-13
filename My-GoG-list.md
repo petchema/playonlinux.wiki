@@ -239,7 +239,7 @@ Todo:
 * Snapshot
 * Space Colony HD
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
-* Tomb Raider: The Last Revelation + Chronicles
+* [Tomb Raider: The Last Revelation + Chronicles] (Tomb-Raider-The-Last-Revelation-plus-Chronicles)
 * Wing Commander ®: Privateer ™
 * Zork: Grand Inquisitor
 
