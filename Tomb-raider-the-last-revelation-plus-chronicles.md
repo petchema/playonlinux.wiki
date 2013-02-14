@@ -1,5 +1,5 @@
 * PlayOnLinux 4.1.10-dev
-    - Tested with Wine 1.5.23
+    - Tested with Wine 1.4.1
     - Install path Program Files/GOG.com/Tomb Raider 4-5/
     - Shortcuts:
         * Setup	["Tomb Raider 4/tomb4.exe" setup]
@@ -13,3 +13,7 @@
         * Level Convertor	["Editor/tom2pc.exe" ]
         * Manual	["Editor/Manual.pdf" ]
         * Tomb Raider Editor	["Editor/tomb4.exe" ]
+    - Tomb Raider 4:
+        * no voices in intro "video" (von croy speaking)
+        * ADPCM wavs?
+
