@@ -9,3 +9,11 @@
         * "winetricks directx9, winetricks d3dx9_43, winetricks d3dcompiler_43, winetricks --force xact, winetricks --force xact_jun2010" http://www.grimrock.net/forum/viewtopic.php?f=12&t=489&start=20#p12466
         * attempt: d3dx9, xact, d3dx9_43.dll => buitin
             - Works only if "Install DirectX?" has been enabled during installation
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Legend of Grimrock/
+    - Shortcuts:
+        * Legend of Grimrock	["grimrock.exe" ]
+        * Manual	["legend_of_grimrock_manual.pdf" ]
+        * Map	["legend_of_grimrock_map.pdf" ]
+
