@@ -237,6 +237,7 @@ Todo:
 * Ishar Compilation
 * Pro Pinball Timeshock
 * Quest for Glory 1-5
+* Runaway 3: A Twist of Fate
 * Snapshot
 * Space Colony HD
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
