@@ -16,4 +16,4 @@
     - Tomb Raider 4:
         * no voices in intro "video" (Von Croy speaking)
         * ADPCM wavs?
-        * broken lightning http://bugs.winehq.org/show_bug.cgi?id=31260
+        * broken lighting http://bugs.winehq.org/show_bug.cgi?id=31260
