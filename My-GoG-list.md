@@ -204,6 +204,7 @@ Work-In-Progress:
 * [Shadowgrounds (wip)] (Shadowgrounds)
 * [Spellforce Platinum Edition] (Spellforce-Platinum-Edition)
 * [THIEF™ GOLD (wip)] (Thief-Gold)
+* [Tomb Raider: The Last Revelation + Chronicles (wip)] (Tomb-Raider-The-Last-Revelation-plus-Chronicles)
 * [Warlords Battlecry 3 (wip)] (Warlords-Battlecry-3)
 * [XIII (wip)] (XIII)
 
@@ -239,7 +240,6 @@ Todo:
 * Snapshot
 * Space Colony HD
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
-* [Tomb Raider: The Last Revelation + Chronicles] (Tomb-Raider-The-Last-Revelation-plus-Chronicles)
 * Wing Commander ®: Privateer ™
 * Zork: Grand Inquisitor
 
