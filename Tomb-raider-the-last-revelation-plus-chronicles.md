@@ -17,3 +17,4 @@
         * no voices in intro "video" (Von Croy speaking)
         * ADPCM wavs?
         * broken lighting http://bugs.winehq.org/show_bug.cgi?id=31260
+            - Deal breaker, moving to wip
