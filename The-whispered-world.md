@@ -7,3 +7,10 @@
         * The Whispered World	["TWW.exe" ]
     - Some sound stuttering in introduction videos?
         * Does not happen with 1.3.x or 1.4 (lower DDraw performance in late versions?)
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/The Whispered World/
+    - Shortcuts:
+        * The Whispered World	["TWW.exe" ]
+        * Manual	["documents/Manual.pdf" ]
+        * Options	["TWWOptions.exe" ]
