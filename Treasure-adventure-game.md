@@ -23,3 +23,5 @@
         * Treasure Adventure Game	["treasure_adventure_game_1.0.exe" ]
         * Readme	["readme.txt" ]
         * Setup	["setup.exe" ]
+    - The display is about correct in 2X, even if only half of screen estate is used (512x384 in 1024x768, I assume)
+    - Then it crashes few seconds after starting a game
