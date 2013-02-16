@@ -6,3 +6,11 @@
         * Lionheart - Legacy of the Crusader	["Lionheart.exe" ]
     - Mouse pointer leave trails when moved fast enough 
 http://bugs.winehq.org/show_bug.cgi?id=13581
+* PlayOnLinux 4.1.10-dev
+    - Tested with With 1.5.24
+    - Install path GOG Games/Lionheart - Legacy of the Crusader/
+    - Shortcuts:
+        * Lionheart - Legacy of the Crusader	["Lionheart.exe" ]
+        * Readme	["ReadMe.txt" ]
+        * Manual	["MANUAL.PDF" ]
+    - Same mouse trails
