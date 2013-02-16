@@ -16,3 +16,10 @@
         - Multisampling enabled/disabled no change
         - native dxfullsetup no change
         - native devenum no change
+* PlayOnLinux 4.1.10-dev
+    - Tested with 1.5.24
+    - Install path GOG Games/Treasure Adventure Game/
+    - Shortcuts:
+        * Treasure Adventure Game	["treasure_adventure_game_1.0.exe" ]
+        * Readme	["readme.txt" ]
+        * Setup	["setup.exe" ]
