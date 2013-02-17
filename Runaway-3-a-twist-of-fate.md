@@ -22,3 +22,6 @@ ratof.config:
     Height = 1024
     Format = 0
     RefreshRate = 60
+
+* PlayOnLinux 4.1.10-dev (followup)
+    - Segfault on save, arggg
