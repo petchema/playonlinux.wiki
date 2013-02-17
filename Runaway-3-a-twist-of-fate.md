@@ -25,3 +25,4 @@ ratof.config:
 
 * PlayOnLinux 4.1.10-dev (followup)
     - Segfault on save, arggg
+    - Segfault on showing hotspots
