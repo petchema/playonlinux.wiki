@@ -3,3 +3,4 @@
     - Install path GOG Games/Snapshot/
     - Shortcuts:
         * Snapshot	["snapshot.exe" ]
+    - Just after intro "slides", segfaults into glTranslatef
