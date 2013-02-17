@@ -9,6 +9,7 @@
         * devenum package didn't help: fixme:win:EnumDisplayDevicesW ((null),0,0x33e154,0x00000000), stub! fixme:win:EnumDisplayDevicesW (L"\\\\.\\DISPLAY1",0,0x33e2d0,0x00000000), stub!
         * nor did d3dx9 package
         * nor did dxdiag package
+        * maybe it's just my twinview dualscreen setup? (=> weird full resolution?)
         * http://forum.runaway-thegame.com/viewtopic.php?p=25908 => Runaway3_window_mode.zip
         * didn't work well for me, same message then game crash
         * nor did the more recent version from http://sourceforge.net/p/dxwnd/home/Home/ segfaults instead of starting the game
