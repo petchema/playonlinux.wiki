@@ -217,6 +217,7 @@ Broken:
 * [Moto Racer 2 (broken, nocd)] (Moto-Racer-2)
 * [Return to Krondor (broken)] (Return-to-Krondor)
 * [Robin Hood: The Legend of Sherwood (broken)] (Robin-Hood-The-Legend-of-Sherwood)
+* [Snapshot (broken)] (Snapshot)
 * [Soulbringer (broken)] (Soulbringer)
 * [SWAT 3: Tactical Game of the Year Edition (broken)] (Swat-3-tgoty)
 * [Treasure Adventure Game (broken)] (Treasure-Adventure-Game)
@@ -238,7 +239,6 @@ Todo:
 * Pro Pinball Timeshock
 * Quest for Glory 1-5
 * Runaway 3: A Twist of Fate
-* [Snapshot] (Snapshot)
 * Space Colony HD
 * [Tomb Raider 1+2+3] (Tomb-Raider-1-2-3)
 * Wing Commander ®: Privateer ™
