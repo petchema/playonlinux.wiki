@@ -10,8 +10,8 @@
         * nor did d3dx9 package
         * nor did dxdiag package
         * http://forum.runaway-thegame.com/viewtopic.php?p=25908 => Runaway3_window_mode.zip
-        * didn't work well for me
-        * nor did the more recent version from http://sourceforge.net/p/dxwnd/home/Home/
+        * didn't work well for me, same message then game crash
+        * nor did the more recent version from http://sourceforge.net/p/dxwnd/home/Home/ segfaults instead of starting the game
         * Could launch the game by faking config tool work:
 
 ratof.config:
