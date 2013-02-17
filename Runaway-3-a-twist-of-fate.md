@@ -5,3 +5,4 @@
         * Config	["RATOF-Config.exe" ]
         * Manual	["manual.pdf" ]
         * Runaway - A Twist Of Fate	["RATOF.exe" ]
+    - "screen adapter not configured", and none to select from in the configuration tool
