@@ -6,12 +6,7 @@
         * Manual	["manual.pdf" ]
         * Runaway - A Twist Of Fate	["RATOF.exe" ]
     - "The screen adapter for running Runaway: A Twist of Fate was not set up.", and none to select from in the configuration tool
-        * devenum package didn't help
-
-    fixme:win:EnumDisplayDevicesW ((null),0,0x33e154,0x00000000), stub!
-    fixme:win:EnumDisplayDevicesW (L"\\\\.\\DISPLAY1",0,0x33e2d0,0x00000000), stub!
-    fixme:win:EnumDisplayDevicesW (L"\\\\.\\DISPLAY1",1,0x33e2d0,0x00000000), stub!
-
+        * devenum package didn't help: fixme:win:EnumDisplayDevicesW ((null),0,0x33e154,0x00000000), stub! fixme:win:EnumDisplayDevicesW (L"\\\\.\\DISPLAY1",0,0x33e2d0,0x00000000), stub!
         * http://forum.runaway-thegame.com/viewtopic.php?p=25908 => Runaway3_window_mode.zip
         * didn't work well for me
         * nor did the more recent version from http://sourceforge.net/p/dxwnd/home/Home/
