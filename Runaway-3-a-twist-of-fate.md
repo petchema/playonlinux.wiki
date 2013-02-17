@@ -5,4 +5,5 @@
         * Config	["RATOF-Config.exe" ]
         * Manual	["manual.pdf" ]
         * Runaway - A Twist Of Fate	["RATOF.exe" ]
-    - "screen adapter not configured", and none to select from in the configuration tool
+    - "The screen adapter for running Runaway: A Twist of Fate was not set up.", and none to select from in the configuration tool
+        * http://forum.runaway-thegame.com/viewtopic.php?p=25908 => Runaway3_window_mode.zip
