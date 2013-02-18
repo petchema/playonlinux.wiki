@@ -30,4 +30,7 @@ ratof.config:
     - Configuration tool still doesn't detect any adaptor
     - But game starts!
     - Black rectangle behind mouse pointer, texts; Can see text typed in menus (black on black?)
+        * All fixed by adding d3dx9 package
     - Resolution not restored on exit
+        * workaround: add xrandr -s 0 at the end of shortcut
+
