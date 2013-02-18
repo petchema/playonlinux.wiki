@@ -32,6 +32,7 @@ ratof.config:
     - Black rectangle behind mouse pointer, texts; Can see text typed in menus (black on black?)
         * All fixed by adding d3dx9 package
         * No more segfaults so far
+        * Should check with d3dx9_36 only
     - Resolution not restored on exit
         * workaround: add xrandr -s 0 at the end of shortcut
         * exitcode != 0 ?
