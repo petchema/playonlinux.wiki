@@ -26,3 +26,8 @@ ratof.config:
 * PlayOnLinux 4.1.10-dev (followup)
     - Segfault on save, arggg
     - Segfault on showing hotspots
+* PlayOnLinux 4.1.10-dev on workstation (single screen)
+    - Configuration tool still doesn't detect any adaptor
+    - But game starts!
+    - Black rectangle behind mouse pointer, texts; Can see text typed in menus (black on black?)
+    - Resolution not restored on exit
