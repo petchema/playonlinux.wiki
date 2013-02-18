@@ -29,6 +29,7 @@ ratof.config:
 * PlayOnLinux 4.1.10-dev on workstation (single screen)
     - Configuration tool still doesn't detect any adaptor
     - But game starts!
+        * Don't even need a ratof.config file
     - Black rectangle behind mouse pointer, texts; Can see text typed in menus (black on black?)
         * All fixed by adding d3dx9 package
         * No more segfaults so far
