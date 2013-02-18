@@ -230,6 +230,7 @@ Won't do:
 
 Todo:
 * 1nsane
+* Alien Shooter + Expansions
 * Cannon Fodder
 * Carmageddon Max Pack
 * Commandos Ammo Pack
