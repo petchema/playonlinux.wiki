@@ -47,3 +47,14 @@ dosboxBIO_settings.conf:
     cls
     INSTALL.EXE
     exit
+
+* PlayOnLinux 4.1.10-dev
+    - Tested with Wine 1.4-dos_support_0.6
+    - Install path GOG Games/Bioforge/
+    - Shortcuts:
+        * Bioforge	["DOSBOX/DOSBox.exe" -conf "..\dosboxBIO.conf" -conf "..\dosboxBIO_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGBIOFORGE]
+        * Settings	["DOSBOX/DOSBox.exe" -conf "..\dosboxBIO.conf" -conf "..\dosboxBIO_settings.conf" -noconsole -c exit]
+        * Manual	["BioForge - Manual.pdf" ]
+        * Field Personnel File	["BioForge - Field Personnel File.pdf" ]
+        * Reference Card	["BioForge - Reference Card.pdf" ]
