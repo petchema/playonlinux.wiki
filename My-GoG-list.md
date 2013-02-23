@@ -112,7 +112,7 @@ Done:
 * [Perimeter (done)] (Perimeter)
 * [Pharaoh + Cleopatra (done)] (Pharaoh-plus-Cleopatra)
 * [Pirates! Gold Plus (done)] (Pirates-Gold-Plus)
-* [Planescape: Torment (done)] (Planetscape-Torment)
+* [Planescape: Torment (done)] (Planescape-Torment)
 * [Populous™ 2: Trials of the Olympian Gods (done)] (Populous-2)
 * [POSTAL 2 Complete (done)] (Postal-2-Complete)
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
