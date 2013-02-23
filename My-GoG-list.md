@@ -158,7 +158,7 @@
 * [Riven: The Sequel to Myst (done)] (Riven)
 * [Robin Hood: The Legend of Sherwood (broken)] (Robin-Hood-The-Legend-of-Sherwood)
 * [RollerCoaster Tycoon 2: Triple Thrill Pack (done)] (Rollercoaster-Tycoon-2-Triple-Thrill-Pack)
-* [Runaway 3: A Twist of Fate (wip)] (Runaway-3-A-Twist-Of-Fate)
+* [Runaway 3: A Twist of Fate (done)] (Runaway-3-A-Twist-Of-Fate)
 * [Runaway: A Road Adventure (done)] (Runaway-A-Road-Adventure)
 * [S2: Silent Storm Gold Edition (done)] (S2-Silent-Storm-Gold-Edition)
 * [Sacred Gold (done)] (Sacred-Gold)
