@@ -144,7 +144,7 @@
 * [POSTAL 2 Complete (done)] (Postal-2-Complete)
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * [Pro Pinball Big Race USA (wip)] (Pro-Pinball-Big-Race-USA)
-* [Pro Pinball Timeshock (wip)] (Pro-Pinball-Timeshock)
+* [Pro Pinball Timeshock (done)] (Pro-Pinball-Timeshock)
 * [Psychonauts (done)] (Psychonauts)
 * [Puddle (done)] (Puddle)
 * Quest for Glory 1-5 (new)
