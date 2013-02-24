@@ -5,7 +5,7 @@
 * [Age of Wonders 2: The Wizard's Throne (done)] (Age-of-Wonders-2-The-Wizards-Throne)
 * [Age of Wonders: Shadow Magic (done)] (Age-of-Wonders-3-Shadow-Magic)
 * [Alien Breed + Tower Assault (done)] (Alien-Breed-Tower-Assault)
-* Alien Shooter + Expansions (new)
+* [Alien Shooter + Expansions (wip)] (Alien-Shooter-plus-Expansions)
 * [Alone in the Dark 1+2+3 (done)] (Alone-In-The-Dark-1)
 * [Alone in the Dark 1+2+3 (done)] (Alone-In-The-Dark-2)
 * [Alone in the Dark 1+2+3 (done)] (Alone-In-The-Dark-3)
