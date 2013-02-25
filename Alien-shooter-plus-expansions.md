@@ -5,7 +5,7 @@
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
         * Alien Shooter and Expansions	["AlienShooter.exe" ]
-    - Silent crash on death (or even randomly, explosions,... ?) http://bugs.winehq.org/show_bug.cgi?id=30927
+    - Silent crash on death (or even randomly, explosions,...) http://bugs.winehq.org/show_bug.cgi?id=30927
 
 warn+all trace:
 
