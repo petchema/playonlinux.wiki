@@ -7,4 +7,5 @@
         * Commandos - Behind Enemy Lines	["comandos.exe" ]
         * Dedicated Server	["coman_mp/mpserver.exe" ]
         * Commandos - Beyond The Call Of Duty	["coman_mp/coman_mp.exe" ]
-    - Cannot "view" tutorial missions, not sure it's Wine related
+    - Cannot view video tutorials
+        * http://bugs.winehq.org/show_bug.cgi?id=26262
