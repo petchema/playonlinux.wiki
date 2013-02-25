@@ -9,3 +9,5 @@
         * Commandos - Beyond The Call Of Duty	["coman_mp/coman_mp.exe" ]
     - Cannot view video tutorials
         * http://bugs.winehq.org/show_bug.cgi?id=26262
+        * Tried installing components wmp9, wmp9codecs, ffdshow, devenum, quartz, no go
+        * Tried converting videos to mpeg4/mp3 with ffmpeg -i source target, but no change
