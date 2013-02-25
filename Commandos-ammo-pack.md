@@ -1,0 +1,9 @@
+* PlayOnLinux 4.1.10-dev
+    - Tested with 1.5.24
+    - Install path Program Files/GOG.com/Commandos Ammo Pack/
+    - Shortcuts:
+        * Manual	["Manual.pdf" ]
+        * Manual Addon	["coman_mp/Manual.pdf" ]
+        * Commandos - Behind Enemy Lines	["comandos.exe" ]
+        * Dedicated Server	["coman_mp/mpserver.exe" ]
+        * Commandos - Beyond The Call Of Duty	["coman_mp/coman_mp.exe" ]
