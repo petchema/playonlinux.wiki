@@ -36,7 +36,7 @@
 * [Chessmaster® 9000 (broken)] (Chessmaster-9000)
 * [Chronicles of Riddick: Assault on Dark Athena, The (done)] (Chronicles-Of-Riddick-Assault-On-Dark-Athena)
 * [Commandos 2+3 (done)] (Commandos-2-3)
-* Commandos Ammo Pack (new)
+* [Commandos Ammo Pack (wip)] (Commandos-Ammo-Pack)
 * [Conflict: Desert Storm (done)] (Conflict-Desert-Storm)
 * [Creatures Exodus (wip)] (Creatures-Exodus)
 * [Crusader: No Regret™ (done)] (Crusader-No-Regret)
