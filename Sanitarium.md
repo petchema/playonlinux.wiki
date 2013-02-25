@@ -20,4 +20,8 @@
     * Force compatibility to win9x to avoid a warning
   
 * Also read one could call sntrm.exe -w for windowed mode
-
+* PlayOnLinux 4.1.10-dev
+    - 1.4.1: Lockup when reaching top of stairs
+    - 1.5.0: Crashes when statue "lights up"
+    - 1.5.3: Crashes when reaching top of stairs
+    - 1.5.4, 1.5.5, 1.5.10, 1.5.15, 1.5.20, 1.5.24: seems ok
