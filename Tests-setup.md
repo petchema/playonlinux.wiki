@@ -13,7 +13,7 @@ Alternate test setup:
     * CPU Intel E8600 3.33GHz 
     * 4GB RAM
     * ATI Radeon HD 3450 (RV620), 256MB
-    * Linux Mint 14
+    * Linux Mint 14 Cinnamon
     * Default driver Gallium 3D
         - Neverwinter Nights: Ok (light tests)
         - League of Legends: display crash during _installation_ (no display updates, no control but mouse pointer movement, screen reset every 10s or so)
