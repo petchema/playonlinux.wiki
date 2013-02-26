@@ -12,3 +12,4 @@
         * Tried installing components wmp9, wmp9codecs, ffdshow, devenum, quartz, no go
         * Tried converting videos to mpeg4/mp3 with ffmpeg -i source target, but no change
         * + amstream component: audio + black screen for intro video. Game does no longer start after that
+        * worked by converting videos to mpeg2/mp3 using ffmpeg!
