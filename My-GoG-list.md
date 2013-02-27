@@ -236,4 +236,4 @@
 * [Worlds of Ultima: The Savage Empire (done)] (Worlds-Of-Ultima-The-Savage-Empire)
 * [XIII (wip)] (XIII)
 * [Zeus + Poseidon (Acropolis) (done)] (Zeus-and-Poseidon-Acropolis)
-* Zork: Grand Inquisitor (new)
+* [Zork: Grand Inquisitor (wip)] (Zork-Grand-Inquisitor)
