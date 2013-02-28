@@ -39,22 +39,20 @@ dosbox_duke_single.conf:
     mount C ".."
     c:
     cls
-    ECHO ESC[42;1m<C9><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD>
-    <CD>ͻ
-    ECHO <BA> ------------------------------------------ <BA>
-    ECHO <BA> Duke Nukem Pack                            <BA>
-    ECHO <BA> ------------------------------------------ <BA>
-    ECHO <BA>  1) Duke Nukem Ep.1: Sharpnel City         <BA>
-    ECHO <BA>  2) Duke Nukem Ep.2: Mission: Moonbase     <BA>
-    ECHO <BA>  3) Duke Nukem Ep.3: Trapped in the Future <BA>
-    ECHO <BA>                                            <BA>
-    ECHO <BA>  4) Duke Nukem 2                           <BA>
-    ECHO <BA> ------------------------------------------ <BA>
-    ECHO <BA>  5) exit program                           <BA>
-    ECHO <BA> ------------------------------------------ <BA>
-    ECHO <C8><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD>
-<CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD><CD>ͼESC[0m
-    
+    ECHO [42;1mÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»
+    ECHO º ------------------------------------------ º
+    ECHO º Duke Nukem Pack                            º
+    ECHO º ------------------------------------------ º
+    ECHO º  1) Duke Nukem Ep.1: Sharpnel City         º
+    ECHO º  2) Duke Nukem Ep.2: Mission: Moonbase     º
+    ECHO º  3) Duke Nukem Ep.3: Trapped in the Future º
+    ECHO º                                            º
+    ECHO º  4) Duke Nukem 2                           º
+    ECHO º ------------------------------------------ º
+    ECHO º  5) exit program                           º
+    ECHO º ------------------------------------------ º
+    ECHO ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼[0m
+  
     choice /c12345 /s Which game do you want to run? [1-5]: /n 
     if errorlevel 5 goto exit
     if errorlevel 4 goto dn2
