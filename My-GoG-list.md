@@ -31,7 +31,7 @@
 * [Broken Sword 3: The Sleeping Dragon (done)] (Broken-Sword-3)
 * [Broken Sword 4: The Angel of Death (Secrets of the Ark) (done)] (Broken-Sword-4)
 * [Broken Sword: Director's Cut + The Original Game (done)] (Broken-Sword-1-Directors-Cut)
-* [Cannon Fodder (wip)] (Cannon-Fodder)
+* [Cannon Fodder (done)] (Cannon-Fodder)
 * Carmageddon Max Pack (new)
 * [Chessmaster® 9000 (broken)] (Chessmaster-9000)
 * [Chronicles of Riddick: Assault on Dark Athena, The (done)] (Chronicles-Of-Riddick-Assault-On-Dark-Athena)
