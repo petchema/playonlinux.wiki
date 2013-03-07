@@ -1,5 +1,5 @@
 (Generated page, do not edit)
-* 1nsane (new)
+* [1nsane (wip)] (1nsane)
 * [Advent Rising (done)] (Advent-Rising)
 * [Age of Wonders (done)] (Age-of-Wonders)
 * [Age of Wonders 2: The Wizard's Throne (done)] (Age-of-Wonders-2-The-Wizards-Throne)
