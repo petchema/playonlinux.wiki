@@ -95,7 +95,7 @@
 * [In Cold Blood (done)] (In-Cold-Blood)
 * [Incoming + Incoming Forces (done)] (Incoming-Incoming-Forces)
 * [Incredible Machine Mega Pack, The  (done)] (The-Incredible-Machine-Mega-Pack)
-* [Incredipede (wip)] (Incredipede)
+* [Incredipede (done)] (Incredipede)
 * [Interstate '76 Arsenal, The  (done)] (The-Interstate-76-Arsenal)
 * [Iron Storm (done)] (Iron-Storm)
 * Ishar Compilation (new)
