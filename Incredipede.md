@@ -5,6 +5,7 @@
         * Incredipede	["Incredipede.exe" ]
     - Does not detect any hardware acceleration and runs in software mode
         * Tried installing VideoDriver, dxfullsetup, no change
+        * Don't even know how to silent it
     - Sometimes menu after level completion is not responsive, have to quit the game
         * At least it remembers the level has been completed so you don't have to redo it
         * In fact it's just that there's a huge lag (software rendering?) you eventually get control back
