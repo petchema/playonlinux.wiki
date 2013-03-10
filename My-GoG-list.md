@@ -190,6 +190,7 @@
 * [Star Wolves (done)] (Star-Wolves)
 * [Still Life (done)] (Still-Life)
 * [Stonekeep (done)] (Stonekeep)
+* [Stronghold HD (wip)] (Stronghold-Hd)
 * [SWAT 3: Tactical Game of the Year Edition (broken)] (Swat-3-tgoty)
 * [Syberia (done)] (Syberia)
 * [Syberia 2 (done)] (Syberia-2)
