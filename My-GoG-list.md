@@ -231,7 +231,7 @@
 * [Wing Commander™ 1+2 (done)] (Wing-Commander-1-2)
 * [Wing Commander™ 3 Heart of the Tiger™ (done)] (Wing-Commander-3-Heart-of-the-Tiger)
 * [Wing Commander™ 4: The Price of Freedom (broken)] (Wing-Commander-4)
-* Wing Commander ®: Privateer ™ (new)
+* [Wing Commander ®: Privateer ™ (wip)] (Wing-Commander-Privateer)
 * [Witcher 2: Assassins Of Kings, The (broken)] (The-Witcher-2)
 * [Witcher: Enhanced Edition, The  (done)] (The-Witcher-Enhanced-Edition-Directors-Cut)
 * [Worlds of Ultima: The Savage Empire (done)] (Worlds-Of-Ultima-The-Savage-Empire)
