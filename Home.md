@@ -33,6 +33,7 @@ Useful links:
 * [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
 * VOGONS (very old games on new systems) forums: http://vogons.zetafleet.com/
 
+* [GOG API Documentation] (https://sites.google.com/site/gogdownloader/GOG%20API%20Documentation.pdf)
 * http://www.gog.com/en/mix/games_with_a_gnulinux_port
 * http://www.gog.com/en/forum/general/gog_games_that_are_working_fine_with_linux_wine
 * http://www.dosbox.com/wiki/GOG_games_that_use_DOSBox
