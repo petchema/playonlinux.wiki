@@ -16,3 +16,88 @@
         * Start CLIENT game	["DOSBOX/dosbox.exe" -conf dosboxCARSPLAT_client.conf -noconsole]
         * Graphic mode setup	["Graphic mode setup.exe" GOGCARMAGEDDONSPLAT]
         * Carmageddon Splat Pack	["DOSBOX/dosbox.exe" -conf dosboxCARSPLAT.conf -noconsole -c "exit"]
+
+dosboxCARMA.conf:
+
+    [dosbox]
+    memsize=63
+    [cpu]
+    core=dynamic
+    cputype=auto
+    cycles=max
+    [mixer]
+    rate=44100
+    blocksize=1024
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=44100
+    [glide]
+    glide=false
+    grport=600
+    lfb=full
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @echo off
+    mount c . -freesize 100000
+    imgmount d ".\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    cls
+    voodo2c.exe -novoodoo
+    exit
+
+dosboxCARMA_client.conf:
+
+    same as dosboxCARMA.conf, but
+    [autoexec]
+    @echo off
+    mount c . -freesize 100000
+    imgmount d ".\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    @echo To connect to host, you must know it's IP address. Type CONNSOFT IP_ADDRESS, and hit ENTER.
+    @echo i.e. CONNSOFT 123.11.12.13
+
+dosboxCARMA_server.conf:
+
+    same as dosboxCARMA.conf, but
+    [autoexec]
+    @echo off
+    IPXNET STARTSERVER
+    mount c . -freesize 100000
+    imgmount d ".\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    cls
+    voodo2c.exe -novoodoo
+    exit
+
+dosboxCARMA3dfx.conf:
+
+dosboxCARMA3dfx_client.conf:
+
+dosboxCARMA3dfx_server:
+
+dosboxCARSPLAT.conf:
+
+dosboxCARSPLAT_client.conf:
+
+dosboxCARSPLAT_server.conf:
+
+dosboxCARSPLAT3dfx.conf:
+
+dosboxCARSPLAT3dfx_client.conf:
+
+dosboxCARSPLAT3dfx_server.conf:
+
