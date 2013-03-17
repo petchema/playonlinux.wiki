@@ -131,13 +131,86 @@ dosboxCARMA3dfx_server:
 
 dosboxCARSPLAT.conf:
 
+    same as dosboxCARMA.conf but
+    [autoexec]
+    @echo off
+    mount c . -freesize 100000
+    imgmount d ".\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    c:
+    cls
+    cd CARSPLAT
+    voodo2c.exe -novoodoo
+    exit
+
 dosboxCARSPLAT_client.conf:
+
+    same as dosboxCARSPLAT.conf but
+    [autoexec]
+    @echo off
+    mount c . -freesize 100000
+    imgmount d ".\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    c:
+    cls
+    cd CARSPLAT
+    @echo To connect to host, you must know it's IP address. Type CONNSOFT IP_ADDRESS, and hit ENTER.
+    @echo i.e. CONNSOFT 123.11.12.13
 
 dosboxCARSPLAT_server.conf:
 
+    same as dosboxCARSPLAT.conf but
+    [autoexec]
+    @echo off
+    IPXNET STARTSERVER
+    mount c . -freesize 100000
+    imgmount d ".\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    c:
+    cls
+    cd CARSPLAT
+    voodo2c.exe -novoodoo
+    exit
+
 dosboxCARSPLAT3dfx.conf:
+
+    same as dosboxCARSPLAT.conf but
+    [sdl]
+    fullscreen=false
+    [glide]
+    glide=true
+    grport=600
+    lfb=full
+    [autoexec]
+    @echo off
+    mount c . -freesize 100000
+    imgmount d ".\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    c:
+    cls
+    cd CARSPLAT
+    VOODO2C.EXE -vrush
+    exit
 
 dosboxCARSPLAT3dfx_client.conf:
 
+    same as dosboxCARSPLAT3dfx.conf but
+    [autoexec]
+    @echo off
+    mount c . -freesize 100000
+    imgmount d ".\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    c:
+    cls
+    cd CARSPLAT
+    @echo To connect to host, you must know it's IP address. Type CONNECT IP_ADDRESS, and hit ENTER.
+    @echo i.e. CONNECT 123.11.12.13
+
 dosboxCARSPLAT3dfx_server.conf:
 
+    same as dosboxCARSPLAT3dfx.conf but
+    [autoexec]
+    @echo off
+    IPXNET STARTSERVER
+    mount c . -freesize 100000
+    imgmount d ".\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    c:
+    cls
+    cd CARSPLAT
+    VOODO2C.EXE -vrush
+    exit
