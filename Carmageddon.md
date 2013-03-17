@@ -16,6 +16,7 @@
         * Start CLIENT game	["DOSBOX/dosbox.exe" -conf dosboxCARSPLAT_client.conf -noconsole]
         * Graphic mode setup	["Graphic mode setup.exe" GOGCARMAGEDDONSPLAT]
         * Carmageddon Splat Pack	["DOSBOX/dosbox.exe" -conf dosboxCARSPLAT.conf -noconsole -c "exit"]
+    - Too slow without 3DFX support
 
 dosboxCARMA.conf:
 
