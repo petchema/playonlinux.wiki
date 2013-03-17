@@ -85,9 +85,49 @@ dosboxCARMA_server.conf:
 
 dosboxCARMA3dfx.conf:
 
+    same as dosboxCARMA.conf, but
+    [sdl]
+    fullscreen=false
+    [glide]
+    glide=true
+    grport=600
+    lfb=full
+    [autoexec]
+    @echo off
+    mount c . -freesize 100000
+    imgmount d ".\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    cls
+    voodo2c.exe -vrush
+    exit
+
 dosboxCARMA3dfx_client.conf:
 
+    same as dosboxCARMA3dfx.conf but
+    [autoexec]
+    @echo off
+    mount c . -freesize 100000
+    imgmount d ".\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    cls
+    @echo To connect to host, you must know it's IP address. Type CONNECT IP_ADDRESS, and hit ENTER.
+    @echo i.e. CONNECT 123.11.12.13
+
 dosboxCARMA3dfx_server:
+
+    same as dosboxCARMA3dfx.conf but
+    [autoexec]
+    @echo off
+    IPXNET STARTSERVER
+    mount c . -freesize 100000
+    imgmount d ".\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    cls
+    voodo2c.exe -vrush
+    exit
 
 dosboxCARSPLAT.conf:
 
