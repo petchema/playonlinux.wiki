@@ -17,6 +17,8 @@
         * Graphic mode setup	["Graphic mode setup.exe" GOGCARMAGEDDONSPLAT]
         * Carmageddon Splat Pack	["DOSBOX/dosbox.exe" -conf dosboxCARSPLAT.conf -noconsole -c "exit"]
     - Too slow without 3DFX support
+        * Not so bad with some tweaks (including frameskip=1)
+    - Sometimes crashes on exit
 
 dosboxCARMA.conf:
 
