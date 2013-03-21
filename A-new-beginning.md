@@ -6,3 +6,6 @@
         * Manual	["Manual.pdf" ]
         * Configuration Tool	["VisionaireConfigurationTool.exe" ]
     - The configuration tool needs .NET 4.0
+        * Seems to work with Mono 2.10
+        * Doesn't want to quit properly, though
+        * Not much interesting settings... Drop it?
