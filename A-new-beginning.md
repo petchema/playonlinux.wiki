@@ -5,3 +5,4 @@
         * A New Beginning	["ANB.exe" ]
         * Manual	["Manual.pdf" ]
         * Configuration Tool	["VisionaireConfigurationTool.exe" ]
+    - The configuration tool needs .NET 4.0
