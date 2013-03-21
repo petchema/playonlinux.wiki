@@ -8,4 +8,5 @@
     - The configuration tool needs .NET 4.0
         * Seems to work with Mono 2.10
         * Doesn't want to quit properly, though
+            - Exists normally with dotnet40 package
         * Not much interesting settings... Drop it?
