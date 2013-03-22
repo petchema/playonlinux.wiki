@@ -10,3 +10,6 @@
         * Doesn't want to quit properly, though
             - Exists normally with dotnet40 package
         * Not much interesting settings... Drop it?
+    - Found out the sound quality to be mediocre (cracks)
+        * Caution about SDL apps http://wiki.winehq.org/Sound
+        * Strangely (since I don't use pulseaudio) it seems to have also improved sound quality...?
