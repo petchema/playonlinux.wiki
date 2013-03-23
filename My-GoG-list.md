@@ -10,7 +10,7 @@
 * [Alone in the Dark 1+2+3 (done)] (Alone-In-The-Dark-2)
 * [Alone in the Dark 1+2+3 (done)] (Alone-In-The-Dark-3)
 * [Anachronox (done)] (Anachronox)
-* [A New Beginning - Final Cut (wip)] (A-New-Beginning)
+* [A New Beginning - Final Cut (done)] (A-New-Beginning)
 * [Another World: 15th Anniversary Edition (done)] (Another-World-15th-Anniversary-Edition)
 * [Arcanum: Of Steamworks and Magick Obscura (done)] (Arcanum)
 * [ArmA: Cold War Assault (done)] (Arma-Cold-War-Assault)
