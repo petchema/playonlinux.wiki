@@ -46,3 +46,5 @@ Useful links:
 * [Steam games on Linux] (http://www.steamgamesonlinux.com/)
 
 * [UNIX Toolbox] (http://cb.vu/unixtoolbox.xhtml)
+
+* [Desktop Menu Category Registry] (http://standards.freedesktop.org/menu-spec/menu-spec-1.0.html#category-registry)
