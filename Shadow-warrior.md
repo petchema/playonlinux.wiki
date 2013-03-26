@@ -125,3 +125,181 @@ dosbox_swarrior_settingsTD.conf:
     setup.exe
     exit
 
+dosbox_swarrior_client.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @echo off
+    cls
+    mount C ..
+    c:
+    imgmount d ".\GAME.DAT" -t iso
+    cls
+    IPXNET CONNECT 127.0.0.1
+    cls
+    @ECHO ESC[40;1m
+    @ECHO  ----------------------------
+    @ECHO  Shadow Warrior Complete Pack
+    @ECHO  ----------------------------
+    @ECHO     *MULTIPLAYER - CLIENT*  
+    @ECHO on
+    @ECHO off
+    @ECHO  1) Shadow Warrior       
+    @ECHO  2) Twin Dragon          
+    @ECHO  3) Wanton Destruction   
+    @ECHO on
+    @ECHO off
+    @ECHO  ----------------------------
+    @ECHO  4) exit program             
+    @ECHO  ----------------------------
+    @ECHO ESC[0m
+    @ECHO on 
+    @choice /c1234 /s Which game do you want to run? [1-4]: /n
+    if errorlevel 4 goto exit
+    if errorlevel 3 goto wanton
+    if errorlevel 2 goto tdragon
+    if errorlevel 1 goto swarrior
+    
+    :swarrior
+    cls
+    @ECHO To start multiplayer game:
+    @ECHO off
+    @ECHO 1. choose NETWORK GAME
+    @ECHO 2. change your name (optionally)
+    @ECHO 3. choose LAUNCH SHADOW WARRIOR
+    @ECHO on
+    @pause
+    cls
+    @COPY sw.dat sw.exe
+    cls
+    setup.exe
+    cls
+    exit
+    
+    :tdragon
+    cls
+    @ECHO To start multiplayer game:
+    @ECHO off
+    @ECHO 1. choose NETWORK GAME
+    @ECHO 2. change your name (optionally)
+    @ECHO 3. choose LAUNCH SHADOW WARRIOR
+    @ECHO on
+    @pause
+    cls
+    cd .\dragon
+    cls
+    setup.exe
+    cls
+    exit
+    
+    :wanton
+    cls
+    @ECHO To start multiplayer game:
+    @ECHO off
+    @ECHO 1. choose NETWORK GAME
+    @ECHO 2. change your name (optionally)
+    @ECHO 3. choose LAUNCH SHADOW WARRIOR
+    @ECHO on
+    @pause
+    @echo off
+    cls
+    @COPY wanton.dat sw.exe
+    cls
+    setup.exe
+    cls
+    exit
+    
+    :exit
+    exit
+
+dosbox_swarrior_server.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    [autoexec]
+    @echo off
+    cls
+    mount C ..
+    c:
+    imgmount d ".\GAME.DAT" -t iso
+    IPXNET STARTSERVER
+    cls
+    @ECHO ESC[40;1m
+    @ECHO  ----------------------------
+    @ECHO  Shadow Warrior Complete Pack
+    @ECHO  ----------------------------
+    @ECHO     *MULTIPLAYER - HOST*  
+    @ECHO on
+    @ECHO off
+    @ECHO  1) Shadow Warrior       
+    @ECHO  2) Twin Dragon          
+    @ECHO  3) Wanton Destruction
+    @ECHO on
+    @ECHO off   
+    @ECHO  ----------------------------
+    @ECHO  4) exit program             
+    @ECHO  ----------------------------
+    @ECHO ESC[0m
+    @ECHO on 
+    @choice /c1234 /s Which game do you want to run? [1-4]: /n
+    if errorlevel 4 goto exit
+    if errorlevel 3 goto wanton
+    if errorlevel 2 goto tdragon
+    if errorlevel 1 goto swarrior
+    
+    :swarrior
+    cls
+    @ECHO To start multiplayer game:
+    @ECHO off
+    @ECHO 1. choose NETWORK GAME
+    @ECHO 2. change your name, number of players (optionally)
+    @ECHO 3. choose LAUNCH SHADOW WARRIOR
+    @ECHO on
+    @pause
+    cls
+    @COPY SW.DAT sw.exe
+    cls
+    setup.exe
+    cls
+    exit
+    
+    :tdragon
+    cls
+    @ECHO To start multiplayer game:
+    @ECHO off
+    @ECHO 1. choose NETWORK GAME
+    @ECHO 2. change your name, number of players (optionally)
+    @ECHO 3. choose LAUNCH SHADOW WARRIOR
+    @ECHO on
+    @pause
+    cls
+    cd .\dragon
+    cls
+    #tdragon.exe
+    setup.exe
+    cls
+    exit
+    
+    :wanton
+    cls
+    @ECHO To start multiplayer game:
+    @ECHO off
+    @ECHO 1. choose NETWORK GAME
+    @ECHO 2. change your name, number of players (optionally)
+    @ECHO 3. choose LAUNCH SHADOW WARRIOR
+    @ECHO on
+    @pause
+    @echo off
+    @COPY wanton.dat sw.exe
+    cls
+    setup.exe
+    cls
+    exit
+    
+    :exit
+    exit
