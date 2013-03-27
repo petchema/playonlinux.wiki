@@ -10,6 +10,7 @@
         * Settings (Twin Dragon)	["DOSBOX/DOSBox.exe" -conf "C:\GOG Games\Shadow Warrior Complete\dosbox_swarrior.conf" -conf "C:\GOG Games\Shadow Warrior Complete\dosbox_swarrior_settingsTD.conf" -noconsole -c exit]
     - JonoF's Shadow Warrior Port http://www.jonof.id.au/jfsw
     - https://icculus.org/shadowwarrior/
+    - http://www.proasm.com/sw/swp.html
 
 dosbox_swarrior.conf:
 
