@@ -11,3 +11,12 @@
     - running zgiwin.exe directly crashes right away
         * Setting virtual desktop to 640x480 as suggested on the AppDB didn't help
         * Using Xephyr doesn't work as the game looks for OpenGL
+* PlayOnLinux 4.2.1-dev
+    - Tested with Wine 1.5.26
+    - Install path GOG Games/Zork Grand Inquisitor/
+    - Shortcuts:
+        * Zork Grand Inquisitor	["Zengine.exe" -f]
+        * Readme	["README.rtf" ]
+        * Manual	["manual.pdf" ]
+    - wine: Unhandled page fault on read access to 0x7db12ee5 at address 0x7db12ee5 (thread 002b) at end of installation
+    - Some sound bubbleing, but otherwise runs fine (finally!)
