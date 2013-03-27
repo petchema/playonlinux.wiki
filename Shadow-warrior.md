@@ -11,6 +11,7 @@
     - JonoF's Shadow Warrior Port http://www.jonof.id.au/jfsw
     - https://icculus.org/shadowwarrior/
     - http://www.proasm.com/sw/swp.html
+    - http://doc.ubuntu-fr.org/shadow_warrior (including recent compilation instructions)
 
 dosbox_swarrior.conf:
 
