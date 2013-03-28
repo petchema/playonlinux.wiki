@@ -20,3 +20,5 @@
         * Manual	["manual.pdf" ]
     - wine: Unhandled page fault on read access to 0x7db12ee5 at address 0x7db12ee5 (thread 002b) at end of installation
     - Some sound bubbleing, but otherwise runs fine (finally!)
+    - https://github.com/Marisa-Chan/Zengine
+
