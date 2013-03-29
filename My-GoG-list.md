@@ -109,7 +109,7 @@
 * [Journeyman Project 3: Legacy of Time, The (broken)] (The-Journeyman-Project-3-Legacy-Of-Time)
 * [Kingpin: Life of Crime (done)] (Kingpin-Life-Of-Crime)
 * [King’s Bounty: Crossworlds GOTY (new)] (Kings-Bounty-Crossworlds-Goty)
-* Knights and Merchants: The Peasants Rebellion (contributed)
+* [Knights and Merchants: The Peasants Rebellion (contributed)] (Knights-And-Merchants-The-Peasants-Rebellion)
 * [Lands of Lore™ 1+2 (done)] (Lands-Of-Lore-1-2)
 * [Lands of Lore 3 (done)] (Lands-of-Lore-3)
 * [Last Express, The  (done)] (The-Last-Express)
