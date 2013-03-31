@@ -19,6 +19,7 @@
 * [Back to the Future: The Game (done)] (Back-To-The-Future-The-Game)
 * [Baldur's Gate 2 Complete (done)] (Baldurs-Gate-2)
 * [Baldur's Gate: The Original Saga (done)] (Baldurs-Gate)
+* Balls of Steel (contributed)
 * [Battle Isle Platinum (includes Incubation) (broken)] (Battle-Isle-Platinum)
 * Beneath a Steel Sky (wontdo)
 * [Betrayal at Krondor Pack (done)] (Betrayal-At-Krondor-Pack)
