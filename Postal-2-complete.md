@@ -13,3 +13,6 @@
         * Postal 2 Apocalypse Weekend Expansion Pack	["ApocalypseWeekend/System/postal2.exe" ]
     - MouseWarpOverride=force needed
         * Breaks few things in the game (like, voting form)
+* PlayOnLinux 4.2.2-dev
+    - Wine 1.4.1: same level of performance as 1.5.5
+    - Wine 1.5.22, 1.5.27: sound clicks
