@@ -10,3 +10,12 @@
         * Abe's Oddysee [AbeWin.exe]
         * Manual        [manual.pdf]
         * Readme        [README.TXT]
+* PlayOnLinux 4.2.2-dev
+    - Install path Program Files/GOG.com/Abe's Oddysee/
+    - Shortcuts:
+        * Readme	["README.TXT" ]
+        * Manual	["manual.pdf" ]
+        * Abe's Oddysee	["AbeWin.exe" ]
+    - Wine 1.5.1, 1.5.5, 1.5.12: extremely slow rendering
+    - Wine 1.5.10: crash
+    - Wine 1.5.13, 1.5.15, 1.5.22, 1.5.27: very good performance
