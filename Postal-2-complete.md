@@ -17,5 +17,5 @@
     - Wine 1.4.1: same level of performance as 1.5.5
     - Wine 1.5.18, 1.5.22, 1.5.27: sound clicks
     - Wine 1.4.1, 1.5.5, 1.5.15: "square smoke"
-    - Wine 1.5.17: correct smoke after a small delay
+    - Wine 1.5.16, 1.5.17: correct smoke after a small delay
     - Wine 1.5.18, 1.5.27: correct smoke
