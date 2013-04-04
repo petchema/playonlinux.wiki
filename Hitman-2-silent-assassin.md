@@ -10,3 +10,4 @@
         * Problem confirmed when I reached the pool, something's also wrong with glass reflections
         * Workaround is to disable environmental bump mapping
             - "DisableEMBM 1" >> Hitman2.ini
+        * Still present in 1.5.27
