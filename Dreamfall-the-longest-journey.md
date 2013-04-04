@@ -4,4 +4,4 @@
     - Shortcuts:
         * Manual	["manual.pdf" ]
         * Dreamfall - The Longest Journey	["dreamfall.exe" ]
-    * Wine 1.4.1, 1.5.0: broken display (gray and write, yellow texts)
+    * Wine 1.4.1, 1.5.0, 1.5.3: broken display (gray and write, yellow texts)
