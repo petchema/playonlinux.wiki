@@ -27,4 +27,3 @@ instructions:
         * Syberia	["Syberia.exe" ]
     - Sound mixing doesn't seem to work, background sounds are too loud
         * Fixed in Wine 1.5.7 it seems
-    - my repaint trick doesn't seems too reliable
