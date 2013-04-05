@@ -8,3 +8,4 @@
         * Syberia 2	["Syberia2.exe" ]
     - Need native vcrun6
     - Exitcode 1
+    - Sound mixing fixed in 1.5.7, like Syberia
