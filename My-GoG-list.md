@@ -134,6 +134,7 @@
 * [Moto Racer (done)] (Moto-Racer)
 * [Moto Racer 2 (broken)] (Moto-Racer-2)
 * [Nations Gold Edition, The  (done)] (The-Nations-Gold-Edition)
+* [Neverwinter Nights 2: Complete (new)] (Neverwinter-Nights-2-Complete)
 * [Neverwinter Nights: Diamond Edition (done)] (Neverwinter-Nights-Diamond-Edition)
 * [Nexus: The Jupiter Incident (done)] (Nexus-the-Jupiter-Incident)
 * [Normality (done)] (Normality)
