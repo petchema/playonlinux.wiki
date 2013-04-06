@@ -11,3 +11,12 @@
         * dxfullsetup package: works
     - Help badly formatted (content shifted vs. frame)
         * Looks like a browser engine (IE?), installing ie6 packages fixes it
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.27
+    - Install path Program Files/GOG.com/
+    - Shortcuts:
+        * Manual	["Space Rangers 2 - Reboot/manual.pdf" ]
+        * Configure	["Space Rangers 2 - Reboot/setup.exe" ]
+        * Space Rangers 2 - Reboot	["Space Rangers 2 - Reboot/Rangers.exe" ]
+    - Same crash launching ground combat without native DirectX, no change
+    - Help still broken with just Gecko
