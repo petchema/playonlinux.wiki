@@ -10,3 +10,6 @@
         * Or some problem with Wine integration (color overflow, simple/double buffering... ?)
     - Need mouse capture
     - Stuck once when leaving the game. Oh well
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.27
+    - Same black squares in videos
