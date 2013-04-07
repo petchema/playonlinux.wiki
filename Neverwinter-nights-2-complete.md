@@ -2,4 +2,11 @@
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.5.27
     - Installer needs /nogui, so starting an install script already
-    - Install path 
+    - Install path GOG Games/Neverwinter Nights 2 Complete/
+    - Shortcuts:
+        * Neverwinter Nights 2 Complete	["nwn2.exe" ]
+        * Multiplayer Key Changer	["SerialTool.exe" ]
+        * Manual	["Documentation/Neverwinter Nights 2 - Manual.pdf" ]
+        * Manual - Mask of the Betrayer	["Documentation/Neverwinter Nights 2 Mask of the Betrayer - Manual.pdf" ]
+        * Walkthrough - Mysteries of Westgate	["Documentation/Neverwinter Nights 2 Mysteries of Westgate - Walkthrough.pdf" ]
+        * Manual - Storm of Zehir	["Documentation/Neverwinter Nights 2 Storm of Zehir - Manual.pdf" ]
