@@ -10,3 +10,5 @@
         * Manual - Mask of the Betrayer	["Documentation/Neverwinter Nights 2 Mask of the Betrayer - Manual.pdf" ]
         * Walkthrough - Mysteries of Westgate	["Documentation/Neverwinter Nights 2 Mysteries of Westgate - Walkthrough.pdf" ]
         * Manual - Storm of Zehir	["Documentation/Neverwinter Nights 2 Storm of Zehir - Manual.pdf" ]
+    - Did not detect 3D video card
+        - dxdiag helps go further, but game dereferences a null pointer soon after that
