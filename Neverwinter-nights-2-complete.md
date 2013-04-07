@@ -12,3 +12,4 @@
         * Manual - Storm of Zehir	["Documentation/Neverwinter Nights 2 Storm of Zehir - Manual.pdf" ]
     - Did not detect 3D video card
         - dxdiag helps go further, but game dereferences a null pointer soon after that
+        - Game starts by adding d3dx9
