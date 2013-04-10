@@ -151,6 +151,7 @@
 * [Planescape: Torment (done)] (Planescape-Torment)
 * [Populous™ 2: Trials of the Olympian Gods (done)] (Populous-2)
 * [POSTAL 2 Complete (done)] (Postal-2-Complete)
+* [Primordia (new)] (Primordia)
 * [Prince of Persia®: The Sands of Time (done)] (Prince-Of-Persia-The-Sands-Of-Time)
 * [Pro Pinball Big Race USA (wip)] (Pro-Pinball-Big-Race-USA)
 * [Pro Pinball Timeshock (done)] (Pro-Pinball-Timeshock)
