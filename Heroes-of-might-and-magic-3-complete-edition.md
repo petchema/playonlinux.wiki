@@ -31,3 +31,4 @@
         * Tutorial	["Heroes3_Tutorial.pdf" ]
         * Heroes 3 Campaign Editor	["h3ccmped.exe" ]
         * Heroes 3 Map Editor	["h3maped.exe" ]
+* TODO: Fixes for Mac in 1.5.28? http://bugs.winehq.org/show_bug.cgi?id=33265
