@@ -22,3 +22,6 @@
                 * randomly freezes nonetheless :( Mouse escaping was not the reason, but the consequence for the freeze
                 * Randomly freezes with 1.4.1 too
                 * With Wine 1.5.15, freezes immediately after entering game
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.28
+    - Barely faster in menus than 1.5.10
