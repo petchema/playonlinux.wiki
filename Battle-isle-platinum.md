@@ -55,3 +55,38 @@
         - No music?
     * Editor
         - Weird colors, gfx half width (problem with my 32bit depth?)
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.28
+    - Complain about sdbinst.exe
+    - Install path GOG Games/Battle Isle Platinum/
+    - Shortcuts:
+        * Battle Isle	["DOSBOX/DOSBox.exe" -conf "..\Battle Isle\dosboxBI1.conf" -conf "..\Battle Isle\dosboxBI1_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGBATTLEISLE1]
+        * Manual	["Battle Isle/Manual.pdf" ]
+        * Quick Reference Card	["Battle Isle/Quick_Ref_Card.pdf" ]
+        * Background	["Battle Isle/Background.pdf" ]
+        * Battle Isle - The Desert	["DOSBOX/DOSBox.exe" -conf "..\Battle Isle - The Desert\dosboxBI1D1.conf" -conf "..\Battle Isle - The Desert\dosboxBI1D1_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGBATTLEISLE1D1]
+        * Battle Isle - The Moon	["DOSBOX/DOSBox.exe" -conf "..\Battle Isle - The Moon\dosboxBI1D2.conf" -conf "..\Battle Isle - The Moon\dosboxBI1D2_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGBATTLEISLE1D2]
+        * Manual	["Battle Isle - The Moon/manual.PDF" ]
+        * Weapons	["Battle Isle - The Moon/WEAPONS.PDF" ]
+        * Historyline 1914-1918	["DOSBOX/DOSBox.exe" -conf "..\Historyline 1914-1918\dosboxBI1HL.conf" -conf "..\Historyline 1914-1918\dosboxBI1HL_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGBATTLEISLE1HL]
+        * Manual	["Historyline 1914-1918/manual.pdf" ]
+        * Battle Isle 2	["DOSBOX/DOSBox.exe" -conf "..\Battle Isle 2\dosboxBI2.conf" -conf "..\Battle Isle 2\dosboxBI2_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGBATTLEISLE2]
+        * Manual	["Battle Isle 2/Manual.PDF" ]
+        * Battle Isle 2 Scenery	["DOSBOX/DOSBox.exe" -conf "..\Battle Isle 2 Scenery\dosboxBI2SC.conf" -conf "..\Battle Isle 2 Scenery\dosboxBI2SC_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGBATTLEISLE2SC]
+        * Manual	["Battle Isle 2 Scenery/manual.pdf" ]
+        * Battle Isle 3	["Battle Isle 3/SDI/SDI_1R.EXE" ]
+        * Manual	["Battle Isle 3/Manual.pdf" ]
+        * Reference Card	["Battle Isle 3/Reference_Card.pdf" ]
+        * Incubation	["Incubation/launcher.exe" -english -directx]
+        * Readme	["Incubation/readme.txt" ]
+        * Manual	["Incubation/Manual.pdf" ]
+        * Manual (The Wilderness Missions)	["Incubation/WM_Manual.pdf" ]
+        * Incubation - The Wilderness Missions	["Incubation/launcher.exe" -addon]
+        * Editor	["Incubation/Editor.exe" GOGBATTLEISLE3INCUBATION]
+        * Settings	["Incubation/Settings.exe" GOGBATTLEISLE3INCUBATION]
