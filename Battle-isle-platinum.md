@@ -90,3 +90,4 @@
         * Incubation - The Wilderness Missions	["Incubation/launcher.exe" -addon]
         * Editor	["Incubation/Editor.exe" GOGBATTLEISLE3INCUBATION]
         * Settings	["Incubation/Settings.exe" GOGBATTLEISLE3INCUBATION]
+    - Some sound looping during introduction, but mostly works
