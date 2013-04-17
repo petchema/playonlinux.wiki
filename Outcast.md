@@ -14,4 +14,5 @@
     - Key movements autorepeat
     - Both didn't happen with 1.3.27-rawinput2
     - Works with plain 1.5.13 (rawinput3 patch has been integrated), but the loader round splash window can raise on top and steal focus if you click on it (but it should be underneath game window!). Could be because I'm using virtual desktop, but still it's annoying.
-        - Did not happen with 1.5.28
+        - Happens with 1.5.13, 1.5.15, 1.5.16, 1.5.17
+        - Did not happen with 1.5.18, 1.5.20, 1.5.22, 1.5.28
