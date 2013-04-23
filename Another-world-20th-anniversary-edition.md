@@ -3,3 +3,5 @@
     - Install path GOG Games/Another World 20th Anniversary Edition/
     - Shortcuts:
         * Another World 20th Anniversary Edition	["anowor.exe" ]
+    - Lots of issues with keystrokes reliability
+        * tried disabling autorepeat, Wine 1.5.13 (for rawinput3), no go
