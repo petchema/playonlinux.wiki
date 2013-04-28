@@ -15,5 +15,6 @@
         * AGEIA PhysX System Tray Icon	["Program Files/AGEIA Technologies/bin/TrayIcon.exe" ]
         * AGEIA PhysX Properties	["windows/system32/PhysX.cpl" ]
     - Crashes after first video with Wine < 1.5.20
+        * Used to work with 1.3.36... New nVidia drivers?
     - Visible "atmospheric planes" glitches
         * Fixed with StrictDrawOrdering=enabled, at the expense of some performance
