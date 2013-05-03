@@ -31,6 +31,7 @@ Useful links:
 
 * DOSBox compatibility page http://www.dosbox.com/comp_list.php?letter=a
 * [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
+* [dotnet* and Wine versions compatibility (GNU_Raziel)] (http://www.playonlinux.com/en/topic-10364-dotnet30_error.html)
 * VOGONS (very old games on new systems) forums: http://vogons.zetafleet.com/
 
 * [GOG API Documentation] (https://sites.google.com/site/gogdownloader/GOG%20API%20Documentation.pdf)
