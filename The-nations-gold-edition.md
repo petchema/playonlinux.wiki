@@ -6,3 +6,7 @@
         * Manual	["manual.pdf" ]
         * The Nations Gold	["gogwrap.exe" GOGNATIONSGOLD]
     - Running bin/game.exe instead seems to work just fine
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - A bit slow
+        * Better with Wine 1.5.15, maybe 1.5.x handle better 16bit DirectDraw HAL?
