@@ -11,5 +11,5 @@
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.5.5
     - d3dx9_36 still necessary in 1.5.29
-    - 1.5.5, 1.5.15, 1.5.16, 1.5.20: fast display during menus
-    - 1.5.25, 1.5.27, 1.5.29: slow display during menus (haven't tested further)
+    - 1.5.5, 1.5.15, 1.5.16, 1.5.20, 1.5.22: fast display during menus
+    - 1.5.23, 1.5.25, 1.5.27, 1.5.29: slow display during menus (haven't tested further)
