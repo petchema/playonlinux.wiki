@@ -7,3 +7,6 @@
     - Run better in fullscreen with -32bit argument
     - Videos do not play
         * amstream/devenum/quartz/wmp10/wmpcodecs/dxfullsetup?
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1, 1.5.5
+    - Crashes upon start with Wine 1.4.1
