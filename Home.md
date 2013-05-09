@@ -41,6 +41,7 @@ Useful links:
 * http://www.gog.com/en/mix/games_compatible_with_scummvm
 * http://www.gog.com/en/forum/general/dosbox_tips
 * http://www.gog.com/en/forum/general/gog_games_that_runs_on_linux
+* [LGOGDownloader] (http://www.gog.com/forum/general/lgogdownloader_gogdownloader_for_linux/page1)
 
 * [Link (.lnk) Parsing Utility] (http://tzworks.net/prototype_page.php?proto_id=11)
 * [pev (PE analysis toolkit)] (http://pev.sourceforge.net/)
