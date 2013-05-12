@@ -23,3 +23,11 @@
     - According to Alexey Loukianov http://appdb.winehq.org/objectManager.php?sClass=version&iId=6012&iTestingId=71819, need Timer.ThreadSafe=false in Ini/ge3.ini for good performance
         * in GOG edition, there's no Timer.ThreadSafe key in this file...?
     - Tweaks: http://forum.nordicgames.at/showthread.php?126976-INI-Tweaks-How-to-make-G3-look-and-perform-better!
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.15
+    - Install path Program Files/GOG.com/Gothic 3/
+    - Shortcuts:
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
+        * Gothic 3	["Gothic3.exe" ]
+    - "eCShaderMaterialAdmin: Compile shader material cache, this may take several minutes!!! Press button to start." Ok => doesn't seem to complete ever.
