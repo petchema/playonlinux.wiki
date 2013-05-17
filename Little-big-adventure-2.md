@@ -49,6 +49,7 @@ dosboxLBA2.conf:
         * Readme	["README.TXT" ]
         * Manual	["manual.pdf" ]
         * Language Setup	["Language.exe" ]
+    - You need to try to launch the game from the language selector (and see it fail) for the language to be selected
 
 dosboxLBA2.conf:
 
