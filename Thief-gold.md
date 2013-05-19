@@ -25,3 +25,4 @@
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.5.28
     - Barely faster in menus than 1.5.10
+    - Require 800x600 resolution? http://www.playonlinux.com/en/issue-2350.html
