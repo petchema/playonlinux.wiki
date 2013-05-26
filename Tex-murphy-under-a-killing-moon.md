@@ -47,3 +47,43 @@ GOG Installer v2
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
         * Solution	["Solution.pdf" ]
+
+dosboxTex3.conf:
+
+    [dosbox]
+    memsize=16
+    [cpu]
+    core=auto
+    cputype=auto
+    cycles=max
+    [mixer]
+    rate=22050
+    blocksize=2048
+    prebuffer=80
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=22050
+    [gus]
+    gus=false
+
+dosboxTex3_single.conf:
+
+    [IPX]
+    Enable=0
+    Connection=0
+    ipx=false
+    [autoexec]
+    @ECHO OFF
+    mount C ".."
+    imgmount D "..\UAKM.GOG" -t iso
+    c:
+    cls
+    tex197.exe
+    exit
