@@ -35,3 +35,15 @@ dosboxtex3.conf:
     cls
     tex197.exe
     exit
+
+GOG Installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with 1.4-dos_support_0.6
+    - Install path GOG Games/Under a Killing Moon/
+    - Shortcuts:
+        * Under a Killing Moon	["DOSBOX/DOSBox.exe" -conf "..\dosboxTex3.conf" -conf "..\dosboxTex3_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGTEX3]
+        * Readme	["readme.txt" ]
+        * Manual	["manual.pdf" ]
+        * Solution	["Solution.pdf" ]
