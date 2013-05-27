@@ -19,6 +19,7 @@
         * Manual	["Quest for Glory 4/Quest for Glory 4 - manual.pdf" ]
         * Quest for Glory 5	["Quest for Glory 5/QfG5.exe" ]
         * Manual	["Quest for Glory 5/Quest for Glory 5 - manual.pdf" ]
+    - Icons http://sierrahelp.com/Misc/Icons-Cursors.html
 
 dosboxQG1EGA.conf:
 
