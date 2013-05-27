@@ -169,7 +169,7 @@
 * [Pro Pinball Timeshock (done)] (Pro-Pinball-Timeshock)
 * [Psychonauts (done)] (Psychonauts)
 * [Puddle (done)] (Puddle)
-* Quest for Glory 1-5 (new)
+* [Quest for Glory 1-5 (wip)] (Quest-For-Glory)
 * [Realms of Arkania 1+2 (done)] (Realms-of-Arkania-1-2)
 * [Realms of Arkania 3 (done)] (Realms-Of-Arkania-3)
 * [Realms of the Haunting (done)] (Realms-Of-The-Haunting)
