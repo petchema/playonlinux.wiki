@@ -44,3 +44,84 @@ dosboxQG1EGA.conf:
     oplrate=22050
     [gus]
     gus=false
+
+dosboxQG1EGA_single.conf:
+
+    [ipx]
+    ipx=false
+    [autoexec]
+    @echo off
+    mount C "..\Quest for Glory 1 EGA"
+    c:
+    cls
+    SCIV.EXE
+    cls
+    exit
+
+dosboxQG1VGA.conf:
+
+    same
+
+dosboxQG1VGA_single.conf:
+
+    [ipx]
+    ipx=false
+    [autoexec]
+    @echo off
+    mount C "..\Quest for Glory 1 VGA"
+    c:
+    cls
+    SCIDHUV.exe
+    cls
+    exit
+
+dosboxQG2.conf:
+
+    same
+
+dosboxQG2_single.conf:
+
+    [ipx]
+    ipx=false
+    [autoexec]
+    @echo off
+    mount C "..\Quest for Glory 2"
+    c:
+    cls
+    SCIV.EXE
+    cls
+    exit
+
+dosboxQG3.conf:
+
+    same
+
+dosboxQG3_single.conf:
+
+    [ipx]
+    ipx=false
+    [autoexec]
+    @echo off
+    mount C "..\Quest for Glory 3"
+    c:
+    cls
+    SIERRA.EXE
+    cls
+    exit
+
+dosboxQG4.conf:
+
+    same
+
+dosboxQG4_single.conf:
+
+    [ipx]
+    ipx=false
+    [autoexec]
+    @echo off
+    mount C "..\Quest for Glory 4"
+    c:
+    cls
+    SIERRA.EXE
+    cls
+    exit
