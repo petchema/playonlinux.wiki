@@ -1,4 +1,4 @@
-(Page generated 2013-06-03 23:14, do not edit)
+(Page generated 2013-06-03 23:41, do not edit)
 * [1nsane (done)] (1nsane) (petch)
 * [Advent Rising (done)] (Advent-Rising) (petch)
 * [Age of Wonders (done)] (Age-of-Wonders) (petch)
@@ -228,6 +228,7 @@
 * [Temple of Elemental Evil, The  (done)] (The-Temple-of-Elemental-Evil) (petch)
 * [Tex Murphy: The Pandora Directive (done)] (Tex-Murphy-The-Pandora-Directive) (petch)
 * [Tex Murphy: Under a Killing Moon (done)] (Tex-Murphy-Under-A-Killing-Moon) (petch)
+* The Dark Eye: Chains of Satinav (done) (hmdai)
 * [Theme Hospital (done)] (Theme-Hospital) (petch)
 * [THIEF™ 2: THE METAL AGE (done)] (Thief-2-The-Metal-Age) (petch)
 * [Thief™ 3: Deadly Shadows (done)] (Thief-3-Deadly-Shadows) (petch)
