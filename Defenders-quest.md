@@ -6,5 +6,6 @@
     - Clicks do not always make it, you have to leave the button pressed
     - Music sometimes forget to stop, so you hear several overlapped musics while playing
         * Not fixed by installing dsound
+        * Fixed by downgrading to Wine 1.4.1 (!)
 * Instructions to install on Linux: http://www.defendersquest.com/linux.html
     - The 2.5y old installer that doesn't come as a package requires root access, ahah
