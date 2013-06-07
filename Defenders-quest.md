@@ -8,5 +8,6 @@
     - Music sometimes forget to stop, so you hear several overlapped musics while playing
         * Not fixed by installing dsound
         * Fixed by downgrading to Wine 1.4.1 (!)
+        * Seems to only happen with 1.5.31, did not happen with any version tested, up to 1.5.30
 * Instructions to install on Linux: http://www.defendersquest.com/linux.html
     - The 2.5y old installer that doesn't come as a package requires root access, ahah
