@@ -3,7 +3,7 @@
     - Install path: GOG Games/Defender's Quest/
     - Shortcuts:
         * Defender's Quest	["DefendersQuest.exe" ]
-    - Clicks do not always make it, you have to insist
+    - Clicks do not always make it, you have to leave the button pressed
     - Music sometimes forget to stop, so you hear several overlapped musics while playing
 * Instructions to install on Linux: http://www.defendersquest.com/linux.html
     - The 2.5y old installer that doesn't come as a package requires root access, ahah
