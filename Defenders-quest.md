@@ -4,6 +4,7 @@
     - Shortcuts:
         * Defender's Quest	["DefendersQuest.exe" ]
     - Clicks do not always make it, you have to leave the button pressed
+        * but sometimes the order is not done (but psy points removed!)
     - Music sometimes forget to stop, so you hear several overlapped musics while playing
         * Not fixed by installing dsound
         * Fixed by downgrading to Wine 1.4.1 (!)
