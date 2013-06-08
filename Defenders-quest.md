@@ -12,3 +12,5 @@
         * Seems to only happen with 1.5.31, did not happen with any version tested, up to 1.5.30
 * Instructions to install on Linux: http://www.defendersquest.com/linux.html
     - The 2.5y old Adobe Air installer that doesn't come as a package requires root access, ahah
+* Instructions to convert Linux Demo version + GOG version => Linux version: https://kweepeer.wordpress.com/2012/11/14/play-gog-version-of-defenders-quest-on-linux/
+    - Basically, (untested) replace "share" subdir of the demo version with the one of the full game, and rename the executable from bin/DefendersQuestDEMO to bin/DefendersQuest
