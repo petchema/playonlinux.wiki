@@ -5,3 +5,5 @@
         * Eschalon - Book I	["Eschalon Book I.exe" ]
         * Readme	["help.txt" ]
         * Manual	["Manual.pdf" ]
+    - Launched suggests DirectX or OpenGL renderers (neat), testing DirectX first
+    - Some mouse trails when the mouse is not over an opened dialog box. Should be ok
