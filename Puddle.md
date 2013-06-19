@@ -77,5 +77,4 @@ dump:
         * Launcher starts
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.4.1: err:module:import_dll Library msvcm90.dll (which is needed by L"C:\\Program Files\\GOG.com\\Puddle\\Launcher.exe") not found ??
-    - idem 1.4
-    - Works with Wine 1.5.22
+    - After installing using 1.5.20, I can decrease version (up to at least 1.4.1) and it seems to work (slower for old versions of Wine, but still)
