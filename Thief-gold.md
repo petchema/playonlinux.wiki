@@ -26,3 +26,14 @@
     - Tested with Wine 1.5.28
     - Barely faster in menus than 1.5.10
     - Require 800x600 resolution? http://www.playonlinux.com/en/issue-2350.html
+
+GOG installer v2
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.10
+    - wine: Unhandled page fault on read access to 0x7da7447d at address 0x7da7447d (thread 002c), starting debugger...
+    - Install path GOG Games/Thief GOLD/
+    - Shortcuts:
+        * Thief Gold	["THIEF_ND.EXE" ]
+        * Manual	["manual.pdf" ]
+        * Reference Card	["reference card.pdf" ]
+        * Dromed	["DROMED.EXE" ]
