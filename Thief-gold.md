@@ -37,3 +37,4 @@ GOG installer v2
         * Manual	["manual.pdf" ]
         * Reference Card	["reference card.pdf" ]
         * Dromed	["DROMED.EXE" ]
+    - Better video options, I think it looks prettier, but somewhat slow, need experiments
