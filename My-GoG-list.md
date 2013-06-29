@@ -1,4 +1,4 @@
-(Page generated 2013-06-23 21:53, do not edit)
+(Page generated 2013-06-29 22:09, do not edit)
 * [1nsane (done)] (1nsane) (petch)
 * [Advent Rising (done)] (Advent-Rising) (petch)
 * [Age of Wonders (done)] (Age-of-Wonders) (petch)
@@ -103,6 +103,7 @@
 * [Gothic 3 (done)] (Gothic-3) (petch)
 * [Ground Control 2: Operation Exodus SE (done)] (Ground-Control-2) (petch)
 * [Guilty Gear X2 #Reload (done)] (Guilty-Gear-X2) (petch)
+* Heroes Chronicles: All chapters (done) (Niriddiki)
 * [Heroes of Might and Magic® 3: Complete Edition (done)] (Heroes-of-Might-and-Magic-3-Complete-Edition) (petch)
 * [Hitman 2: Silent Assassin (wip)] (Hitman-2-Silent-Assassin) (petch)
 * [Hitman: Codename 47 (done)] (Hitman-Codename-47) (petch)
