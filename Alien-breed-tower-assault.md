@@ -15,6 +15,8 @@
         * (ALIEN.EXE, CONFIG.EXE)
     - GOGALIENBREEDTA started from Program Files/GOG.com/Alien Breed Pack/Alien Breed Tower Assault/
         * (TA.EXE)
+    - Get "Exit to error: DMA segbound wrapping (read)" crash after Tower Assault introduction
+        * GOG uses DOSBox 0.73 that doesn't seem to have this problem (http://vogons.zetafleet.com/viewtopic.php?t=25008)
 
 dosboxAB.conf:
 
