@@ -1,0 +1,7 @@
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Avadon - The Black Fortress/
+    - Shortcuts:
+        * Avadon - The Black Fortress	["Avadon.exe" ]
+        * Manual	["Manual.pdf" ]
+        * Map of Lynaeus	["Map of Lynaeus.jpg" ]
