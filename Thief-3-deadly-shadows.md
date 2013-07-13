@@ -30,4 +30,4 @@ GOG Installer v2
     - Tested with Wine 1.6-rc5
     - No crash so far, but mouse can sometimes escape the virtual desktop
         * and GrabFullScreen is already enabled :(
-        * Could it fail because the display slows down too much?
+        * Could it fail because the display slows down too much? No, moving the mouse back in, then away again, make it leave the window at the same position
