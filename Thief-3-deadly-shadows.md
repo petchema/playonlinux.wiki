@@ -24,4 +24,6 @@ GOG Installer v2
         * Thief - Deadly Shadows	["System/t3.exe" ]
         * Manual	["manual.pdf" ]
     - Same black squares in videos
-    - Got stuck with looping sound when entering building (tutorial)
+    - Got stuck with looping sound when entering building (tutorial); Also when ending the tutorial
+        * wine: Unhandled page fault on write access to 0x285e2bdf at address 0x7bc492f8 (thread 0038), starting debugger...
+        * wine: Unhandled page fault on write access to 0x019446cc at address 0x7bc484a2 (thread 0038), starting debugger...
