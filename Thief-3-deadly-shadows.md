@@ -13,3 +13,13 @@
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.5.27
     - Same black squares in videos
+
+GOG Installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - complains about sdbinst.exe
+    - Install path GOG Games/Thief - Deadly Shadows/
+    - Shortcuts:
+        * Thief - Deadly Shadows	["System/t3.exe" ]
+        * Manual	["manual.pdf" ]
