@@ -29,3 +29,5 @@ GOG Installer v2
         * wine: Unhandled page fault on write access to 0x019446cc at address 0x7bc484a2 (thread 0038), starting debugger...
     - Tested with Wine 1.6-rc5
     - No crash so far, but mouse can sometimes escape the virtual desktop
+        * and GrabFullScreen is already enabled :(
+        * Could it fail because the display slows down too much?
