@@ -23,3 +23,5 @@ GOG Installer v2
     - Shortcuts:
         * Thief - Deadly Shadows	["System/t3.exe" ]
         * Manual	["manual.pdf" ]
+    - Same black squares in videos
+    - Got stuck with looping sound when entering building (tutorial)
