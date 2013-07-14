@@ -17,4 +17,23 @@
         - export __GL_SYNC_TO_VBLANK=1
         - burn some candles?
 
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Deus Ex GOTY/
+    - Shortcuts:
+        * Deus Ex GOTY	["System/DeusEx.exe" ]
+        * Readme	["Help/ReadMe.htm" ]
+        * Manual	["manual.pdf" ]
+        * Multiplayer Administration	["Help/MPAdmin.htm" ]
+        * Multiplayer Documentation	["Help/ReadMeMultiplayer.htm" ]
+        * Multiplayer Map Creation	["Help/MPMap.htm" ]
+        * Multiplayer Strategy Guide	["Help/ReadMeMPStrategy.htm" ]
+        * Patch 1 Documentation	["Help/ReadMePatch1.htm" ]
+        * Patch Fixes	["Help/PatchFix.htm" ]
+        * nGlideSettings	["System/nglide_config.exe" ]
+        * Deus Ex GOTY [Safe Mode]	["System/DeusEx.exe" -safe]
+        * nGlide Settings	["System/nglide_config.exe" ]
+
 
