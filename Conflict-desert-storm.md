@@ -81,3 +81,12 @@ page fault on exit:
     - Same crash on exit
     - Can be silenced by POL_Call POL_Install_DisableCrashDialog + POL_Shortcut_QuietDebug (ugly)
     - Seems to be a known issue: http://portingteam.com/files/file/6422-conflict-desert-storm/ Oh, well
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Conflict - Desert Storm/
+    - Shortcuts:
+        * Conflict - Desert Storm	["DesertStorm.exe" ]
+        * Manual	["manual.pdf" ]
