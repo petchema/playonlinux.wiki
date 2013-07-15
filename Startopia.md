@@ -16,7 +16,7 @@ GOG installer v2
 
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.5.15
-    - crash when closing the installer?
+    - crash when closing the installer? Not reproduced, maybe because I left the installer waiting?
     - Install path GOG Games/StarTopia/
     - Shortcuts:
         * StarTopia	["startopia.exe" ]
