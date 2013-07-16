@@ -41,6 +41,6 @@ GOG installer v2
     ...
 
     - Tested with Wine 1.5.0: same crash
-    - Tested with Wine 1.5.2, 1.5.4, 1.5.7, 1.5.15: works
+    - Tested with Wine 1.5.1, 1.5.2, 1.5.4, 1.5.7, 1.5.15: works
     - Tested with Wine 1.6-rc5: works sometimes
 
