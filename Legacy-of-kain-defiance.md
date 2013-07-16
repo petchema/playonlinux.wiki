@@ -40,6 +40,7 @@ GOG installer v2
       7 0xf74cbefe __clone+0x5d() in libc.so.6 (0x00000000)
     ...
 
+    - Tested with Wine 1.5.0: same crash
     - Tested with Wine 1.5.15: works
     - Tested with Wine 1.6-rc5: works sometimes
 
