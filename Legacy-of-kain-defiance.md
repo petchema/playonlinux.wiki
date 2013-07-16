@@ -41,5 +41,5 @@ GOG installer v2
     ...
 
     - Tested with Wine 1.5.15: works
-    - Tested with Wine 1.6-rc5: worked once
+    - Tested with Wine 1.6-rc5: works sometimes
 
