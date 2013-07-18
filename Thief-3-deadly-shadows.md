@@ -33,4 +33,4 @@ GOG Installer v2
         * Could it fail because the display slows down too much? No, moving the mouse back in, then away again, make it leave the window at the same position
     - Tested with Wine 1.5.18
     - No crash so far, no mouse capture issue
-
+    - Edit: issue with 1.4.1 was due to badly installer video driver on my side, back to 1.4.1
