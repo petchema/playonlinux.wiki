@@ -14,6 +14,7 @@ GOG installer v2
         * Legacy of Kain Defiance	["defiance.exe" ]
         * Manual	["manual.pdf" ]
         * Settings	["defiance.exe" -setup]
+    - (lot of fuss below because of badly installed video driver. Wine 1.4.1 works)
 
     wine: Unhandled page fault on read access to 0x00000050 at address 0x523b37 (thread 0025), starting debugger...
     Unhandled exception: page fault on read access to 0x00000050 in 32-bit code (0x00523b37).
