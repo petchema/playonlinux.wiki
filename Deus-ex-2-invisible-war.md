@@ -10,3 +10,12 @@
     - Mouse escapes the window
         * MouseWarpOverride=force: the cursor is stuck at center of screen during menus
         * GrabFullScreen=Y seems to work better
+
+GOG Installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Deus Ex - Invisible War/
+    - Shortcuts:
+        * Deus Ex - Invisible War	["System/dx2.exe" ]
+        * Manual	["manual.pdf" ]
