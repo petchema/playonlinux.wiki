@@ -14,3 +14,12 @@
         * 1.5.5, no flicker, a bit slow
         * 1.5.0: fine
     - Exits when restarting a level
+
+GOG Installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Urban Chaos/
+    - Shortcuts:
+        * Urban Chaos	["fallen.exe" ]
+        * Manual	["Manual.pdf" ]
