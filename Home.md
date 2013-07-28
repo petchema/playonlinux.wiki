@@ -11,6 +11,9 @@ Welcome to my PlayOnLinux GoG scripts wiki!
 Scripts repository:
 
 * [Stable branch] (https://github.com/petchema/playonlinux/tree/master)
+PlayOnLinux
+* [Wine patches] (https://github.com/PlayOnLinux/wine-patches)
+* [Compilation logs] (http://www.playonlinux.com/wine/logs/)
 
 Useful links:
 
