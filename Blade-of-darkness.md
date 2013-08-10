@@ -7,3 +7,4 @@
         * Manual	["Blade of Darkness - Manual.pdf" ]
         * nGlide settings	["Bin/nglide_config.exe" ]
     - Start with default renderer (r3Dfx Voodoo 1-2) => Black screen
+        * rOpenGL => same thing (?)
