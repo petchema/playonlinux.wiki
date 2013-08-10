@@ -29,3 +29,14 @@ GOG Installer v2
         - 1.3.37, 1.3.32 slow
         - 1.3.29 slow?
         - 1.3.28 no sound, complains about DirectSound
+
+GOG installer v1 again?
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.3.27
+    - Install path Program Files/GOG.com/
+    - Shortcuts:
+        * Manual	["Freespace 2/MANUAL.PDF" ]
+        * Readme	["Freespace 2/readme.txt" ]
+        * Reference card	["Freespace 2/refcard.pdf" ]
+        * Freespace 2	["Freespace 2/FS2.exe" ]
