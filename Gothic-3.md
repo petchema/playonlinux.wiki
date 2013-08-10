@@ -38,4 +38,4 @@ GOG installer v2
 
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.5.15
-    - the installer detects corruption and aborts
+    - the installer detects corruption and aborts http://www.gog.com/forum/gothic_series/gothic_3_downloader_v20016_error
