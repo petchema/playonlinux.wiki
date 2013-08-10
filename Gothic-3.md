@@ -33,3 +33,9 @@
     - "eCShaderMaterialAdmin: Compile shader material cache, this may take several minutes!!! Press button to start." Ok => doesn't seem to complete ever.
         * Game works again after installing Community Patch 1.75.14 on top of it. Not sure of the consequences.
         * Workaround: use \users\$LOGIN\My Documents\Gothic3\Shader.Cache from Community patch
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.15
+    - the installer detects corruption and aborts
