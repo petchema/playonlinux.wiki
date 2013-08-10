@@ -6,3 +6,4 @@
         * Readme	["Docs/Readme.txt" ]
         * Manual	["Blade of Darkness - Manual.pdf" ]
         * nGlide settings	["Bin/nglide_config.exe" ]
+    - Start with default renderer (Glide) => Black screen
