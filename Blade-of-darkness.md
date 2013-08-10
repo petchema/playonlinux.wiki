@@ -9,3 +9,13 @@
     - Start with default renderer (r3Dfx Voodoo 1-2) => Black screen
         * rOpenGL => same thing (?)
         * So far, the game has been true to its name :p
+
+Debug:
+
+    err:dplay:DP_InitializeDPSP DP SP Initialization failed: DPERR_UNAVAILABLE
+    err:dplay:DirectPlayCreate Failed to Initialize SP: DPERR_UNAVAILABLE
+    fixme:dplay:DPWSCB_ShutdownEx (0x135940) stub
+    fixme:win:EnumDisplayDevicesW ((null),0,0x3395a8,0x00000000), stub!
+    err:quartz:GetClassMediaFile Media class not found
+    fixme:quartz:Parser_QueryInterface No interface for {37d84f60-42cb-11ce-8135-00aa004bb851}!
+    fixme:quartz:MPEGSplitter_query_accept MPEG-1 system streams not yet supported.
