@@ -34,9 +34,10 @@ GOG installer v1 again?
 
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.3.27
-    - Install path Program Files/GOG.com/
+    - Install path Program Files/GOG.com/Freespace 2/
     - Shortcuts:
-        * Manual	["Freespace 2/MANUAL.PDF" ]
-        * Readme	["Freespace 2/readme.txt" ]
-        * Reference card	["Freespace 2/refcard.pdf" ]
-        * Freespace 2	["Freespace 2/FS2.exe" ]
+
+        * Manual	["MANUAL.PDF" ]
+        * Readme	["readme.txt" ]
+        * Reference card	["refcard.pdf" ]
+        * Freespace 2	["FS2.exe" ]
