@@ -25,7 +25,7 @@ Debug:
     fixme:quartz:Parser_QueryInterface No interface for {37d84f60-42cb-11ce-8135-00aa004bb851}!
     fixme:quartz:MPEGSplitter_query_accept MPEG-1 system streams not yet supported.
 
-* Make rOpenGL the default (Blade.config):
+Make rOpenGL the default (Blade.config):
 
     -0000000: 0700 0000 0400 0000 0100 0000            ............
     +0000000: 0700 0000 0500 0000 0100 0000            ............
