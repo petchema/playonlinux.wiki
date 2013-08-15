@@ -10,6 +10,8 @@
         * rOpenGL => same thing (?)
         * So far, the game has been true to its name :p
         * Problem is with the playback of the intro .mpg video
+    - WineHQ "Mouse bug fixed in wine 1.5.1" http://appdb.winehq.org/objectManager.php?sClass=version&iId=10295
+        * Not experienced (yet)
 
 Debug:
 
