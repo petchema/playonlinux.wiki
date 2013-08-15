@@ -11,6 +11,7 @@
         * So far, the game has been true to its name :p
         * Problem is with the playback of the intro .mpg video
             * devenum, quartz, ffdshow, now get sound but no visual
+            * tweak ffdshow: POL_Wine rundll32.exe ffdshow.ax,configure
     - WineHQ "Mouse bug fixed in wine 1.5.1" http://appdb.winehq.org/objectManager.php?sClass=version&iId=10295
         * Not experienced (yet)
 
