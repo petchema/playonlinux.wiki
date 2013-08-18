@@ -16,6 +16,8 @@
             * Also works by downgrading to 1.3.27
             * 1.3.28: stuck?
             * 1.3.29, 1.3.30, 1.3.32: black screen
+    - can use rOpenGL on nVidia by disabling the GL_KTX_buffer_region extension (thanks to the AppDB)
+        * Performance is really good, some 2D gfx (loading screen,...) are missing though (only the progress bar shows up)
     - WineHQ "Mouse bug fixed in wine 1.5.1" http://appdb.winehq.org/objectManager.php?sClass=version&iId=10295
         * Not experienced (yet)
 
