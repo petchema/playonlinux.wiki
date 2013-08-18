@@ -14,7 +14,7 @@
             * tweak ffdshow: POL_Wine rundll32.exe ffdshow.ax,configure
             * finally got it working by using gdi renderer, but this is probably not practical
             * Also works by downgrading to 1.3.27
-            * 1.3.32: broken
+            * 1.3.30, 1.3.32: black screen
     - WineHQ "Mouse bug fixed in wine 1.5.1" http://appdb.winehq.org/objectManager.php?sClass=version&iId=10295
         * Not experienced (yet)
 
