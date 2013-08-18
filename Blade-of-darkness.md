@@ -12,6 +12,7 @@
         * Problem is with the playback of the intro .mpg video
             * devenum, quartz, ffdshow, now get sound but no visual
             * tweak ffdshow: POL_Wine rundll32.exe ffdshow.ax,configure
+            * finally got it working by using gdi renderer, but this is probably not practical
     - WineHQ "Mouse bug fixed in wine 1.5.1" http://appdb.winehq.org/objectManager.php?sClass=version&iId=10295
         * Not experienced (yet)
 
