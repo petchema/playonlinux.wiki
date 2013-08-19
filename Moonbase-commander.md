@@ -5,3 +5,4 @@
         * Moonbase Commander	["moonbase.exe" ]
         * Readme	["Readme.txt" ]
         * Manual	["Manual.pdf" ]
+    - According to the AppDB the game can be run multiplayer using native directplay
