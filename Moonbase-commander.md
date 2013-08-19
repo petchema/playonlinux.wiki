@@ -1,0 +1,7 @@
+* PlayOnLinux 4.2.2-dev
+    - Tested with 1.4.1
+    - Install path GOG Games/Moonbase Commander/
+    - Shortcuts:
+        * Moonbase Commander	["moonbase.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["Manual.pdf" ]
