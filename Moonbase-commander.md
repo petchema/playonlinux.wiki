@@ -6,3 +6,4 @@
         * Readme	["Readme.txt" ]
         * Manual	["Manual.pdf" ]
     - According to the AppDB the game can be run multiplayer using native directplay
+        * Could play on LAN alright, but when leaving the game, it froze
