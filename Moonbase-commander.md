@@ -7,3 +7,5 @@
         * Manual	["Manual.pdf" ]
     - According to the AppDB the game can be run multiplayer using native directplay
         * Could play on LAN alright, but when leaving the game, it froze
+        * If it's bug #29499, try Wine 1.5.27+?
+
