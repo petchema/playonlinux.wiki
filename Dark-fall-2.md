@@ -8,3 +8,13 @@
         * Dark Fall - Lights Out [lightsout.exe]
         * Manual                 [manual.pdf]
         * Readme                 [Readme.txt]
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.3
+    - Install path GOG Games/Dark Fall - Lights Out/
+    - Shortcuts:
+        * Dark Fall - Lights Out	["DarkFall2.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["manual.pdf" ]
