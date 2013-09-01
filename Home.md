@@ -17,7 +17,7 @@ PlayOnLinux
 * [Compilation logs] (http://www.playonlinux.com/wine/logs/)
 
 PlayOnLinux forums
-* Disk space management (http://www.playonlinux.com/en/topic-10841-PoL_Directory_Location.html)
+* [PlayOnLinux and disk space] (http://www.playonlinux.com/en/topic-10841-PoL_Directory_Location.html)
 * [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
 
 Useful links:
