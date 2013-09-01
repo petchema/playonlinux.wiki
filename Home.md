@@ -16,6 +16,10 @@ PlayOnLinux
 * [Wine patches] (https://github.com/PlayOnLinux/wine-patches)
 * [Compilation logs] (http://www.playonlinux.com/wine/logs/)
 
+PlayOnLinux forums
+* Disk space management (http://www.playonlinux.com/en/topic-10841-PoL_Directory_Location.html)
+* [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
+
 Useful links:
 
 * [Inno Setup command line parameters] (http://unattended.sourceforge.net/InnoSetup_Switches_ExitCodes.html)
@@ -34,7 +38,6 @@ Useful links:
 * Enable raw sockets thru capabilities: http://appdb.winehq.org/objectManager.php?sClass=version&iId=17268
 
 * DOSBox compatibility page http://www.dosbox.com/comp_list.php?letter=a
-* [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
 * [dotnet* and Wine versions compatibility (GNU_Raziel)] (http://www.playonlinux.com/en/topic-10364-dotnet30_error.html)
 * VOGONS (very old games on new systems) forums: http://vogons.zetafleet.com/
 
