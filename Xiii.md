@@ -30,5 +30,5 @@
 * PlayOnLinux 4.2.2-dev
     * Tested with Wine 1.5.29, nvidia driver 313.18
         - no change
-    * Tested with Wine 1.7.2
+    * Tested with Wine 1.6, 1.7.2
         - finally fixed, thank you, thank you, thank you! :)
