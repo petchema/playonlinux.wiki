@@ -20,6 +20,7 @@ PlayOnLinux forums
 * [PlayOnLinux and disk space] (http://www.playonlinux.com/en/topic-10841-PoL_Directory_Location.html)
 * ["Not all failures are errors"] (http://www.playonlinux.com/en/topic-10851-4.html)
 * [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
+* [PlayOnLinux and PulseAudio] (http://www.playonlinux.com/en/issue-1314.html)
 
 Useful links:
 
