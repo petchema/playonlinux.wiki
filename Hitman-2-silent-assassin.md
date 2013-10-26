@@ -11,3 +11,5 @@
         * Workaround is to disable environmental bump mapping
             - "DisableEMBM 1" >> Hitman2.ini
         * Still present in 1.5.27
+        * Still present in 1.7.4
+
