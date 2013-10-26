@@ -29,6 +29,7 @@ GOG Installer v2
         - 1.3.37, 1.3.32 slow
         - 1.3.29 slow?
         - 1.3.28 no sound, complains about DirectSound
+        - 1.6, 1.7.4 slow
 
 GOG installer v1 again?
 
