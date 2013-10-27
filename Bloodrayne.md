@@ -26,4 +26,4 @@ GOG installer v2
         * Configuration décodeur audio	["windows/system32/rundll32.exe" ffdshow.ax,configureAudio]
         * Configuration décodeur vidéo	["windows/system32/rundll32.exe" ffdshow.ax,configure]
         * Configuration VFW	["windows/system32/rundll32.exe" ff_vfw.dll,configureVFW]
-
+    - Wine 1.6: cutscene.exe crashes upon starting second video
