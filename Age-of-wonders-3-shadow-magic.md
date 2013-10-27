@@ -30,3 +30,15 @@
     * Cursor: colors helps a lot
 
 * **renice wineserver!!**
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Age of Wonders - Shadow Magic/
+    - Shortcuts:
+        * Age of Wonders - Shadow Magic	["Launcher.exe" AoWSMCompat]
+        * Readme	["Readme.html" ]
+        * Quickplay Guide	["QuickStart.pdf" ]
+        * Settings	["AoWSMSetup.exe" ]
+        * Editor	["AoWSMEd.exe" ]
