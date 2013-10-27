@@ -13,3 +13,17 @@
 * PlayOnLinux 4.1.4-dev
     - Tested with Wine 1.4, 1.5.8
     - Crashes right away Unhandled page fault on write access to 0x01526000 at address 0x59dd81 (thread 0009)
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with With 1.5.15
+    - Install path GOG Games/BloodRayne/
+    - Shortcuts:
+        * BloodRayne	["rayne.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["manual.pdf" ]
+        * Configuration décodeur audio	["windows/system32/rundll32.exe" ffdshow.ax,configureAudio]
+        * Configuration décodeur vidéo	["windows/system32/rundll32.exe" ffdshow.ax,configure]
+        * Configuration VFW	["windows/system32/rundll32.exe" ff_vfw.dll,configureVFW]
+
