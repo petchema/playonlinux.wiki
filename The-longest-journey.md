@@ -9,3 +9,12 @@
         * http://bugs.winehq.org/show_bug.cgi?id=11819
         * Set of patches for 1.3.32 to make it work (almost perfectly) http://appdb.winehq.org/objectManager.php?sClass=version&iId=8015 "Playable with wine 1.3.32 + patches"
     * GPF on exit
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.3.32-tlj
+    - Install path GOG Games/The Longest Journey/
+    - Shortcuts:
+        * The Longest Journey	["game.exe" ]
+    - "game: RootPath Registry information missing!"
