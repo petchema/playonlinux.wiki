@@ -22,3 +22,14 @@ config.ini:
     bUseHardware=0
     bUse32BitsSprites=0
     bUse32BitsScreen=0
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Return to Mysterious Island/
+    - Shortcuts:
+        * Return to Mysterious Island	["RtMI.exe" ]
+        * Readme	["[EN] ReadMe.txt" ]
+        * Manual	["RTMI_Manual_EN.pdf" ]
+        * Language Setup	["Language.exe" ]
