@@ -8,3 +8,14 @@
         - Settings              [ColdWarAssaultPreferences.exe]
         - Manual                [Manual.pdf]
         - Readme                [Readme.txt]
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Arma Cold War Assault/
+    - Shortcuts:
+        * Arma Cold War Assault	["ColdWarAssault.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["manual.pdf" ]
+        * Settings	["ColdWarAssaultPreferences.exe" ]
