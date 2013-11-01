@@ -27,3 +27,26 @@ Registry diff:
     "EO_VidTit"="0"
     "RunAutoDet"="0"
 
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Original War/
+    - Shortcuts:
+        * Original War	["Owar.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
+        * The Original War Editor and SAIL	["Help/English/Index.htm" ]
+        * Dedicated Server	["OwarDedicated.exe" ]
+        * GM Editor	["GM_Editor.exe" ]
+        * GM View	["gm_view.exe" ]
+        * Grndsec	["grndsec.exe" ]
+        * PRCiX	["PRCiX.exe" ]
+        * PakView	["PakView.exe" ]
+        * OWP Validator	["OWP_Validator.exe" ]
+        * XichtEd	["XichtEd.exe" ]
+        * Editor	["ow_editor.exe" ]
+        * Title Creator	["Utils/TitleCreator/Titulky.exe" ]
+        * Mod Launcher	["ModLauncher.exe" ]
+        * Mod Setup Creator	["Utils/MMSC/Meaaov_ModSetupCompiler.exe" ]
+
