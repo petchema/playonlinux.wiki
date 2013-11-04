@@ -21,7 +21,7 @@ PlayOnLinux forums
 * ["Not all failures are errors"] (http://www.playonlinux.com/en/topic-10851-4.html)
 * [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
 * [PlayOnLinux and PulseAudio] (http://www.playonlinux.com/en/issue-1314.html)
-* [Associate an extension to an application] (http://www.playonlinux.com/en/commentaires-1048.html)
+* [Associate an extension with an application] (http://www.playonlinux.com/en/commentaires-1048.html)
 
 Useful links:
 
