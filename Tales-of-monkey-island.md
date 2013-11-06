@@ -21,3 +21,6 @@ GOG installer v2
         * Chapter 3 - Lair of the Leviathan	["Lair of the Leviathan/MonkeyIsland103.exe" ]
         * Chapter 4 - The Trial and Execution of Guybrush Threepwood	["The Trial and Execution of Guybrush Threepwood/MonkeyIsland104.exe" ]
         * Chapter 5 - Rise of the Pirate God	["Rise of the Pirate God/MonkeyIsland105.exe" ]
+    - Gfx quirk: squares around left hand fumes
+        * 1.4.1, 1.6, 1.7.0: present
+        * 1.7.5: fixed?
