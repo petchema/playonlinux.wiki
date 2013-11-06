@@ -19,3 +19,13 @@
     - Wine 1.5.1, 1.5.5, 1.5.12: extremely slow rendering
     - Wine 1.5.10: crash
     - Wine 1.5.13, 1.5.15, 1.5.22, 1.5.27: very good performance
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.15
+    - Install path GOG Games/Abe's Oddysee/
+    - Shortcuts:
+        * Abe's Oddysee	["AbeWin.exe" ]
+        * Readme	["README.TXT" ]
+        * Manual	["manual.pdf" ]
