@@ -22,3 +22,4 @@ GOG installer v2
         * Episode 3 - Citizen Brown	["Episode 3 - Citizen Brown/BackToTheFuture103.exe" ]
         * Episode 4 - Double Visions	["Episode 4 - Double Visions/BackToTheFuture104.exe" ]
         * Episode 5 - OUTATIME	["Episode 5 - OUTATIME/BackToTheFuture105.exe" ]
+    - Performance much improved with Wine 1.6
