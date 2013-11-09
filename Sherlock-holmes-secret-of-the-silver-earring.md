@@ -15,3 +15,13 @@
     - Tested with Wine 1.5.17
     - Could only reproduce a similar problem by forcing the game fullscreen on my 16:9 monitor
 
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Sherlock Holmes - Secret of the Silver Earring/
+    - Shortcuts:
+        * Sherlock Holmes - Secret of the Silver Earring	["game.exe" ]
+        * Manual	["manual.pdf" ]
+        * Settings	["setup.exe" ]
+
