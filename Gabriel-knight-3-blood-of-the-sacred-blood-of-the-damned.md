@@ -11,3 +11,13 @@
         * http://bugs.winehq.org/show_bug.cgi?id=26566
         * DDrawRendering = gdi forces software rendering
     - According to http://www.sierrahelp.com/Games/GabrielKnight/GK3Help.html GK3.exe accepts -width and -height parameters
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Gabriel Knight 3/
+    - Shortcuts:
+        * Gabriel Knight 3	["GK3.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
