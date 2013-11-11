@@ -17,3 +17,4 @@ GOG Installer v2
         * Advent Rising	["System/advent.exe" ]
         * Readme	["Help/ReadMe.int.txt" ]
         * Manual	["manual.pdf" ]
+    - With Offscreen rendering = backbuffer, crashes after first 3D part (X Error of failed request:  GLXBadContextTag   Major opcode of failed request:  153 (GLX)   Minor opcode of failed request:  5 (X_GLXMakeCurrent))
