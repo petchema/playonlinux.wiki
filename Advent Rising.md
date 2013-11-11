@@ -19,3 +19,4 @@ GOG Installer v2
         * Manual	["manual.pdf" ]
     - With Offscreen rendering = backbuffer, crashes after first 3D part (X Error of failed request:  GLXBadContextTag   Major opcode of failed request:  153 (GLX)   Minor opcode of failed request:  5 (X_GLXMakeCurrent))
     - Wine 1.6: slowdowns, sound bubbling
+    - But after Advent Revising patch, it needs Offscreen rendering = backbuffer; I should probably investigate settings changes
