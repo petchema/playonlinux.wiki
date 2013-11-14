@@ -7,3 +7,12 @@ GOG installer v2
         * Tropico 3 Gold	["tropico3.exe" ]
         * Manual	["Manual.pdf" ]
         * Language Setup	["Language.exe" ]
+    - Set both manual and game language ourselves?
+
+    -[Software\\Haemimont Games\\Tropico3]
+    +[Software\\Haemimont Games\\Tropico3]
+     "AppName"="Tropico 3"
+    -"Language"="English"
+    +"Language"="French"
+     "Path"="C:\\GOG Games\\Tropico 3 GOLD\\"
+     "Version"="2.01.475"
