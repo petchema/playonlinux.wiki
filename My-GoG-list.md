@@ -1,4 +1,4 @@
-(Page generated 2013-10-24 22:53, do not edit)
+(Page generated 2013-11-14 20:55, do not edit)
 * [1nsane (done)] (1nsane) (petch)
 * [Advent Rising (done)] (Advent-Rising) (petch)
 * [Age of Wonders (done)] (Age-of-Wonders) (petch)
@@ -257,6 +257,7 @@
 * [Total Annihilation: Commander Pack (done)] (Total-Annihilation-Commander-Pack) (petch)
 * [Total Annihilation: Kingdoms + Expansion (done)] (Total-Annihilation-Kingdoms-Plus-Expansion) (petch)
 * [Treasure Adventure Game (broken)] (Treasure-Adventure-Game) (petch)
+* [Tropico 3 Gold Edition (done)] (Tropico-3) (TonyFlow)
 * [Two Worlds (done)] (Two-Worlds) (petch)
 * [Two Worlds 2: Epic Edition (new)] (Two-Worlds-2)
 * [Tyrian 2000 (done)] (Tyrian-2000) (petch)
