@@ -9,6 +9,8 @@ GOG installer v2
         * Language Setup	["Language.exe" ]
     - Set both manual and game language ourselves?
 
+Registry:
+
     -[Software\\Haemimont Games\\Tropico3]
     +[Software\\Haemimont Games\\Tropico3]
      "AppName"="Tropico 3"
