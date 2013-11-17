@@ -25,6 +25,8 @@ GOG installer v2
         * Manual	["manual.pdf" ]
     - Without /nogui, crashes at the end of installation:
 
+Debug dump:
+
     wine: Unhandled page fault on read access to 0x7da7a37d at address 0x7da7a37d (thread 0033), starting debugger...
     Unhandled exception: page fault on read access to 0x7da7a37d in 32-bit code (0x7da7a37d).
     Register dump:
