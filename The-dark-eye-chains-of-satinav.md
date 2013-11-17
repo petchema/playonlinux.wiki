@@ -6,3 +6,7 @@ GOG installer v2
     - Shortcuts:
         * The Dark Eye - Chains of Satinav	["satinav.exe" ]
         * Settings	["VisionaireConfigurationTool.exe" ]
+    - hmdai tweaks:
+        * Unset SDL_AUDIODRIVER before running the game
+        * Create C:\tmp in the virtual drive
+            - My guess is that it's another environment variable leak
