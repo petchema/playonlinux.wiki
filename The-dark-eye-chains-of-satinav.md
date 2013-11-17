@@ -9,4 +9,4 @@ GOG installer v2
     - hmdai tweaks:
         * Unset SDL_AUDIODRIVER before running the game
         * Create C:\tmp in the virtual drive
-            - My guess is that it's another environment variable leak
+            - My guess is that it's another environment variable leak - or lack of one
