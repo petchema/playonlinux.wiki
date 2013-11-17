@@ -19,3 +19,22 @@ feeble.ini:
     gameid=feeble
     language=en
     savepath=C:\Program Files\GOG.com\The Feeble Files\
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with 1.4-scummvm_support
+    - Install path GOG Games/The Feeble Files/
+    - Shortcuts:
+        * The Feeble Files	["ScummVM/scummvm.exe" -c "C:\GOG Games\The Feeble Files\feeble.ini" feeble]
+        * Manual	["manual.pdf" ]
+
+feeble.ini:
+
+    [feeble]
+    description=The Feeble Files
+    path=C:\GOG Games\The Feeble Files
+    platform=windows
+    gameid=feeble
+    language=en
+    savepath=C:\GOG Games\The Feeble Files
