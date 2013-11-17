@@ -23,8 +23,9 @@ GOG installer v2
         * The Nations Gold	["bin/game.exe" ]
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
-    - With or without /nogui, crashes at the end of installation
+    - With or without /nogui, crashes at the end of installation. Same with 1.5.17
     - Installer works fine with 1.6.1, but game is significantly slower
+    - 1.5.31: sound harmonics
 
 Debug dump:
 
