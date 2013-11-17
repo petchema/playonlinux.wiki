@@ -23,7 +23,7 @@ GOG installer v2
         * The Nations Gold	["bin/game.exe" ]
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
-    - Without /nogui, crashes at the end of installation:
+    - With or without /nogui, crashes at the end of installation:
 
 Debug dump:
 
