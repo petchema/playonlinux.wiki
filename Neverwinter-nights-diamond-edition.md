@@ -39,3 +39,4 @@ GOG Installer v2
         * Neverwinter Nights (Safe Mode)	["nwmain.exe" +TestNewModule "xyz"]
         * Settings	["nwconfig.exe" ]
         * NWN Toolset	["nwtoolset.exe" ]
+    - Tested up to 1.7.6, black screen after videos
