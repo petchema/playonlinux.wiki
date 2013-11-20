@@ -23,3 +23,4 @@ GOG installer v2
     - Shortcuts:
         * Star Wolves	["StarWolves.exe" ]
         * Manual	["manual.pdf" ]
+    - Wine 1.6.1, 1.7.6: slow menus
