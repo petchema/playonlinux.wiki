@@ -13,3 +13,14 @@
     - sh install-copy ~/'.PlayOnLinux/wineprefix/ArxFatalis_gog/drive_c/Program Files/GOG.com/Arx Fatalis/' ~/.local/share/arx
    - Install arx binary the way you want (distro package, tarball...)
    - If you're confident it works, you can uninstall Arx Fatalis from PlayOnLinux.
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.0
+    - Install path GOG Games/Arx Fatalis/
+    - Shortcuts:
+        * Arx Fatalis	["ARX.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["manual.pdf" ]
+        * Map	["map.pdf" ]
