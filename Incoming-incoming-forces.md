@@ -43,3 +43,16 @@ worth documenting and installing them separately.
             - Incoming Forces Manual [Incoming Forces\Manual.pdf]
             - Incoming Forces Readme [Incoming Forces\asc\language\manuals\English_readme.txt]
         * Visual C++ crash, R6034
+
+GOG Installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Incoming and Incoming Forces/
+    - Shortcuts:
+        * Incoming	["Incoming/incoming.exe" ]
+        * Readme	["Incoming/readme.txt" ]
+        * Manual	["Incoming/Manual.pdf" ]
+        * Incoming Forces	["Incoming Forces/forces.exe" ]
+        * Readme	["Incoming Forces/asc/language/manuals/English_readme.txt" ]
+        * Manual	["Incoming Forces/Manual.pdf" ]
