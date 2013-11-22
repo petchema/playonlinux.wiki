@@ -24,6 +24,7 @@ GOG installer v2
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
     - With or without /nogui, crashes at the end of installation. Same with 1.5.17
+        * Has fixed itself, must have been some fluke with a driver or a library version
     - Installer works fine with 1.6.1, but game is significantly slower
     - 1.5.31: sound harmonics
 
