@@ -1,4 +1,4 @@
-(Page generated 2013-11-17 11:37, do not edit)
+(Page generated 2013-11-23 02:24, do not edit)
 * [1nsane (done)] (1nsane) (petch)
 * [Advent Rising (done)] (Advent-Rising) (petch)
 * [Age of Wonders (done)] (Age-of-Wonders) (petch)
@@ -213,6 +213,7 @@
 * [Shadowgrounds (wip)] (Shadowgrounds) (petch)
 * [Shadow Warrior Complete (done)] (Shadow-Warrior) (petch)
 * [Sherlock Holmes: Secret of the Silver Earring (done)] (Sherlock-Holmes-Secret-Of-The-Silver-Earring) (petch)
+* [Shogo: Mobile Armor Division (done)] (Shogo-Mobile-Armor-Division) (VisitntX)
 * [Sid Meier's Alpha Centauri™ (done)] (Sid-Meiers-Alpha-Centauri) (petch)
 * [Silver (done)] (Silver) (petch)
 * [SimCity 2000™ Special Edition (done)] (Simcity-2000-Se) (petch)
