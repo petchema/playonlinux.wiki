@@ -33,3 +33,16 @@ Native demo http://demofiles.linuxgamepublishing.com/shadowgrounds/shadowgrounds
         - Readme [Readme.txt]
         - Weapon Chart [weapon_chart.pdf]
     * Need to install WMP10
+
+GOG Installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.15
+    - Install path GOG Games/Shadowgrounds/
+    - Shortcuts:
+        * Shadowgrounds	["Shadowgrounds Launcher.exe" ]
+        * Readme	["Readme.txt" ]
+        * Manual	["Manual.pdf" ]
+        * Editor Manual	["EditorManual.rtf" ]
+        * Weapon Chart	["weapon_chart.pdf" ]
+        * Shadowgrounds Editor	["Shadowgrounds Editor.exe" ]
