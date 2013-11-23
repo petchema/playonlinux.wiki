@@ -46,3 +46,4 @@ GOG Installer v2
         * Editor Manual	["EditorManual.rtf" ]
         * Weapon Chart	["weapon_chart.pdf" ]
         * Shadowgrounds Editor	["Shadowgrounds Editor.exe" ]
+    - 1.5.15, 1.6.1, 1.7.6: still random crashes on tabbing
