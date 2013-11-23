@@ -8,3 +8,4 @@
         * Manual	["MANUAL.PDF" ]
         * Help	["shogo.hlp" ]
         * Reference Card	["RefCard.pdf" ]
+    - Immediately returns control with exitcode != 0
