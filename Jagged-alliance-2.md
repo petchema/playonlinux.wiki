@@ -21,3 +21,4 @@ GOG installer v2
         * Jagged Alliance 2	["ja2.exe" ]
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
+    - Exitcode != 0 on exit?
