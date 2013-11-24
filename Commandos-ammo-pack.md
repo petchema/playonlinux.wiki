@@ -26,8 +26,3 @@ GOG installer v2
         * Commandos - Beyond The Call Of Duty	["Commandos 1 Beyond The Call Of Duty/coman_mp.exe" ]
         * Manual	["Commandos 1 Beyond The Call Of Duty/Manual.pdf" ]
         * Dedicated Server	["Commandos 1 Beyond The Call Of Duty/mpserver.exe" ]
-        * Uninstall Commandos Ammo Pack	["unins000.exe" ]
-        * Configuration décodeur audio	["windows/system32/rundll32.exe" ffdshow.ax,configureAudio]
-        * Configuration décodeur vidéo	["windows/system32/rundll32.exe" ffdshow.ax,configure]
-        * Configuration VFW	["windows/system32/rundll32.exe" ff_vfw.dll,configureVFW]
-        * Désinstaller ffdshow	["Program Files/ffdshow/unins000.exe" ]
