@@ -22,3 +22,4 @@ GOG installer v2
         * Hitman 2 Silent Assassin	["hitman2.exe" ]
         * Manual	["manual.pdf" ]
         * Config	["config.exe" ]
+    - Wine 1.7.7: No change with environmental bump mapping issue
