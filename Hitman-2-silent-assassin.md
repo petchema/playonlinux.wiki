@@ -13,3 +13,12 @@
         * Still present in 1.5.27
         * Still present in 1.7.4
 
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Hitman 2 Silent Assassin/
+    - Shortcuts:
+        * Hitman 2 Silent Assassin	["hitman2.exe" ]
+        * Manual	["manual.pdf" ]
+        * Config	["config.exe" ]
