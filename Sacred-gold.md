@@ -28,3 +28,4 @@ GOG installer v2
         * Quickstart	["Quickstart.pdf" ]
         * Settings	["Config.exe" ]
         * Dedicated Gameserver	["GameServer.exe" ]
+    - Wine 1.6.1: crash on game exit
