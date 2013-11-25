@@ -25,3 +25,13 @@
         * Readme                     [README.TXT]
     - Wrong colors (flashy pink and green), 2x too narrow (32/16 depth bug?)
     - crashes when losing focus
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Runaway - A Road Adventure/
+    - Shortcuts:
+        * Runaway - A Road Adventure	["Runaway.exe" ]
+        * Readme	["README.TXT" ]
+        * Manual	["manual.pdf" ]
