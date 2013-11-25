@@ -35,3 +35,4 @@ GOG installer v2
         * Runaway - A Road Adventure	["Runaway.exe" ]
         * Readme	["README.TXT" ]
         * Manual	["manual.pdf" ]
+    - Tested with Wine 1.6.1: same missing sounds without dsound component
