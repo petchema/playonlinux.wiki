@@ -29,3 +29,4 @@ GOG installer v2
         * Unreal 2	["System/Unreal2.exe" ]
         * Readme	["Help/Readme.txt" ]
         * Manual	["Help/Manual.pdf" ]
+    - Test with Wine 1.6.1: slight sound bubbling, slowdowns
