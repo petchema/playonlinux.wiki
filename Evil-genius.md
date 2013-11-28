@@ -9,3 +9,13 @@
         * Manual (French)	["Manual_FR.pdf" ]
         * Evil Genius	["ReleaseExe/EvilGeniusExeStub-Release.exe" ]
     - Tips http://pcgamingwiki.com/wiki/Evil_Genius
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Evil Genius/
+    - Shortcuts:
+        * Evil Genius	["ReleaseExe/EvilGeniusExeStub-Release.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["manual.pdf" ]
