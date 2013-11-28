@@ -13,3 +13,4 @@
     - Did not detect 3D video card
         - dxdiag helps go further, but game dereferences a null pointer soon after that
         - Game starts by adding d3dx9
+    - http://www.playonlinux.com/en/topic-10009-Neverwinter_Nights_2_GOG_edition.html
