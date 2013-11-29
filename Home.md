@@ -60,3 +60,5 @@ Useful links:
 * [UNIX Toolbox] (http://cb.vu/unixtoolbox.xhtml)
 
 * [Desktop Menu Category Registry] (http://standards.freedesktop.org/menu-spec/menu-spec-1.0.html#category-registry)
+
+* [GOG installer v2 problem under Wine (bug report #32451)] (http://bugs.winehq.org/show_bug.cgi?id=32451)
