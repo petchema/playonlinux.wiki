@@ -43,3 +43,6 @@ GOG Installer v2
     - Tested with Wine 1.7.2
         * Missing music (but not voices)
         * Still no health gauge, despite AppDB claim
+    - Tested with Wine 1.7.7
+        * Music again, good performance, but still no health gauge
+        * The latter must be related to something else than Wine (video driver?)
