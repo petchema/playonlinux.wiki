@@ -40,3 +40,6 @@ GOG Installer v2
     - Tested with Wine 1.6.1
         * Much better performance
         * Still missing health gauge
+    - Tested with Wine 1.7.2
+        * Missing music (but not voices)
+        * Still no health gauge, despite AppDB claim
