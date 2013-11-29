@@ -35,3 +35,8 @@ GOG Installer v2
     - Fails with wine: Unimplemented function msvcp80.dll.??0?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z called at address 0x7b83ba92 (thread 0025), starting debugger...
         * Fixed with Wine 1.5.8
         * Wine 1.5.18 has more Witcher fixes, switching to 1.5.18
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.6.1
+        * Much better performance
+        * Still missing health gauge
