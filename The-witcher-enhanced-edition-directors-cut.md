@@ -40,8 +40,8 @@ GOG Installer v2
     - Tested with Wine 1.6.1
         * Much better performance
         * Still missing health gauge (red bar on top)
-    - Tested with Wine 1.7.2
+    - Tested with Wine 1.7.0, 1.7.1, 1.7.2, 1.7.5
         * Missing music (but not voices)
         * health gauge
-    - Tested with Wine 1.7.7
+    - Tested with Wine 1.7.6, 1.7.7
         * Music again, good performance, health gauge
