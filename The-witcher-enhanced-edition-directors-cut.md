@@ -39,10 +39,9 @@ GOG Installer v2
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.6.1
         * Much better performance
-        * Still missing health gauge
+        * Still missing health gauge (red bar on top)
     - Tested with Wine 1.7.2
         * Missing music (but not voices)
-        * Still no health gauge, despite AppDB claim
+        * health gauge
     - Tested with Wine 1.7.7
-        * Music again, good performance, but still no health gauge
-        * The latter must be related to something else than Wine (video driver?)
+        * Music again, good performance, health gauge
