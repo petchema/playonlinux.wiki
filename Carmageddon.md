@@ -232,6 +232,7 @@ GOG installer v2
         * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGCARMAGEDDONSPLAT]
         * Multiplayer	["DOSBOX/GOGDOSConfig.exe" GOGCARMAGEDDONSPLAT NET  ]
         * nGlide Settings	["DOSBOX/nglide_config.exe" ]
+    - Car Splat: exitcode != 0 (bad luck?)
 
 dosboxCARMA.conf:
 
