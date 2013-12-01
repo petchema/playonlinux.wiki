@@ -217,3 +217,411 @@ dosboxCARSPLAT3dfx_server.conf:
     cd CARSPLAT
     VOODO2C.EXE -vrush
     exit
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with 1.4-dos_support_0.6
+    - Install path GOG Games/Carmageddon/
+    - Shortcuts:
+        * Carmageddon	["DOSBOX/dosbox.exe" -conf "..\dosboxCARMA.conf" -conf "..\dosboxCARMA_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGCARMAGEDDON]
+        * Multiplayer	["DOSBOX/GOGDOSConfig.exe" GOGCARMAGEDDON NET  ]
+        * nGlide Settings	["DOSBOX/nglide_config.exe" ]
+        * Carmageddon Splat Pack	["DOSBOX/dosbox.exe" -conf "..\dosboxCARSPLAT.conf" -conf "..\dosboxCARSPLAT_single.conf" -noconsole -c exit]
+        * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGCARMAGEDDONSPLAT]
+        * Multiplayer	["DOSBOX/GOGDOSConfig.exe" GOGCARMAGEDDONSPLAT NET  ]
+        * nGlide Settings	["DOSBOX/nglide_config.exe" ]
+
+dosboxCARMA.conf:
+
+    [dosbox]
+    memsize=63
+    [cpu]
+    core=dynamic
+    cputype=auto
+    cycles=max
+    [mixer]
+    rate=44100
+    blocksize=1024
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=44100
+    [glide]
+    glide=false
+
+dosboxCARMA_single.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    
+    [autoexec]
+    @echo off
+    cls
+    mount c ".." -freesize 100000
+    imgmount d "..\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    cls
+    
+    @ECHO ESC[40;1m
+    @ECHO  ----------------------------
+    @ECHO  Carmageddon
+    @ECHO  ----------------------------
+    @ECHO     *SINGLE PLAYER*  
+    @ECHO on
+    @ECHO off
+    @ECHO  1) Carmageddon 3DFX        
+    @ECHO  2) Carmageddon
+    @ECHO on
+    @ECHO off   
+    @ECHO  ----------------------------
+    @ECHO  3) exit program             
+    @ECHO  ----------------------------
+    @ECHO ESC[0m
+    @ECHO on 
+    @choice /c123 /s Which version do you want to play? [1-3]: /n
+    
+    if errorlevel 3 goto exit
+    if errorlevel 2 goto car
+    if errorlevel 1 goto car3dfx
+    
+    :car3dfx
+    cls
+    CONFIG -set "glide=true"
+    CONFIG -set "grport=600"
+    CONFIG -set "lfb=full"
+    cls
+    3dfx.exe
+    exit
+    
+    :car
+    cls
+    voodo2c.exe -novoodoo
+    cls
+    exit
+    
+    :exit
+    exit
+
+dosboxCARMA_client.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    
+    [autoexec]
+    @echo off
+    cls
+    mount c ".." -freesize 100000
+    imgmount d "..\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    IPXNET CONNECT 127.0.0.1
+    cls
+    @ECHO ESC[40;1m
+    @ECHO  ----------------------------
+    @ECHO  Carmageddon
+    @ECHO  ----------------------------
+    @ECHO     *MULTIPLAYER - CLIENT*  
+    @ECHO on
+    @ECHO off
+    @ECHO  1) Carmageddon 3DFX        
+    @ECHO  2) Carmageddon
+    @ECHO on
+    @ECHO off   
+    @ECHO  ----------------------------
+    @ECHO  3) exit program             
+    @ECHO  ----------------------------
+    @ECHO ESC[0m
+    @ECHO on 
+    @choice /c123 /s Which version do you want to play? [1-3]: /n
+    
+    if errorlevel 3 goto exit
+    if errorlevel 2 goto car
+    if errorlevel 1 goto car3dfx
+    
+    :car3dfx
+    cls
+    CONFIG -set "glide=true"
+    CONFIG -set "grport=600"
+    CONFIG -set "lfb=full"
+    cls
+    3dfx.exe
+    cls
+    exit
+    
+    :car
+    cls
+    voodo2c.exe -novoodoo
+    cls
+    exit
+    
+    :exit
+    exit
+
+dosboxCARMA_server.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    
+    [autoexec]
+    @echo off
+    cls
+    mount c ".." -freesize 100000
+    imgmount d "..\CARMA\GAME.DAT" -t cdrom -fs iso
+    c:
+    cd CARMA
+    IPXNET STARTSERVER
+    cls
+    @ECHO ESC[40;1m
+    @ECHO  ----------------------------
+    @ECHO  Carmageddon
+    @ECHO  ----------------------------
+    @ECHO     *MULTIPLAYER - HOST*  
+    @ECHO on
+    @ECHO off
+    @ECHO  1) Carmageddon 3DFX        
+    @ECHO  2) Carmageddon
+    @ECHO on
+    @ECHO off   
+    @ECHO  ----------------------------
+    @ECHO  3) exit program             
+    @ECHO  ----------------------------
+    @ECHO ESC[0m
+    @ECHO on 
+    @choice /c123 /s Which version do you want to play? [1-3]: /n
+    
+    if errorlevel 3 goto exit
+    if errorlevel 2 goto car
+    if errorlevel 1 goto car3dfx
+    
+    :car3dfx
+    cls
+    CONFIG -set "glide=true"
+    CONFIG -set "grport=600"
+    CONFIG -set "lfb=full"
+    cls
+    3dfx.exe
+    cls
+    exit
+    
+    :car
+    cls
+    voodo2c.exe -novoodoo
+    cls
+    exit
+    
+    :exit
+    exit
+
+dosboxCARSPLAT.conf:
+
+    [dosbox]
+    memsize=63
+    [cpu]
+    core=dynamic
+    cputype=auto
+    cycles=max
+    [mixer]
+    rate=44100
+    blocksize=1024
+    prebuffer=240
+    [sblaster]
+    sbtype=sb16
+    sbbase=220
+    irq=5
+    dma=1
+    hdma=5
+    sbmixer=true
+    oplmode=auto
+    oplemu=default
+    oplrate=44100
+    [glide]
+    glide=false
+
+dosboxCARSPLAT_single.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    
+    [autoexec]
+    @echo off
+    cls
+    mount c ".." -freesize 100000
+    imgmount d "..\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    cls
+    c:
+    cd CARSPLAT
+    cls
+    @ECHO ESC[40;1m
+    @ECHO  ----------------------------
+    @ECHO  Carmageddon Splat Pack
+    @ECHO  ----------------------------
+    @ECHO     *SINGLE PLAYER*  
+    @ECHO on
+    @ECHO off
+    @ECHO  1) Splat Pack 3DFX        
+    @ECHO  2) Splat Pack
+    @ECHO on
+    @ECHO off   
+    @ECHO  ----------------------------
+    @ECHO  3) exit program             
+    @ECHO  ----------------------------
+    @ECHO ESC[0m
+    @ECHO on 
+    @choice /c123 /s Which version do you want to play? [1-3]: /n
+    
+    if errorlevel 3 goto exit
+    if errorlevel 2 goto spl
+    if errorlevel 1 goto spl3dfx
+    
+    :spl3dfx
+    cls
+    CONFIG -set "glide=true"
+    CONFIG -set "grport=600"
+    CONFIG -set "lfb=full"
+    cls
+    carmav.exe
+    cls
+    exit
+    
+    :spl
+    cls
+    voodo2c.exe -novoodoo
+    cls
+    exit
+    
+    :exit
+    exit
+
+dosboxCARSPLAT_client.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    
+    [autoexec]
+    @echo off
+    cls
+    mount c ".." -freesize 100000
+    imgmount d "..\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    cls
+    c:
+    cd CARSPLAT
+    IPXNET CONNECT 127.0.0.1
+    cls
+    @ECHO ESC[40;1m
+    @ECHO  ----------------------------
+    @ECHO  Carmageddon Splat Pack
+    @ECHO  ----------------------------
+    @ECHO     *MULTIPLAYER - CLIENT*  
+    @ECHO on
+    @ECHO off
+    @ECHO  1) Splat Pack 3DFX        
+    @ECHO  2) Splat Pack
+    @ECHO on
+    @ECHO off   
+    @ECHO  ----------------------------
+    @ECHO  3) exit program             
+    @ECHO  ----------------------------
+    @ECHO ESC[0m
+    @ECHO on 
+    @choice /c123 /s Which version do you want to play? [1-3]: /n
+    
+    if errorlevel 3 goto exit
+    if errorlevel 2 goto spl
+    if errorlevel 1 goto spl3dfx
+    
+    :spl3dfx
+    cls
+    CONFIG -set "glide=true"
+    CONFIG -set "grport=600"
+    CONFIG -set "lfb=full"
+    cls
+    carmav.exe
+    cls
+    exit
+    
+    :spl
+    cls
+    voodo2c.exe -novoodoo
+    cls
+    exit
+    
+    :exit
+    exit
+
+dosboxCARSPLAT_server.conf:
+
+    [IPX]
+    Enable=1
+    Connection=1
+    ipx=true
+    
+    [autoexec]
+    @echo off
+    cls
+    mount c ".." -freesize 100000
+    imgmount d "..\CARSPLAT\SPLAT.DAT" -t cdrom -fs iso
+    cls
+    c:
+    cd CARSPLAT
+    IPXNET STARTSERVER
+    cls
+    @ECHO ESC[40;1m
+    @ECHO  ----------------------------
+    @ECHO  Carmageddon Splat Pack
+    @ECHO  ----------------------------
+    @ECHO     *MULTIPLAYER - HOST*  
+    @ECHO on
+    @ECHO off
+    @ECHO  1) Splat Pack 3DFX        
+    @ECHO  2) Splat Pack
+    @ECHO on
+    @ECHO off   
+    @ECHO  ----------------------------
+    @ECHO  3) exit program             
+    @ECHO  ----------------------------
+    @ECHO ESC[0m
+    @ECHO on 
+    @choice /c123 /s Which version do you want to play? [1-3]: /n
+    
+    if errorlevel 3 goto exit
+    if errorlevel 2 goto spl
+    if errorlevel 1 goto spl3dfx
+    
+    :spl3dfx
+    cls
+    CONFIG -set "glide=true"
+    CONFIG -set "grport=600"
+    CONFIG -set "lfb=full"
+    cls
+    carmav.exe
+    cls
+    exit
+    
+    :spl
+    cls
+    voodo2c.exe -novoodoo
+    cls
+    exit
+    
+    :exit
+    exit
