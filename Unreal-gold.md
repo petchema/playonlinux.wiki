@@ -14,3 +14,15 @@
         * cp Setup.exe $INSTALLPATH/System/
         * $INSTALLPATH/System/Unreal.ini: s/^GameRenderDevice=.*/GameRenderDevice=OpenGLDrv.OpenGLRenderDevice/
     - http://www.oldunreal.com/specialpatches.html
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Complains about sdbinst.exe
+    - Install path GOG Games/Unreal Gold/
+    - Shortcuts:
+        * Unreal Gold	["System/Unreal.exe" ]
+        * Readme	["Help/ReadMe.txt" ]
+        * Manual	["Manual/Manual.pdf" ]
+        * UnrealEd	["System/UnrealEd.exe" ]
