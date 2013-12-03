@@ -6,3 +6,9 @@
         * Readme	["Readme.txt" ]
         * Manual	["manual.pdf" ]
         * Duke Nukem - Manhattan Project	["DukeNukemMP.exe" ]
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path 
