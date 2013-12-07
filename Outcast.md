@@ -26,4 +26,4 @@ GOG installer v2
         * Outcast	["start.exe" ]
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
-    - Tested with Wine 1.6.1: periodic stalls
+    - Tested with Wine 1.6.1, 1.6-RealTime, 1.7.8, GC_DONT_GC=1: periodic stalls
