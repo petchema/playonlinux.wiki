@@ -27,3 +27,4 @@ GOG installer v2
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
     - Tested with Wine 1.6, 1.6.1, 1.6-RealTime, 1.7.8, GC_DONT_GC=1: periodic stalls
+        * With 1.5.18 too now, so it could just be my environment
