@@ -19,4 +19,5 @@ GOG installer v2
         * Readme	["README.TXT" ]
         * Manual	["manual.pdf" ]
         * Settings	["config.exe" ]
-    - Wine 1.6.1, 1.7.8: Pixel shaders seem to work, but you get permanent horizontal black texture corruption in sky
+    - Wine 1.6.1, 1.7.8: Pixel shaders seem to work, but you get permanent horizontal black texture corruption in sky in one map
+![X2 corrupted sky](http://ks369561.kimsufi.com/~petchema/wine/x2-corruptedsky.jpg)
