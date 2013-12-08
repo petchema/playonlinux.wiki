@@ -15,5 +15,4 @@ GOG installer v2
     - Shortcuts:
         * Riven - The Sequel to Myst	["Riven.exe" ]
         * Manual	["manual.pdf" ]
-        * Uninstall Riven - The Sequel to Myst	["unins000.exe" ]
         * Configuration	["windows/system32/control.exe" "C:\Program Files\QT Lite\QTSystem\quicktime.cpl"]
