@@ -9,3 +9,13 @@
         * Manual                [manual.pdf]
         * Readme                [README.TXT]
 
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - install path GOG Games/Guilty Gear X2 Reload/
+    - Shortcuts:
+        * Guilty Gear X2 Reload	["launcher.exe" ]
+        * Readme	["README.TXT" ]
+        * Manual	["manual.pdf" ]
+        * Settings	["config.exe" ]
