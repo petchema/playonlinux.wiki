@@ -19,4 +19,4 @@ GOG installer v2
         * Readme	["README.TXT" ]
         * Manual	["manual.pdf" ]
         * Settings	["config.exe" ]
-    - Wine 1.6.1, 1.7.8: Pixel shaders seem to work, but horizontal black texture corruption in sky
+    - Wine 1.6.1, 1.7.8: Pixel shaders seem to work, but you get permanent horizontal black texture corruption in sky
