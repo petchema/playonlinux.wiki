@@ -25,3 +25,13 @@
     - 1.5.0: Crashes when statue "lights up"
     - 1.5.3: Crashes when reaching top of stairs
     - 1.5.4, 1.5.5, 1.5.10, 1.5.15, 1.5.20, 1.5.24: seems ok
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.5.20
+    - Install path: GOG Games/Sanitarium/
+    - Shortcuts:
+        * Sanitarium	["GOGLauncher.exe" GOGSANITARIUM]
+        * Readme	["readme.txt" ]
+        * Manual	["manual.pdf" ]
