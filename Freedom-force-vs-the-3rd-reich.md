@@ -18,3 +18,4 @@ GOG installer v2
         * Freedom Force vs the 3rd Reich	["ffvt3r.exe" ]
         * Readme	["Readme.txt" ]
         * Manual	["Manual.pdf" ]
+    - Tested with Wine 1.6.1, 1.7.8: no noticeable change in performance or font cleanness
