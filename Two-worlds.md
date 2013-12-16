@@ -18,3 +18,16 @@
         * Used to work with 1.3.36... New nVidia drivers?
     - Visible "atmospheric planes" glitches
         * Fixed with StrictDrawOrdering=enabled, at the expense of some performance
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.6.1
+    - Complains about sdbinst.exe
+    - Install path GOG Games/Two Worlds/
+    - Shortcuts:
+        * Two Worlds	["TwoWorlds.exe" ]
+        * Manual	["Manual.pdf" ]
+        * Two Worlds - Network Play	["TwoWorlds.exe" -network]
+        * Two Worlds (Radeon 9600)	["TwoWorlds_RADEON.exe" ]
+        * Two Worlds - Safe Mode	["TwoWorlds.exe" -safemode]
