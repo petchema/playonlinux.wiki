@@ -38,3 +38,13 @@ ratof.config:
     - Resolution not restored on exit
         * workaround: add xrandr -s 0 at the end of shortcut
         * exitcode != 0 ?
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Runaway - A Twist Of Fate/
+    - Shortcuts:
+        * Runaway - A Twist Of Fate	["RATOF.exe" ]
+        * Manual	["manual.pdf" ]
+        * Settings	["RATOF-Config.exe" ]
