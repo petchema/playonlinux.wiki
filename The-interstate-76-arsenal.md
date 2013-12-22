@@ -22,3 +22,4 @@ GOG installer v2
         * Interstate '76	["Interstate 76/GOGLauncher.exe" GOGI76]
         * Manual	["Interstate 76/Manual.pdf" ]
         * Interstate '76 Nitro Pack	["Interstate 76 Nitro Pack/GOGLauncher.exe" GOGI76NITRO]
+    - No more -glide parameter
