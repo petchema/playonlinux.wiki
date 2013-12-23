@@ -23,3 +23,4 @@ GOG installer v2.1
         * A New Beginning - Final Cut	["anb.exe" ]
         * Manual	["A New Beginning - Manual.pdf" ]
         * Settings	["VisionaireConfigurationTool.exe" ]
+    - Wine 1.6.1, 1.6-Realtime: no change in sound quality
