@@ -19,4 +19,15 @@ noexplorerkilling.reg:
     [HKEY_LOCAL_MACHINE\Software\GOG.com\GOGDARKREIGN]
     "WINDOWSXPHOME"="True"
 
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.4.1
+    - Install path GOG Games/Dark Reign/
+    - Shortcuts:
+        * Dark Reign	["Dark Reign - Original Game.exe" ]
+        * Readme	["readme.txt" ]
+        * Manual	["Manual.pdf" ]
+        * Dark Reign - The Rise of the Shadowhand	["Dark Reign - Expansion.exe" ]
+
 
