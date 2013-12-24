@@ -90,5 +90,7 @@ GOG installer v2
         * Puddle	["Launcher.exe" ]
     - 1.6.1: speed ok, dotnet20 still needed:
 
+debug log:
+
     err:msvcrt:MSVCRT__invalid_parameter (null):0 (null): (null) 0
     err:seh:setup_exception_record stack overflow 1808 bytes in thread 0009 eip 7bc57e44 esp 00240c20 stack 0x240000-0x241000-0x340000
