@@ -50,6 +50,7 @@ GOG installer v2
     - Shortcuts:
         * SpyCraft	["DOSBOX/DOSBox.exe" -conf "..\dosboxSC.conf" -conf "..\dosboxSC_single.conf" -noconsole -c exit]
         * Graphic Mode Setup	["DOSBOX/GOGDOSConfig.exe" GOGSPYCRAFT]
+    - Manual contained mostly obsolete technical infos, that's probably why they dropped it
 
 dosboxSC.conf:
 
