@@ -10,3 +10,12 @@
 * PlayOnLinux 4.2.2-dev
     - Tested with Wine 1.4.1, 1.5.5
     - Crashes upon start with Wine 1.4.1
+
+GOG installer v2
+
+* PlayOnLinux 4.2.2-dev
+    - Tested with Wine 1.6.1
+    - Install path GOG Games/Darkstone/
+    - Shortcuts:
+        * Darkstone	["Darkstone.exe" ]
+        * Manual	["Manual.pdf" ]
