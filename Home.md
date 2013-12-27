@@ -34,7 +34,7 @@ Useful links:
 * [Wine debug channels] (http://wiki.winehq.org/DebugChannels)
     * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
 * [Enable raw sockets in Wine] (wiki/Wine-raw-sockets)
-* [Wine and capabilities] (http://askubuntu.com/questions/146160/what-is-the-ptrace-scope-workaround-for-wine-programs-and-are-there-any-risks)
+* [Wine and capabilities] (http://askubuntu.com/questions/146160/what-is-the-ptrace-scope-workaround-for-wine-programs-and-are-there-any-risks) (Ubuntu)
 * [Wine Performance] (http://wiki.winehq.org/Performance)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
 * wine-bugs ML http://osdir.com/ml/wine-bugs/
