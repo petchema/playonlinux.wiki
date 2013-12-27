@@ -19,3 +19,4 @@ GOG installer v2
     - Shortcuts:
         * Darkstone	["Darkstone.exe" ]
         * Manual	["Manual.pdf" ]
+    - Not more luck with videos
