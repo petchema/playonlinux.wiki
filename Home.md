@@ -33,7 +33,7 @@ Useful links:
 * [UUID lookup] (https://mikolajapp.appspot.com/uuid/)
 * [Wine debug channels] (http://wiki.winehq.org/DebugChannels)
     * [Reading debug trace examples] (http://wine-wiki.org/index.php/Reading_Debug_Trace_Examples)
-* [Enable raw sockets in Wine] (http://wiki.winehq.org/Wine_Raw_Sockets)
+* [Enable raw sockets in Wine] (wiki/Wine_Raw_Sockets)
 * [Wine and capabilities] (http://askubuntu.com/questions/146160/what-is-the-ptrace-scope-workaround-for-wine-programs-and-are-there-any-risks)
 * [Wine Performance] (http://wiki.winehq.org/Performance)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
