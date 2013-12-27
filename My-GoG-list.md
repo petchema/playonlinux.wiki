@@ -1,4 +1,4 @@
-(Page generated 2013-12-17 21:07, do not edit)
+(Page generated 2013-12-27 03:25, do not edit)
 * [1nsane (done)] (1nsane) (petch)
 * [Advent Rising (done)] (Advent-Rising) (petch)
 * [Age of Wonders (done)] (Age-of-Wonders) (petch)
@@ -113,6 +113,7 @@
 * [Hitman: Codename 47 (done)] (Hitman-Codename-47) (petch)
 * [Icewind Dale 2 Complete (done)] (Icewind-Dale-2-Complete) (petch)
 * [Icewind Dale Complete (done)] (Icewind-Dale-Complete) (petch)
+* [I Have No Mouth And I Must Scream (done)] (I-Have-No-Mouth-And-I-Must-Scream) (VisitntX)
 * Imperialism 2: The Age of Exploration (done) (TonyFlow)
 * [In Cold Blood (done)] (In-Cold-Blood) (petch)
 * [Incoming + Incoming Forces (done)] (Incoming-Incoming-Forces) (petch)
