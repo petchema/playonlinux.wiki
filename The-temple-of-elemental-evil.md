@@ -28,4 +28,6 @@ GOG Installer v2
     - Wine 1.4.1, 1.5.21: flames flickering
     - Wine 1.5.15, 1.5.16: flames not showing up at all
     - Wine 1.5.22, 1.5.23, 1.5.24, 1.5.27: flames are correct! (1024x768x32)
+* PlayOnLinux 4.2.3-dev
+    - Wine 1.6.1: works great
 
