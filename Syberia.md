@@ -39,3 +39,4 @@ GOG installer v2
         * Readme	["ReadMe.txt" ]
         * Manual	["Manual.pdf" ]
     - No change in black screen issue with either 1.6 or 1.7.4
+    - Trick worth trying someday on http://bugs.winehq.org/show_bug.cgi?id=21796
