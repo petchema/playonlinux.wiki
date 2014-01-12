@@ -17,7 +17,7 @@ PlayOnLinux
 * [Compilation logs] (http://www.playonlinux.com/wine/logs/)
 
 PlayOnLinux forums
-* [PlayOnLinux and disk space] (http://www.playonlinux.com/en/topic-10841-PoL_Directory_Location.html)
+* [PlayOnLinux and disk space] (http://www.playonlinux.com/en/topic-10841-PoL_Directory_Location.html) [PlayOnLinux et l'espace disque] (http://www.playonlinux.com/fr/topic-11436.html)
 * ["Not all failures are errors"] (http://www.playonlinux.com/en/topic-10851-4.html)
 * [PlayOnLinux DOSBox support howto] (http://www.playonlinux.com/en/topic-8747-Ultima_123_GOGcom_Edition.html)
 * [PlayOnLinux and PulseAudio] (http://www.playonlinux.com/en/issue-1314.html)
