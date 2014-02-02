@@ -26,3 +26,6 @@ GOG Installer v2
     - Shortcuts:
         * Broken Sword - The Angel of Death	["bs4pc.exe" -language=english]
         * Manual	["manual.pdf" ]
+* PlayOnLinux 4.2.3-dev
+    - Wine 1.5.15: fast
+    - Wine 1.6.2, 1.7.11: slow
