@@ -28,4 +28,4 @@ GOG Installer v2
         * Manual	["manual.pdf" ]
 * PlayOnLinux 4.2.3-dev
     - Wine 1.5.15, 1.5.22: fast
-    - Wine 1.5.31, 1.6, 1.6.2, 1.7.11: slow
+    - Wine 1.5.23, 1.5.24, 1.5.25, 1.5.27, 1.5.31, 1.6, 1.6.2, 1.7.11: slow
