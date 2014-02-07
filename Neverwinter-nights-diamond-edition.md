@@ -41,3 +41,4 @@ GOG Installer v2
         * NWN Toolset	["nwtoolset.exe" ]
 * PlayOnLinux 4.2.2-dev
     - Tested up to 1.7.6, black screen after videos
+    - Fixed in 1.7.12, according to changelog and own tests
