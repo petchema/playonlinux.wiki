@@ -24,3 +24,4 @@ GOG installer v2
         * Readme	["readme.txt" ]
         * Manual	["manual.pdf" ]
         * Map	["map.pdf" ]
+    - Problem still exists with Wine 1.6.2 and 1.7.12, as it's a nVidia driver bug...
