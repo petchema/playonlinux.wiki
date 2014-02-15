@@ -26,5 +26,6 @@
         * Try to enable "ask about resolution change" as a workaround
 
 * PlayOnLinux 4.2.3-dev
-    - Much slower with 1.6.2 than with 1.4.1 (pictures appear with a delay vs screen changes and music)
-    - 1.5.22: slow
+    - Much slower with 1.6.2 or 1.7.12 than with 1.4.1 (pictures appear with a delay vs screen changes and music)
+    - 1.5.0, 1.5.2, 1.5.3, 1.5.4: fast
+    - 1.5.5, 1.5.15, 1.5.22: slow
