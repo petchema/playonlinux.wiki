@@ -24,3 +24,7 @@
         * Seems to be a known game issue, search for "Avernum 4" cpu usage
     - Avernum 4 do not always start reliably (segfault, or no sound)
         * Try to enable "ask about resolution change" as a workaround
+
+* PlayOnLinux 4.2.3-dev
+    - Much slower with 1.6.2 than with 1.4.1 (pictures appear with a delay vs screen changes and music)
+    - 1.5.22: slow
