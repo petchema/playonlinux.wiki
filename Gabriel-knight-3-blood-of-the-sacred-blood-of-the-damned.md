@@ -21,3 +21,7 @@ GOG installer v2
         * Gabriel Knight 3	["GK3.exe" ]
         * Readme	["readme.txt" ]
         * Manual	["Manual.pdf" ]
+    - Sort of works with
+        * native d3dx9
+        * disabled "Incremental rendering"
+        * but still very slow, even keeping asyncmouse enabled
