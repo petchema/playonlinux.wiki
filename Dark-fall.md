@@ -17,3 +17,11 @@ GOG installer v2
         * Dark Fall - The Journal	["DarkFall.exe" ]
         * Readme	["ReadMe.txt" ]
         * Manual	["manual.pdf" ]
+
+* PlayOnLinux 4.2.3-dev
+    - Tested with Wine 1.6.2
+    - Install path GOG Games/Dark Fall - The Journal/
+    - Shortcuts:
+        * Dark Fall - The Journal       ["DarkFall.exe" ]
+        * Readme        ["ReadMe.txt" ]      
+        * Manual        ["manual.pdf" ]      
