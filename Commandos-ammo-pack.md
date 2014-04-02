@@ -26,3 +26,7 @@ GOG installer v2
         * Commandos - Beyond The Call Of Duty	["Commandos 1 Beyond The Call Of Duty/coman_mp.exe" ]
         * Manual	["Commandos 1 Beyond The Call Of Duty/Manual.pdf" ]
         * Dedicated Server	["Commandos 1 Beyond The Call Of Duty/mpserver.exe" ]
+* PlayOnLinux 4.2.3-dev
+    - Tested with Wine 1.4.1: ok
+    - Tested with Wine 1.6.2, 1.7.13: crashes in quartz when trying to play tutorials (intro videos are fine)
+
