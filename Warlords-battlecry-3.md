@@ -22,4 +22,5 @@
         * Warlords Battlecry 3  ["Battlecry III.exe" ]
         * Readme        ["Readme.txt" ]      
         * Manual        ["Manual.pdf" ]      
-
+    - No sound issue detected
+    - No crash on exit detected
