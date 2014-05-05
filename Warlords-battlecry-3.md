@@ -14,3 +14,12 @@
     - Sometimes game starts minimized, or when game ends you get back to a minimized launcher
     - Exiting a game (Alt-Q) ends in a game crash
 
+* PlayOnLinux 4.2.3-dev
+    - Tested with Wine 1.6.2
+    - complains about sdbinst.exe
+    - Install path GOG Games/Warlords Battlecry 3/
+    - Shortcuts:
+        * Warlords Battlecry 3  ["Battlecry III.exe" ]
+        * Readme        ["Readme.txt" ]      
+        * Manual        ["Manual.pdf" ]      
+
