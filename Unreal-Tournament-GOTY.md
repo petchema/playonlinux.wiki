@@ -6,3 +6,5 @@
         * Unreal Tournament GOTY        ["System/UnrealTournament.exe" ]
         * Readme        ["Help/ReadMe.htm" ] 
         * Manual        ["Manual/Manual.pdf" ]
+    - Crash on exit with provided OpenGL driver
+        * Improved driver from http://www.cwdohnal.com/utglr/ doesn't have this issue
