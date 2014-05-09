@@ -19,3 +19,7 @@ GOG Installer 2.0.0.6
         * Unreal Tournament 2004        ["System/UT2004.exe" ]
         * Readme        ["Help/ReadMe.int.txt" ]
         * Manual        ["Manual/Manual.pdf" ]
+    - Mouse escapes
+        * May require "fullscreen mouse grab"
+    - Sound clics
+        * Only when using default "use system OpenAL", but not sure it's the best fix possible
