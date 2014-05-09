@@ -9,3 +9,8 @@
         * Unreal Tournament 2004	["System/UT2004.exe" ]
     - Need mouse fullscreen grab
     - Performance may not be sufficient for a FPS
+
+GOG Installer 2.0.0.6
+* PlayOnLinux 4.2.3-dev
+    - Tested with Wine 1.7.18
+    - installer need /nogui
