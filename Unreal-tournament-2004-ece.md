@@ -14,3 +14,8 @@ GOG Installer 2.0.0.6
 * PlayOnLinux 4.2.3-dev
     - Tested with Wine 1.7.18
     - installer need /nogui
+    - Install path GOG Games/Unreal Tournament 2004/
+    - Shortcuts:
+        * Unreal Tournament 2004        ["System/UT2004.exe" ]
+        * Readme        ["Help/ReadMe.int.txt" ]
+        * Manual        ["Manual/Manual.pdf" ]
