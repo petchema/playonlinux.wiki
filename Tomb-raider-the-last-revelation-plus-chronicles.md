@@ -37,3 +37,4 @@ GOG installer v2
         * Setup ["Editor/tomb4.exe" -setup]  
         * Room Editor   ["Editor/winroomedit.exe" ]
         * Level Convertor       ["Editor/tom2pc.exe" ]
+    - Same broken lighting
