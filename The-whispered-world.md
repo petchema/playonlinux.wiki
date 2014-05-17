@@ -14,3 +14,14 @@
         * The Whispered World	["TWW.exe" ]
         * Manual	["documents/Manual.pdf" ]
         * Options	["TWWOptions.exe" ]
+
+The Whispered World Special Edition
+* PlayOnLinux 4.2.3-dev
+    - Tested with Wine 1.6.2
+    - Install path GOG Games/The Whispered World - Special Edition/
+    - Shortcuts:
+        * The Whispered World - Special Edition	["twwse.exe" ]
+        * Manual        ["documents/Manual_EN.pdf" ]
+        * Manual (German)       ["documents/Manual_DE.pdf" ]
+        * Manual (Spanish)      ["documents/Manual_SP.pdf" ]
+        * Options       ["VisionaireConfigurationTool.exe" ]
