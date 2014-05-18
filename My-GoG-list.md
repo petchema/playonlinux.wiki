@@ -1,4 +1,4 @@
-(Page generated 2014-05-06 23:53, do not edit)
+(Page generated 2014-05-18 22:06, do not edit)
 * [11th Hour, The (new)] (The-11th-Hour)
 * [1nsane (done)] (1nsane) (petch)
 * [7th Guest, The (new)] (The-7th-Guest)
@@ -294,6 +294,7 @@
 * [Temple of Elemental Evil, The  (done)] (The-Temple-of-Elemental-Evil) (petch)
 * [Tex Murphy: The Pandora Directive (done)] (Tex-Murphy-The-Pandora-Directive) (petch)
 * [Tex Murphy: Under a Killing Moon (done)] (Tex-Murphy-Under-A-Killing-Moon) (petch)
+* [The Chaos Engine (done)] (The-Chaos-Engine) (VisitntX)
 * [The Dark Eye: Chains of Satinav (done)] (The-Dark-Eye-Chains-Of-Satinav) (hmdai)
 * [Theme Hospital (done)] (Theme-Hospital) (petch)
 * [THIEF™ 2: THE METAL AGE (done)] (Thief-2-The-Metal-Age) (petch)
