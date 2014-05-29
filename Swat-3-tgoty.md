@@ -18,3 +18,19 @@
     - wine: Unhandled page fault on read access to 0x00000074 at address 0x74 (thread 0009), starting debugger...
         * ?
         * can be skipped with -nointro, but game will crash just the same on next video played
+
+GOG installer v2
+* PlayOnLinux 4.2.3-dev
+    - Tested with Wine 1.6.2
+    - Install path GOG Games/SWAT 3/
+    - Shortcuts:
+        * SWAT 3 - Tactical Game of The Year Edition	["swat.exe" ]
+        * Readme        ["ReadMe.txt" ]      
+        * SWAT3 ["FAQs/TGOTYFAQ/FAQ.htm" ]   
+        * Mod Selector  ["FAQs/Modselectorfaq/modselector.html" ]
+        * ModHQ ["FAQs/ModHQ/index.html" ]   
+        * CMP Sound Converter   ["Tools/Compsound/compsound.exe" ]
+        * WorldCraft    ["Tools/Worldcraft/wc.exe" ]
+        * Scenario Editor       ["ScenarioEd.exe" ]
+        * SWAT 3 - Tactics      ["RunTactics.exe" ]
+        * SWAT 3 MOD    ["MOD.exe" ]         
