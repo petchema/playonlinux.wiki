@@ -39,7 +39,8 @@ Useful links:
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
 * wine-bugs ML http://osdir.com/ml/wine-bugs/
 * [COG10 compatiblity database] (http://www.codeweavers.com/compatibility/search/)
-* Enable raw sockets thru capabilities: http://appdb.winehq.org/objectManager.php?sClass=version&iId=17268
+* [Enable raw sockets thru capabilities] (http://appdb.winehq.org/objectManager.php?sClass=version&iId=17268)
+* [Win16 on Linux 3.14+] (http://forum.winehq.org/viewtopic.php?f=8&t=22568)
 
 * DOSBox compatibility page http://www.dosbox.com/comp_list.php?letter=a
 * [dotnet* and Wine versions compatibility (GNU_Raziel)] (http://www.playonlinux.com/en/topic-10364-dotnet30_error.html)
