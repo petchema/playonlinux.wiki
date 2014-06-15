@@ -38,6 +38,7 @@ Useful links:
 * [Wine Performance] (http://wiki.winehq.org/Performance)
 * [WineHQ's AppDB] (http://appdb.winehq.org/)
 * wine-bugs ML http://osdir.com/ml/wine-bugs/
+* [Wine Wiki (somewhat outdated, still some useful nuggets)] (http://www.wine-wiki.org/)
 * [COG10 compatiblity database] (http://www.codeweavers.com/compatibility/search/)
 * [Enable raw sockets thru capabilities] (http://appdb.winehq.org/objectManager.php?sClass=version&iId=17268)
 * [Win16 on Linux 3.14+] (http://forum.winehq.org/viewtopic.php?f=8&t=22568)
