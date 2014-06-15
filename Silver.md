@@ -17,3 +17,11 @@ GOG installer v2
     - Shortcuts:
         * Silver	["silver.exe" ]
         * Manual	["manual.pdf" ]
+
+* PlayOnLinux 4.2.3-dev
+    - Tested with Wine 1.6.2
+    - Install path GOG Games/Silver/
+    - Shortcuts:
+        * Silver	["silver.exe" ]
+        * Manual	["manual.pdf" ]
+    - EXCEPTION: Access violation
