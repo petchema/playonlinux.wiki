@@ -25,3 +25,5 @@ GOG installer v2
         * Silver	["silver.exe" ]
         * Manual	["manual.pdf" ]
     - EXCEPTION: Access violation
+        * err:x11settings:X11DRV_ChangeDisplaySettingsEx No matching mode found 1366x768x32 @0! (desktop)
+        * Could be related to my setup (dual screen), can't get Wine to just see the resolution of the virtual desktop
