@@ -48,3 +48,5 @@ GOG installer v2
         * Runaway - A Twist Of Fate	["RATOF.exe" ]
         * Manual	["manual.pdf" ]
         * Settings	["RATOF-Config.exe" ]
+* PlayOnLinux 4.2.3-dev
+    - Can't escape the "The screen adapter for running Runaway: A Twist of Fate was not set up." anymore, not sure what changed (drivers?)
