@@ -15,3 +15,11 @@ http://bugs.winehq.org/show_bug.cgi?id=13581
         * Readme	["ReadMe.txt" ]
         * Manual	["MANUAL.PDF" ]
     - Same mouse trails
+* PlayOnLinux 4.2.4-dev
+    - Tested with Wine 1.7.22
+    - Install path GOG Games/Lionheart - Legacy of the Crusader/
+    - Shortcuts:
+        * Lionheart - Legacy of the Crusader    ["Lionheart.exe" ]
+        * Readme        ["ReadMe.txt" ]      
+        * Manual        ["MANUAL.PDF" ]      
+    - Finally no mouse trails!
