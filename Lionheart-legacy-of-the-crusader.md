@@ -23,3 +23,5 @@ http://bugs.winehq.org/show_bug.cgi?id=13581
         * Readme        ["ReadMe.txt" ]      
         * Manual        ["MANUAL.PDF" ]      
     - Finally no mouse trails!
+        * 1.6.2, 1.7.5, 1.7.7: mouse trails
+        * 1.7.8, 1.7.11, 1.7.22: works fine
