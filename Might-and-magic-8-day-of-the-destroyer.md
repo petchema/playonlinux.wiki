@@ -30,5 +30,6 @@
         * Setup ["MM8Setup.Exe" ]            
     - Trying to start the game windowed, resizes the window then display part of the game screen, not centered
         * 1.4.1: After introduction video, game crashes
-        * 1.6.2, 1.7.0, 1.7.5, 1.7.8, 1.7.10: resize, part screen not centered
+        * 1.5.8, 1.5.11, 1.5.13: works fine
+        * 1.5.14, 1.5.15, 1.5.22, 1.6.2, 1.7.0, 1.7.5, 1.7.8, 1.7.10: resize, part screen not centered
         * 1.7.11, 1.7.22: works fine
