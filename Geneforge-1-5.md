@@ -34,3 +34,7 @@
         * Geneforge 5	["Geneforge 5/Geneforge 5.exe" ]
         * Manual	["Geneforge 5/Geneforge 5 Manual.pdf" ]
     - Same text clipping issue
+* PlayOnLinux 4.2.5-dev
+    - Tested with Wine 1.6.2
+    - Text is still being clipped http://bugs.winehq.org/show_bug.cgi?id=26365
+        * tested with Wine 1.7.23, no change
