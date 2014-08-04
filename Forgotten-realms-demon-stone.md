@@ -18,3 +18,10 @@ GOG Installer v2
         * Demon Stone	["demonlaunch.exe" ]
         * Readme	["Readme.txt" ]
         * Manual	["manual.pdf" ]
+* PlayOnLinux 4.2.5-dev
+    - Tested with Wine 1.6.2
+    - Install path GOG Games/Demon Stone/
+    - Shortcuts:
+        * Demon Stone   ["demonlaunch.exe" ] 
+        * Readme        ["Readme.txt" ]      
+        * Manual        ["manual.pdf" ]      
