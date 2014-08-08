@@ -46,5 +46,5 @@ GOG Installer v2
         * XInput Linear Profile works!
     - Some mouse trails
         * Wine 1.6.2: mouse trails
-        * Wine 1.7.7, 1.7.8: fixed
+        * Wine 1.7.0, 1.7.7, 1.7.8: fixed
         * (So it's not exactly like Lionheart: Legacy of the Crusader)
