@@ -47,6 +47,7 @@ Useful links:
     * DosNostalgia http://www.dosnostalgia.com/
     * Pixelmusement http://pixelships.com/adg/
         * Including DOSBox configuration http://pixelships.com/adg/epf003.html http://pixelships.com/adg/epf004.html
+        * Including DOSBox sound configuration http://pixelships.com/adg/epf007.html
     * RGB Classic Games http://www.classicdosgames.com/
         * Including Advanced DOSBox configuration http://www.classicdosgames.com/tutorials/advanceddosbox.html
 * [dotnet* and Wine versions compatibility (GNU_Raziel)] (http://www.playonlinux.com/en/topic-10364-dotnet30_error.html)
