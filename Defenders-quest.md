@@ -14,3 +14,12 @@
     - The 2.5y old Adobe Air installer that doesn't come as a package requires root access, ahah
 * Instructions to convert Linux Demo version + GOG version => Linux version: https://kweepeer.wordpress.com/2012/11/14/play-gog-version-of-defenders-quest-on-linux/
     - Basically, (untested) replace "share" subdir of the demo version with the one of the full game, and rename the executable from bin/DefendersQuestDEMO to bin/DefendersQuest. Renaming game's directory from DefendersQuestDemo to DefendersQuest is probably also a good idea to update it later using tarballs.
+
+* PlayOnLinux 4.2.5-dev
+    * Tested with Wine 1.6.2
+    * Install path GOG Games/Defender's Quest/
+    * Shortcuts:
+        * Defender's Quest      ["DefendersQuest.exe" ]
+    * Music does not stop when switching screens, and overlaps occur
+        * Wine 1.6.2: Music does not stop
+        * Wine 1.4.1: works correctly
