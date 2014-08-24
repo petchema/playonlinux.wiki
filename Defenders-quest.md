@@ -21,6 +21,6 @@
     * Shortcuts:
         * Defender's Quest      ["DefendersQuest.exe" ]
     * Music does not stop when switching screens, and overlaps occur (not always)
-        * Wine 1.6, 1.6.2, 1.7.0: Music does not stop
-        * Wine 1.4.1, 1.7.25: works correctly
+        * Wine 1.6, 1.6.2, 1.7.0, 1.7.8: Music does not stop
+        * Wine 1.4.1, 1.7.15, 1.7.25: works correctly
     * Wine 1.7.0: waves unstack, but monsters forgot to spawn! Happened only once
