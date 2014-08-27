@@ -31,4 +31,4 @@ GOG installer v2
     - Wine 1.6.1: crash on game exit
 * PlayOnLinux 4.2.5-dev
     - No longer crashes at exit with Wine 1.6.2 (driver issue?)
-    - However the framerate is slightly slower than with Wine 1.4.1 (blinks more, noticeably in towns)
+    - However the framerate is significantly slower than with Wine 1.4.1 (blinks more, noticeably in towns, with lots of NPCs around)
