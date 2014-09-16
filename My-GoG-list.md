@@ -1,4 +1,4 @@
-(Page generated 2014-05-18 22:06, do not edit)
+(Page generated 2014-09-16 21:36, do not edit)
 * [11th Hour, The (new)] (The-11th-Hour)
 * [1nsane (done)] (1nsane) (petch)
 * [7th Guest, The (new)] (The-7th-Guest)
@@ -318,6 +318,7 @@
 * [Tzar: The Burden of the Crown (new)] (Tzar-The-Burden-of-the-Crown)
 * [UFO: Afterlight (done)] (UFO-Afterlight) (petch)
 * [UFO: Aftermath (done)] (Ufo-Aftermath) (petch)
+* [Ultima™ 4+5+6 (done)] (Ultima-4-5-6) (daemonburrito)
 * [Ultima™ 4: Quest of the Avatar (done)] (Ultima-4-Quest-Of-The-Avatar) (petch)
 * Ultima™ 8: Gold Edition (done) (Xodetaetl)
 * [Ultima® Underworld 1+2 (done)] (Ultima-Underworld-1-2) (petch)
