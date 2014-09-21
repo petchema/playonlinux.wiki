@@ -1,3 +1,6 @@
+* AGS
+    - http://www.gogwiki.com/wiki/Blackwell_Bundle#Linux_Compatibility
+    - http://www.adventuregamestudio.co.uk/forums/index.php?topic=46152.0
 * PlayOnLinux 4.1.3-dev
     - Tested with Wine 1.5.5
     - Install path Program Files/GOG.com/Blackwell Bundle/
