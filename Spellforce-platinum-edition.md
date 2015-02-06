@@ -4,6 +4,7 @@
         - config.lua: ShadowType = 0
     * Low fps (2~3)
     * Low res ground textures http://bugs.winehq.org/show_bug.cgi?id=14522
+        * Supposed to be fixed in 1.7.35, need retesting
 
 * COG10
     * Installs ok, creates shortcuts:
