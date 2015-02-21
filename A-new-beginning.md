@@ -24,3 +24,21 @@ GOG installer v2.1
         * Manual	["A New Beginning - Manual.pdf" ]
         * Settings	["VisionaireConfigurationTool.exe" ]
     - Wine 1.6.1, 1.6-Realtime: no change in sound quality
+
+* PlayOnLinux 4.2.6-dev
+    - Tested with Wine 1.7.37
+    - Install path GOG Games/A New Beginning - Final Cut/
+    - Shortcuts:
+        * A New Beginning - Final Cut	["anb.exe" ]
+        * Manual	["A New Beginning - Manual.pdf" ]
+        * Settings	["VisionaireConfigurationTool.exe" ]
+    - Wine 1.6.2: crashes immediately
+    - Wine 1.7.19, 1.7.29, 1.7.34, 1.7.35, 1.7.36, 1.7.37: 
+        - .NET initialization error at start 
+        - sometimes things not working in game (inventory not appearing on right click, just flashing on double right click,...)
+        - Character all black
+    - What a mess, worked well before :(
+
+GOG installer v2.2
+
+Doesn't install (lots of Runtime errors)
