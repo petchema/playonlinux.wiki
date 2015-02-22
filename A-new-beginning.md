@@ -39,6 +39,8 @@ GOG installer v2.1
         - Character all black
             - probably a problem with shaders, either I didn't notice it before, or it's some addition to recent game releases...
             - disabling GLSL => game crashes immediately
+            - installing dxsetupfull => no change
+            - setting "Additional effects" to medium or low in configuration => no change
     - What a mess, worked well before :(
 
 GOG installer v2.2
