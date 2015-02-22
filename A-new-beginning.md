@@ -44,9 +44,8 @@ GOG installer v2.1
             - DirectDraw rendering: gdi => no change
             - Different Offscreen mode rendering => no change
     - What a mess, worked well before :(
+    - Tried using Visionaire Player (from http://wiki.visionaire-tracker.net/wiki/Player_FAQ) but didn't recognize data.vis (wrong version?)
 
 GOG installer v2.2
 
 Doesn't install (lots of Runtime errors)
-
-Tried using Visionaire Player (from http://wiki.visionaire-tracker.net/wiki/Player_FAQ) but didn't recognize data.vis (wrong version?)
