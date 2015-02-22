@@ -41,6 +41,7 @@ GOG installer v2.1
             - disabling GLSL => game crashes immediately
             - installing dxsetupfull => no change
             - setting "Additional effects" to medium or low in configuration => no change
+            - DirectDraw rendering: gdi => no change
     - What a mess, worked well before :(
 
 GOG installer v2.2
