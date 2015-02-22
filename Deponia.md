@@ -20,3 +20,11 @@ GOG installer v2.1.0.7
         * Manual [DE]	["documents/Deponia Manual DE.pdf" ]
         * Readme	["documents/Deponia Readme EN.txt" ]
         * Readme [DE]	["documents/Deponia Readme DE.txt" ]
+
+GOG installer v2.2.0.8
+
+* PlayOnLinux 4.2.6-dev
+    - "Runtime Error (at 194:57): Could not call proc." before each installer screen
+    - "Impossible to run file: C:\user\x\Temp\y.tmp\dotNetFx40_Full_x86_64.exe ShellExecuteEx failed; code 2."
+    - "Runtime Error (at 68:445): :"
+    - then the game is not installed
