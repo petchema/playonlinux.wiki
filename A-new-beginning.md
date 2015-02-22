@@ -37,6 +37,7 @@ GOG installer v2.1
         - .NET initialization error at start 
         - sometimes things not working in game (inventory not appearing on right click, just flashing on double right click,...)
         - Character all black
+            - probably a problem with shaders, either I didn't notice it before, or it's some addition to recent game releases...
     - What a mess, worked well before :(
 
 GOG installer v2.2
