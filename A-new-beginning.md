@@ -42,6 +42,7 @@ GOG installer v2.1
             - installing dxsetupfull => no change
             - setting "Additional effects" to medium or low in configuration => no change
             - DirectDraw rendering: gdi => no change
+            - Different Offscreen mode rendering => no change
     - What a mess, worked well before :(
 
 GOG installer v2.2
