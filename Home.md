@@ -72,3 +72,4 @@ Useful links:
 * [Desktop Menu Category Registry] (http://standards.freedesktop.org/menu-spec/menu-spec-1.0.html#category-registry)
 
 * [GOG installer v2 problem under Wine (bug report #32451)] (http://bugs.winehq.org/show_bug.cgi?id=32451)
+* [.lnk on desktop (bug report #3548)] (https://bugs.winehq.org/show_bug.cgi?id=3548)
