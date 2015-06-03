@@ -11,7 +11,7 @@ Alternate test setup:
 
 * DELL Optiplex 760
     * CPU Intel E8600 3.33GHz 
-    * 4GB RAM
+    * 8GB RAM
     * ATI Radeon HD 3450 (RV620), 256MB
-    * Linux Mint 17 Cinnamon
+    * Linux Mint 17.1 Cinnamon
     * Default driver Gallium 3D
