@@ -1,3 +1,4 @@
+* More infos in https://github.com/wine-compholio/wine-staging/issues/232
 * PlayOnLinux
     * Tested with 1.3.37, 1.4-rc1, 1.5.4
     * Install path Program Files/GOG.com/The Longest Journey/
