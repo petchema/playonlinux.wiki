@@ -19,6 +19,7 @@
         * MouseWarpOverride?
     - Text clipping http://bugs.winehq.org/show_bug.cgi?id=26365
         - http://www.spiderwebforums.com/forum/ubbthreads.php/ubb/showflat/topic/19457/gonew/1
+        - supposed to be fixed in Wine 1.9.17
 * PlayOnLinux 4.1.10-dev
     - Tested with Wine 1.5.24
     - Install path GOG Games/Geneforge/
