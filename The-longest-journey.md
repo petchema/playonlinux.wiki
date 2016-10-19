@@ -19,3 +19,5 @@ GOG installer v2
     - Shortcuts:
         * The Longest Journey	["game.exe" ]
     - "game: RootPath Registry information missing!"
+
+* Supposed to be fixed in Wine 1.9.21 https://bugs.winehq.org/show_bug.cgi?id=11819
