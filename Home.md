@@ -73,3 +73,4 @@ Useful links:
 
 * [GOG installer v2 problem under Wine (bug report #32451)] (http://bugs.winehq.org/show_bug.cgi?id=32451)
 * [.lnk on desktop (bug report #3548)] (https://bugs.winehq.org/show_bug.cgi?id=3548)
+* [Issue between Timidity as system-wide ALSA sequencer daemon and PulseAudio (open since 2015)] (https://bugs.launchpad.net/ubuntu/+source/timidity/+bug/997325)
