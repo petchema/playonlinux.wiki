@@ -33,4 +33,5 @@ GOG installer v2
 
 GOG installer 19575
 
+* PlayOnLinux 4.2.12
     - Major slowdown starting with Wine 3.2 (Wine 3.1 is fine); Tested up to current version (3.8)
