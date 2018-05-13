@@ -30,3 +30,6 @@ GOG installer v2
         * Readme	["Help/Readme.txt" ]
         * Manual	["Help/Manual.pdf" ]
     - Test with Wine 1.6.1: slight sound bubbling, slowdowns
+
+GOG installer 19575
+    - Major slowdown starting with Wine 3.2 (Wine 3.1 is fine); Tested up to current version (3.8)
